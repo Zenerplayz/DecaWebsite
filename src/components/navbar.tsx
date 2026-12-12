@@ -41,7 +41,7 @@ export default function Navbar() {
                 href={item.href}
                 aria-current={currentLocation(item.href)}
                 className={cn(
-                  "inline-flex min-h-11 items-center px-4 py-2 text-sm font-medium transition-colors",
+                  "inline-flex min-h-11 items-center px-4 py-2 text-base font-semibold transition-colors",
                   active
                     ? "text-pine-950 underline decoration-pine-700 underline-offset-8"
                     : "text-pine-600 hover:text-pine-950"
@@ -54,7 +54,7 @@ export default function Navbar() {
           <Link
             href="/join"
             aria-current={currentLocation("/join")}
-            className="btn-join ml-2 px-5 py-2 text-sm"
+            className="btn-join !border-none !bg-[#073e31] hover:!bg-pine-700 ml-2 px-5 py-2 text-sm"
           >
             Join DECA
           </Link>
@@ -94,7 +94,7 @@ export default function Navbar() {
             href="/join"
             aria-current={currentLocation("/join")}
             onClick={() => setOpen(false)}
-            className="btn-join mt-2 w-full text-sm"
+            className="btn-join !border-none !bg-[#073e31] hover:!bg-pine-700 mt-2 w-full text-sm"
           >
             Join DECA
           </Link>

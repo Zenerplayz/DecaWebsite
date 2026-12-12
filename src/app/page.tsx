@@ -1,10 +1,10 @@
 import PageSeo from "@/components/page-seo";
 import { pageMetadata } from "@/data/seo";
-import Image from "next/image";
+import ChapterAlbum from "@/components/chapter-album";
+import "./poster.css";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { site } from "@/data/site";
-import { heroPhoto } from "@/data/photos";
 import Pillars from "@/components/pillars";
 import UpcomingEvents from "@/components/upcoming-events";
 
@@ -15,81 +15,40 @@ export const revalidate = 300;
 export default function Home() {
   return (
     <>
-      <section className="pt-16">
-        <div className="container-page pb-10 pt-10 sm:pb-12 sm:pt-14">
-          <PageSeo route="/" />
-          <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,6fr)] lg:gap-12">
-            <header>
-              <p className="eyebrow">Great Oaks · Sycamore High School</p>
-              <h1 className="font-display text-5xl font-semibold leading-[0.98] tracking-tight text-pine-950 sm:text-6xl lg:text-7xl">
-                Sycamore
-                <br />
-                DECA.
-              </h1>
-              <p className="mt-6 max-w-md text-lg leading-relaxed text-pine-700">
-                Learn business, prepare for competition, and take part in
-                chapter life at Sycamore High School.
-              </p>
-              <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
-                <Link href="/join" className="btn-join">
-                  Join the chapter{" "}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link href="/compete" className="text-link">
-                  Competition prep
-                </Link>
-              </div>
-            </header>
-            <figure>
-              <a
-                href={heroPhoto.permalink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block focus-visible:outline-offset-4"
-              >
-                <Image
-                  src={heroPhoto.src}
-                  alt={heroPhoto.alt}
-                  width={1000}
-                  height={1000}
-                  preload
-                  sizes="(min-width: 1152px) 620px, (min-width: 1024px) 55vw, calc(100vw - 2rem)"
-                  className="aspect-[4/3] h-auto w-full object-cover object-[center_22%] md:object-[center_58%]"
-                />
-              </a>
-              <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-sm text-pine-700">
-                <span>Our chapter at ICDC · Atlanta</span>
-                <a
-                  href={heroPhoto.permalink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-link"
-                >
-                  View photo{" "}
-                  <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
-                </a>
-              </figcaption>
-            </figure>
-          </div>
-          <dl
-            aria-label="Chapter at a glance"
-            className="mt-10 grid grid-cols-3 gap-x-5 border-y border-pine-200 py-5 sm:mt-12 sm:py-6"
-          >
+      <PageSeo route="/" />
+      <section className="poster">
+        <div className="container-page poster-layout">
+          <header>
+            <p className="flight-label">Great Oaks · Sycamore High School</p>
+            <h1>Sycamore<br />
+              <span>DECA</span>
+              <svg aria-hidden="true" viewBox="0 0 210 112" fill="none">
+                <path d="M3 88C85 115 123 23 76 43S94 130 160 41" stroke="currentColor" strokeWidth="2.5" strokeDasharray="6 6" strokeLinecap="round"/>
+                <path d="M129 28 205 3 175 72 162 40Z" fill="#fff9e9"/>
+                <path d="m162 40 43-37-51 32-4 23 14-12" fill="currentColor"/>
+              </svg>
+            </h1>
+            <p className="intro">Pitch a business idea, take the stage at competition, and find your team at Sycamore High School.</p>
+            <div className="poster-actions">
+              <Link href="/join" className="btn-join">Join the chapter <ArrowRight size={19} aria-hidden /></Link>
+              <Link href="/compete">Competition prep <ArrowUpRight size={18} aria-hidden /></Link>
+            </div>
+          </header>
+          <ChapterAlbum />
+        </div>
+        <div className="scoreboard">
+          <dl aria-label="Chapter at a glance" className="container-page">
             {site.stats.map((stat) => (
               <div key={stat.label}>
-                <dt className="text-xs font-semibold leading-snug text-pine-700 sm:text-sm">
-                  {stat.label}
-                </dt>
-                <dd className="mt-1 font-display text-3xl font-semibold tracking-tight text-pine-950 sm:text-4xl">
-                  {stat.value}
-                </dd>
+                <dt>{stat.label}</dt>
+                <dd>{stat.value}</dd>
               </div>
             ))}
           </dl>
         </div>
       </section>
       <section
-        className="container-page py-8 sm:py-10"
+        className="container-page chapter-life py-12 sm:py-20"
         aria-labelledby="chapter-life-heading"
       >
         <div className="flex flex-wrap items-baseline justify-between gap-4">
