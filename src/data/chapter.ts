@@ -282,7 +282,7 @@ export const OFFICERS: Officer[] = [
 export const JOIN_FAQS = [
   {
     q: "Who can join Sycamore DECA?",
-    a: "You can join in grades 9–12 at Sycamore High School if you’re taking a marketing class or have already taken one.",
+    a: "You can join in grades 9–12 at Sycamore High School if you’re currently taking a marketing class.",
   },
   {
     q: "When and where do we meet?",
@@ -305,38 +305,38 @@ export const JOIN_FAQS = [
 export const ROLEPLAY_SECTIONS = [
   {
     num: "01",
-    title: "Read the last question first",
+    title: "Read the performance indicators first",
     summary:
-      "What decision does the judge need to make? Write it at the top of your paper. Read the full case and mark your role, the judge’s role and any limits on time or money.",
+      "These are the skills the judge scores. Underline the action in each one, such as “explain,” “compare” or “recommend.”",
   },
   {
     num: "02",
-    title: "Turn each skill into an action",
+    title: "Read and understand the case",
     summary:
-      "Performance indicators (PIs) are the skills the judge scores. If one asks you to handle a complaint, say what you’d tell the customer and what you’d do next. Check the sample score sheet for your event’s point values.",
+      "Identify your role, the judge’s role and the problem you need to solve. Circle details that could change your plan, like a budget or deadline.",
   },
   {
     num: "03",
-    title: "Try the six-box outline",
+    title: "Plan your visuals",
     summary:
-      "Draw two columns and three rows. Use the first box for your opening and the last for the decision you want. Put one PI and a specific action in each middle box. Add or remove boxes to fit your prompt.",
+      "Choose a visual that helps the judge follow your idea. A timeline can show when each step happens, while a chart can compare costs.",
   },
   {
     num: "04",
-    title: "Budget your prep time",
+    title: "Write bullet points on the backs of your tents",
     summary:
-      "For a 10-minute practice round, spend two minutes reading, five outlining your answers and two checking costs or sketching a visual. Use the last minute to rehearse your first sentence.",
+      "Fold your paper into standing tents. Put the visual on the side facing the judge and short reminders on the side facing you.",
   },
   {
     num: "05",
-    title: "Show how the plan works",
+    title: "Give a clear, original solution",
     summary:
-      "If a sketch helps, keep it simple. For a pickup problem, draw the steps from order to handoff and mark where the mistake happened. Turn the paper toward the judge as you explain the fix.",
+      "Say what you recommend and why it fits this business. Use a detail from the case to explain what makes your idea different and how you’ll measure success.",
   },
   {
     num: "06",
-    title: "Ask for a decision",
+    title: "Present with confidence",
     summary:
-      "Name the person responsible, when they’ll start and how you’ll measure success. Ask for approval and leave time for questions. If the judge changes a constraint, explain how you’d adjust your plan.",
+      "Introduce yourself in character, make eye contact with the judge and use your visuals as you speak. Leave time for questions and finish by asking for a decision.",
   },
 ];

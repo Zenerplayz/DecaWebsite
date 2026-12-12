@@ -7,7 +7,7 @@ Next.js chapter website for Sycamore High School in Cincinnati. Use Node 22 or 2
 - The chapter links, officers, photos, FAQs and role-play tips live in `src/data/chapter.ts`. Review the roster, registration instructions and membership year each season.
 - The homepage and calendar fetch the public Google Calendar feed on the server. Pages revalidate every five minutes. Times display in Eastern time. An empty calendar and a failed request show different messages. The season overview intentionally omits dates.
 - The five unofficial question banks in `src/data/questions` use stable numeric IDs. Keep IDs unique and preserve them when correcting a question. The quiz shuffles choices, scores in the browser and stores past mistakes in local storage on that browser. A refresh ends the current session. There is no account or server-side score history.
-- The role-play guide includes an original case, a judge question and a sample response. Some chapter resources require a Google account. Confirm permissions with a student account before distributing them.
+- The role-play guide includes event time limits, six preparation steps and workshop resources. Some chapter resources require a Google account. Confirm permissions with a student account before distributing them.
 
 ## Release checks
 

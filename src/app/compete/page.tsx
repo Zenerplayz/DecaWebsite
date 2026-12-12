@@ -9,7 +9,7 @@ export default function CompetePage() {
       <PageHeader
         eyebrow="Competition practice"
         title="Prepare for Your Event"
-        description="Look up your event’s exam and time limits, then try a practice set or work through a case with a partner."
+        description="Look up your event’s exam and time limits, then try a practice set or review the role-play guide."
       />
 
       <section className="bg-stone-50 py-14 sm:py-16">
@@ -42,11 +42,10 @@ export default function CompetePage() {
                 Role-Play Guide
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-ink-700">
-                Plan a response to a customer complaint, take turns playing
-                the judge and compare your answer with an example.
+                Check your prep time, learn how to use performance indicators and watch sample presentations.
               </p>
               <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-pine-900">
-                Try the Practice Case
+                Read the Guide
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </span>
             </Link>

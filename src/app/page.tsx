@@ -359,8 +359,7 @@ export default async function HomePage() {
                 Practice Tests &amp; Role-Plays
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-stone-100/80">
-                Review questions you missed or grab a partner and practice
-                handling a customer complaint.
+                Review questions you missed or see how to plan and present a role-play.
               </p>
               <div className="mt-5 flex flex-wrap items-center gap-4">
                 <Link

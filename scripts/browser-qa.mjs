@@ -62,6 +62,7 @@ try {
       assert.equal(await button("Toggle menu").getAttribute("aria-expanded"), "false");
     }
     if (route === "/join") {
+      assert.equal(await page.getByText(/currently taking a marketing class/).count(), 2);
       const faq = page.locator("main button[aria-expanded=false]").first();
       const title = await faq.innerText();
       await faq.click();
@@ -75,8 +76,11 @@ try {
       await page.locator("dialog[open]").waitFor({ state:"hidden" });
     }
     if (route === "/compete/roleplay") {
-      await page.locator("details summary").first().click();
-      await page.locator("details[open]").first().waitFor();
+      assert.deepEqual(await page.locator("main tbody tr").evaluateAll(rows =>
+        rows.map(row => [...row.querySelectorAll("td")].map(cell => cell.textContent))
+      ), [["10 min", "10 min"], ["30 min", "15 min"], ["20 min", "10 min"]]);
+      assert.equal(await page.locator("main a[target='_blank']").count(), 6);
+      assert.equal(await page.getByText(/Northgate Outfitters/).count(), 0);
     }
   }
   for (const path of links) assert.equal((await context.request.get(path)).status(), 200, path);

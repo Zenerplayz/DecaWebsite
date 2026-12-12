@@ -1,9 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
-import { ArrowRight, ChevronDown, Mail } from "lucide-react";
-import { CHAPTER_LINKS, JOIN_FAQS } from "@/data/chapter";
+import { ChevronDown } from "lucide-react";
+import { JOIN_FAQS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
 
 export default function JoinPage() {
@@ -14,7 +13,7 @@ export default function JoinPage() {
       <PageHeader
         eyebrow="2026–27 Chapter Membership"
         title="Join Sycamore DECA"
-        description="Open to any Sycamore High School student in grades 9–12 who is taking or has taken a marketing class."
+        description="Open to any Sycamore High School student in grades 9–12 who is currently taking a marketing class."
       />
 
       <section className="bg-stone-50 py-14 sm:py-16">
@@ -38,28 +37,11 @@ export default function JoinPage() {
                 Step 02
               </span>
               <h2 className="text-xl font-bold text-ink-900">
-                Come to a meeting
+                Check your email
               </h2>
               <p className="text-sm leading-relaxed text-ink-700">
-                Check the calendar for the next meeting. If you don’t see a date,
-                email Mr. Steedly and ask when to come by.
+                Watch your school inbox for upcoming meetings, workshops and competition deadlines.
               </p>
-              <div className="flex flex-wrap gap-3 pt-1">
-                <Link
-                  href="/calendar"
-                  className="inline-flex items-center gap-1.5 rounded-sm bg-gold-500 px-4 py-2.5 text-xs font-bold text-pine-950 hover:bg-gold-400 transition-colors"
-                >
-                  See Meeting Dates
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
-                <a
-                  href={`mailto:${CHAPTER_LINKS.email}`}
-                  className="inline-flex items-center gap-1.5 rounded-sm border border-ink-900/20 px-4 py-2.5 text-xs font-bold text-ink-900 hover:border-pine-900 transition-colors"
-                >
-                  <Mail className="h-3.5 w-3.5" />
-                  Email Advisor
-                </a>
-              </div>
             </div>
           </div>
 

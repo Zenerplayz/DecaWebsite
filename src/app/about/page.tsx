@@ -13,7 +13,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About the Chapter"
         title="Meet Sycamore DECA"
-        description="At Sycamore High School, we practice business decisions together. You might pitch a new product one week and play the judge for a teammate the next."
+        description="At Sycamore DECA, we compete in business events and build skills for careers in marketing, finance, hospitality and management."
       />
 
       {/* STAGE FEATURE PHOTO */}
@@ -34,9 +34,7 @@ export default function AboutPage() {
               What we do at meetings
             </h2>
             <p className="text-sm leading-relaxed text-ink-700">
-              Our officers run workshops on exams and role-plays. Bring a
-              question you missed or a case you want to try. If you’re choosing
-              your first event, ask an officer to walk you through theirs.
+              At meetings, we cover everything from how a role-play works to exam tips and tricks. Our officers walk you through a case, explain what judges look for and share ways to narrow down answer choices.
             </p>
             <div className="grid grid-cols-2 gap-3 pt-2">
               <div className="border border-ink-900/15 bg-white p-4">
