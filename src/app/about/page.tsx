@@ -1,5 +1,6 @@
+import Image from "next/image";
 import { ArrowUpRight, Mail } from "lucide-react";
-import { CHAPTER_LINKS, OFFICERS } from "@/data/chapter";
+import { CHAPTER_LINKS, CLUSTER_TRACKS, OFFICERS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
 
 export default function AboutPage() {
@@ -11,15 +12,15 @@ export default function AboutPage() {
     <div>
       <PageHeader
         eyebrow="About the Chapter"
-        title="Ohio’s Largest DECA Chapter"
-        description="We prepare emerging leaders and entrepreneurs in marketing, finance, hospitality, and management — through competition, connection, and community."
+        title="Meet Sycamore DECA"
+        description="At Sycamore High School, we practice business decisions together. You might pitch a new product one week and play the judge for a teammate the next."
       />
 
       {/* STAGE FEATURE PHOTO */}
       <section className="bg-stone-50 py-14 sm:py-16 border-b border-stone-200">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 gap-8 lg:grid-cols-12 items-center">
           <div className="lg:col-span-7 overflow-hidden border border-ink-900/15 bg-white">
-            <img
+            <Image priority width={1050} height={450} sizes="(min-width: 1024px) 640px, 100vw"
               src="/images/awards-stage.jpg"
               alt="Sycamore DECA members on stage with award plaques at a chapter ceremony"
               className="aspect-[21/9] w-full object-cover object-center"
@@ -30,21 +31,21 @@ export default function AboutPage() {
               Sycamore High School · Great Oaks
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-ink-900">
-              Built by Students, Backed by Tradition
+              What we do at meetings
             </h2>
             <p className="text-sm leading-relaxed text-ink-700">
-              With 300+ active members, 125 State Qualifiers, and 40+ ICDC
-              Qualifiers, Sycamore DECA pairs peer mentorship with intensive
-              case-study and exam preparation across five career clusters.
+              Our officers run workshops on exams and role-plays. Bring a
+              question you missed or a case you want to try. If you’re choosing
+              your first event, ask an officer to walk you through theirs.
             </p>
             <div className="grid grid-cols-2 gap-3 pt-2">
               <div className="border border-ink-900/15 bg-white p-4">
-                <p className="font-display text-3xl font-bold text-pine-900">13</p>
+                <p className="font-display text-3xl font-bold text-pine-900">{OFFICERS.length}</p>
                 <p className="text-xs font-medium text-ink-700">Student Officers</p>
               </div>
               <div className="border border-ink-900/15 bg-white p-4">
-                <p className="font-display text-3xl font-bold text-pine-900">5</p>
-                <p className="text-xs font-medium text-ink-700">DECA Career Clusters</p>
+                <p className="font-display text-3xl font-bold text-pine-900">{CLUSTER_TRACKS.length}</p>
+                <p className="text-xs font-medium text-ink-700">Practice Subjects</p>
               </div>
             </div>
           </div>
@@ -106,7 +107,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-12 items-center border border-ink-900/15 bg-white p-6 sm:p-8">
             <div className="md:col-span-4 overflow-hidden bg-pine-950">
-              <img
+              <Image width={360} height={360} sizes="(min-width: 768px) 360px, 100vw"
                 src="/images/advisor-steedly.jpg"
                 alt="Chapter advisor Mr. Steedly at the Cincinnati Open tennis tournament"
                 className="aspect-square w-full object-cover"
@@ -120,10 +121,9 @@ export default function AboutPage() {
                 Mr. Steedly
               </h2>
               <p className="text-sm leading-relaxed text-ink-700">
-                Every meeting, fundraiser, and competition entry passes through
-                Room 1243 in the marketing wing. Mr. Steedly teaches the
-                chapter’s business courses and helps members prepare for exams,
-                role-plays, and competition travel.
+                Mr. Steedly advises the chapter and helps members prepare for
+                competition. Stop by Room 1243 in the marketing wing to ask
+                about joining, registering for an event or traveling with the team.
               </p>
               <div className="pt-2 flex flex-wrap gap-4">
                 <a

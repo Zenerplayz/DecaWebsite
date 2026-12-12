@@ -4,12 +4,13 @@
 
 @layer base {
   html {
-    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
     background-color: #faf9f6;
     color: #111814;
   }
 
   body {
+    overflow-wrap: anywhere;
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
@@ -21,4 +22,37 @@
 
 .font-mono-label {
   font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html:has(dialog:modal) {
+  overflow: hidden;
+}
+
+:is(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid #0c2418;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px white;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .photo-preview[open], .mobile-nav {
+    animation: reveal 160ms ease-out;
+  }
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .group:hover .transition-transform {
+    transform: none;
+  }
 }

@@ -1,0 +1,136 @@
+import { chromium } from "playwright";
+import { AxeBuilder } from "@axe-core/playwright";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const base = process.env.QA_URL || "http://127.0.0.1:3188";
+const browser = await chromium.launch({ channel: process.env.QA_BROWSER || undefined });
+const context = await browser.newContext({ baseURL: base, reducedMotion: "reduce" });
+const page = await context.newPage();
+page.setDefaultTimeout(12000);
+const failures = [];
+page.on("pageerror", err => failures.push(err.message));
+page.on("response", res => {
+  if (res.url().startsWith(base) && res.status() >= 400) failures.push(res.url());
+});
+const button = name => page.getByRole("button", { name }).first();
+const click = name => button(name).click();
+async function inspect(name) {
+  const widths = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
+  if (widths[0] > widths[1]) failures.push([name, widths]);
+  const scan = new AxeBuilder({page});
+  if (name === "/calendar") {
+    const iframe = page.locator("iframe[title='Sycamore DECA Google Calendar']");
+    const src = await iframe.getAttribute("src");
+    assert.equal(new URL(src).hostname, "calendar.google.com");
+    assert(await page.locator("main a").evaluateAll((links, url)=>links.some(link=>link.href===url), src));
+    // Google owns the cross-origin document. Surface its issues separately.
+    const embedded = await new AxeBuilder({page}).analyze();
+    console.log("Google Calendar frame", embedded.violations.flatMap(v =>
+      v.nodes.filter(n=>n.target.length>1).map(n=>[v.id,n.target])));
+    scan.exclude("iframe");
+  }
+  const { violations } = await scan.analyze();
+  for (const v of violations.filter(v => ["critical","serious"].includes(v.impact))) {
+    failures.push([name, v.id, v.nodes.length, v.nodes[0].html.slice(0,150), v.nodes[0].failureSummary]);
+  }
+  console.log(name, widths, violations.map(v=>v.id));
+}
+try {
+  const links = new Set();
+  for (const route of ["/", "/about", "/join", "/socials", "/calendar", "/compete", "/compete/roleplay", "/compete/practice?cluster=finance"]) {
+    await page.setViewportSize({ width: 1366, height: 900 });
+    const res = await page.goto(route, {waitUntil:"domcontentloaded"});
+    assert.equal(res.status(), 200);
+    await page.locator("main h1").first().waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    for (const width of [1366, 768, 375, 320]) {
+      await page.setViewportSize({ width, height: 840 });
+      if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) failures.push([route, width, "overflow"]);
+    }
+    await inspect(route);
+    const paths = await page.locator("a[href^='/']").evaluateAll(a => a.map(link=>link.pathname));
+    paths.forEach(path=>links.add(path));
+    await page.locator("main img").evaluateAll(imgs=>Promise.all(imgs.map(img=>{
+      img.loading = "eager";
+      return img.decode();
+    })));
+    if (route === "/") {
+      await click("Toggle menu");
+      await page.locator("nav:visible").first().waitFor();
+      await page.keyboard.press("Escape");
+      assert.equal(await button("Toggle menu").getAttribute("aria-expanded"), "false");
+    }
+    if (route === "/join") {
+      const faq = page.locator("main button[aria-expanded=false]").first();
+      const title = await faq.innerText();
+      await faq.click();
+      assert.equal(await button(title).getAttribute("aria-expanded"), "true");
+    }
+    if (route === "/socials") {
+      const photo = page.locator("button[aria-haspopup=dialog]").first();
+      await photo.click();
+      await page.locator("dialog[open]").waitFor();
+      await page.keyboard.press("Escape");
+      await page.locator("dialog[open]").waitFor({ state:"hidden" });
+    }
+    if (route === "/compete/roleplay") {
+      await page.locator("details summary").first().click();
+      await page.locator("details[open]").first().waitFor();
+    }
+  }
+  for (const path of links) assert.equal((await context.request.get(path)).status(), 200, path);
+  console.log("Internal links", links.size);
+  await button(/^Start Finance/).waitFor();
+  await page.evaluate(() => localStorage.setItem("sycamore-deca-mistakes-v1", '{"marketing":3}'));
+  await page.goto("/compete/practice?cluster=invalid");
+  await click(/^10 Qs/i);
+  await click(/^Start Marketing/);
+  const bank = JSON.parse(readFileSync("src/data/questions/marketing.ts","utf8").match(/=\s*(\[[\s\S]*\]);?\s*$/)[1]);
+  const prompt = page.locator('[aria-label="Practice question"] h2');
+  async function answer(correct) {
+    const text = await prompt.innerText();
+    const q = bank.find(item => item.prompt.replace(/\s+/g," ").trim() === text.replace(/\s+/g," ").trim());
+    assert(q, text);
+    await page.getByText(q.choices[(q.correctIndex + (correct ? 0 : 1)) % 4], {exact:true}).first().click();
+    await page.getByRole("status").filter({hasText:correct ? /^Correct/i : /^Incorrect/i}).waitFor();
+  }
+  await answer(false);
+  await inspect("Study");
+  await page.keyboard.press("ArrowRight");
+  await button("Question 2, unanswered").waitFor();
+  await answer(true);
+  await click(/Done Practicing/i);
+  await page.getByText("1 / 10 correct").waitFor();
+  await inspect("Results");
+  await click(/Switch Cluster/i);
+  await page.reload();
+  await click(/Retry past mistakes/i);
+  await answer(true);
+  await click(/Done Practicing/i);
+  await click(/Switch Cluster/i);
+  await page.reload();
+  await button(/^Start Marketing/).waitFor();
+  assert.equal(await button(/Retry past mistakes/i).count(),0);
+  await page.clock.install();
+  await click(/^100 Qs/i);
+  await click(/Exam · 60 min/i);
+  await click(/^Start Marketing/);
+  await prompt.waitFor();
+  await page.keyboard.press("Control+a");
+  await button("Question 1, unanswered").waitFor();
+  await page.keyboard.press("a");
+  await button("Question 1, answered").waitFor();
+  page.once("dialog", dialog => dialog.dismiss());
+  await click(/Done Practicing/i);
+  await prompt.waitFor();
+  await page.clock.fastForward(3601000);
+  await page.getByText(/Attempted 1 of 100/i).waitFor();
+  console.log("Study, scoring, mistakes, exam and timeout passed");
+} finally {
+  await browser.close();
+  if (failures.length) {
+    console.error(failures);
+    process.exitCode = 1;
+  }
+}

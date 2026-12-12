@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import {
@@ -38,7 +38,7 @@ type ReviewFilter = "all" | "missed" | "correct";
 
 const OPTION_LETTERS = ["A", "B", "C", "D"] as const;
 const MISTAKES_STORAGE_KEY = "sycamore-deca-mistakes-v1";
-const EXAM_DURATION_SECONDS = 60 * 60; // 60:00 official DECA cluster exam
+const EXAM_DURATION_SECONDS = 60 * 60;
 
 type MistakesStore = Partial<Record<ClusterSlug, number[]>>;
 
@@ -80,7 +80,15 @@ function readMistakesStore(): MistakesStore {
   try {
     const raw = window.localStorage.getItem(MISTAKES_STORAGE_KEY);
     if (!raw) return {};
-    return JSON.parse(raw) as MistakesStore;
+    const parsed = JSON.parse(raw);
+    const store: MistakesStore = {};
+    for (const { slug } of CLUSTER_TRACKS) {
+      const ids = parsed?.[slug];
+      if (!isValidCluster(slug) || !Array.isArray(ids)) continue;
+      const saved = new Set(ids);
+      store[slug] = getClusterQuestions(slug).filter(q => saved.has(q.id)).map(q => q.id);
+    }
+    return store;
   } catch {
     return {};
   }
@@ -111,6 +119,8 @@ function PracticeContent() {
   const [sessionTitle, setSessionTitle] = useState<string>("");
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
+  const startedAt = useRef(0);
+  const panel = useRef<HTMLDivElement>(null);
   const [elapsedSeconds, setElapsedSeconds] = useState(0);
   const [reviewFilter, setReviewFilter] = useState<ReviewFilter>("all");
   const [mistakesStore, setMistakesStore] = useState<MistakesStore>({});
@@ -199,16 +209,16 @@ function PracticeContent() {
 
   useEffect(() => {
     if (stage !== "active") return;
-    const timer = window.setInterval(() => {
-      setElapsedSeconds((prev) => {
-        const next = prev + 1;
-        if (practiceMode === "exam" && next >= EXAM_DURATION_SECONDS) {
-          return EXAM_DURATION_SECONDS;
-        }
-        return next;
-      });
-    }, 1000);
-    return () => window.clearInterval(timer);
+    const tick = () => {
+      const seconds = Math.max(0, Math.floor((Date.now() - startedAt.current) / 1000));
+      setElapsedSeconds(practiceMode === "exam" ? Math.min(seconds, EXAM_DURATION_SECONDS) : seconds);
+    };
+    const timer = window.setInterval(tick, 1000);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", tick);
+    };
   }, [stage, practiceMode]);
 
   useEffect(() => {
@@ -235,6 +245,7 @@ function PracticeContent() {
     }
     if (selected.length === 0) return;
 
+    startedAt.current = Date.now();
     setSessionQuestions(selected);
     setSessionTitle(customLabel ?? activeClusterMeta.name);
     setCurrentIndex(0);
@@ -259,6 +270,10 @@ function PracticeContent() {
 
   const selectAnswer = useCallback(
     (question: PracticeQuestion, choiceIndex: number) => {
+      if (practiceMode === "exam" && Date.now() - startedAt.current >= EXAM_DURATION_SECONDS * 1000) {
+        setElapsedSeconds(EXAM_DURATION_SECONDS);
+        return;
+      }
       setAnswers((prev) => ({
         ...prev,
         [question.id]: choiceIndex,
@@ -275,6 +290,7 @@ function PracticeContent() {
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (
+        e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.repeat ||
         e.target instanceof HTMLInputElement ||
         e.target instanceof HTMLTextAreaElement
       ) {
@@ -349,8 +365,8 @@ function PracticeContent() {
     }
 
     const breakdown = Array.from(byTypeMap.values()).sort((a, b) => {
-      const accA = a.total > 0 ? a.correct / a.total : 0;
-      const accB = b.total > 0 ? b.correct / b.total : 0;
+      const accA = a.attempted ? a.correct / a.attempted : 2;
+      const accB = b.attempted ? b.correct / b.attempted : 2;
       return accA - accB;
     });
 
@@ -383,6 +399,20 @@ function PracticeContent() {
       ? availablePool.length
       : Math.min(lengthChoice, availablePool.length);
 
+  useEffect(() => {
+    if (stage === "setup" && !sessionQuestions.length) return;
+    panel.current?.focus({ preventScroll: true });
+    panel.current?.scrollIntoView({ block: "start", behavior: "instant" });
+  }, [stage, currentIndex, sessionQuestions]);
+
+  function requestFinish() {
+    const skipped = sessionQuestions.length - answeredCount;
+    if (practiceMode === "exam" && skipped && !window.confirm(
+      `Submit with ${skipped} unanswered? They count against your score.`
+    )) return;
+    finishPracticing();
+  }
+
   const remainingExamSeconds = Math.max(0, EXAM_DURATION_SECONDS - elapsedSeconds);
   const lowTimeWarning =
     practiceMode === "exam" && remainingExamSeconds <= 300;
@@ -390,9 +420,9 @@ function PracticeContent() {
   return (
     <div>
       <PageHeader
-        eyebrow={`Single-Cluster Exam Prep · ${practiceQuestions.length.toLocaleString()} Questions`}
+        eyebrow={`Practice bank · ${practiceQuestions.length.toLocaleString("en-US")} Questions`}
         title="Practice Tests"
-        description="Practice one DECA career cluster at a time across 1,738 State-level questions — with balanced A–D options, Past Mistakes tracking, 60-minute exam mode, and per-topic breakdowns."
+        description="Pick a cluster and a set length. Study mode explains each answer as you go. Exam mode gives you 60 minutes and saves feedback for the end."
       />
 
       <section className="bg-stone-50 py-10 sm:py-14">
@@ -410,8 +440,7 @@ function PracticeContent() {
               <span className="inline-flex items-center gap-1.5">
                 <Info className="h-3.5 w-3.5 text-gold-600 shrink-0" />
                 <span>
-                  1,738 independent State-style study questions (not copyrighted
-                  DECA Inc. booklets).
+                  These are unofficial practice questions.
                 </span>
               </span>
               <a
@@ -420,21 +449,21 @@ function PracticeContent() {
                 rel="noreferrer"
                 className="font-bold text-pine-900 underline underline-offset-2 hover:text-gold-600"
               >
-                Official DECA.org Samples ↗
+                Official DECA events and samples ↗
               </a>
             </div>
           </div>
 
           {/* ===================== STAGE 1: SETUP ===================== */}
           {stage === "setup" && (
-            <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <div ref={panel} tabIndex={-1} aria-label="Practice settings" className="grid grid-cols-1 gap-8 lg:grid-cols-12">
               <div className="lg:col-span-8 space-y-6">
                 <div className="border border-ink-900/15 bg-white p-6">
                   <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-600">
                     Step 01 · Choose One Cluster
                   </p>
                   <h2 className="mt-1 text-xl font-bold text-ink-900">
-                    Focus on one DECA exam cluster at a time
+                    Choose the cluster for your event.
                   </h2>
 
                   <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -446,6 +475,7 @@ function PracticeContent() {
                       return (
                         <button
                           key={track.slug}
+                      aria-pressed={isSelected}
                           type="button"
                           onClick={() =>
                             setSelectedCluster(track.slug as ClusterSlug)
@@ -523,6 +553,7 @@ function PracticeContent() {
                         return (
                           <button
                             key={level.id}
+                        aria-pressed={active}
                             type="button"
                             onClick={() => setDifficultyFilter(level.id)}
                             className={`rounded-sm border px-3 py-1.5 text-xs font-semibold transition-colors ${
@@ -547,7 +578,7 @@ function PracticeContent() {
                         [
                           { id: 10, label: "10 Qs" },
                           { id: 25, label: "25 Qs" },
-                          { id: 100, label: "100 Qs (DECA)" },
+                          { id: 100, label: "100 Qs" },
                           { id: "all", label: `All (${availablePool.length})` },
                         ] as const
                       ).map((opt) => {
@@ -555,6 +586,7 @@ function PracticeContent() {
                         return (
                           <button
                             key={String(opt.id)}
+                        aria-pressed={active}
                             type="button"
                             onClick={() => setLengthChoice(opt.id)}
                             className={`rounded-sm border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
@@ -577,7 +609,8 @@ function PracticeContent() {
                     <div className="mt-3 grid grid-cols-2 gap-1.5">
                       <button
                         type="button"
-                        onClick={() => setPracticeMode("instant")}
+                        aria-pressed={practiceMode === "instant"}
+                      onClick={() => setPracticeMode("instant")}
                         className={`rounded-sm border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
                           practiceMode === "instant"
                             ? "border-pine-900 bg-pine-900 text-white"
@@ -591,16 +624,17 @@ function PracticeContent() {
                       </button>
                       <button
                         type="button"
-                        onClick={() => setPracticeMode("exam")}
+                        aria-pressed={practiceMode === "exam"}
+                      onClick={() => setPracticeMode("exam")}
                         className={`rounded-sm border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
                           practiceMode === "exam"
                             ? "border-pine-900 bg-pine-900 text-white"
                             : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
                         }`}
                       >
-                        60:00 Exam
+                        Exam · 60 min
                         <span className="block text-[10px] font-normal opacity-80">
-                          Timed sim
+                          Feedback at the end
                         </span>
                       </button>
                     </div>
@@ -621,13 +655,13 @@ function PracticeContent() {
                     {targetSessionCount} questions pulled from{" "}
                     {availablePool.length} matching ·{" "}
                     {practiceMode === "instant"
-                      ? "Instant rationales"
-                      : "60:00 timed DECA simulation"}
+                      ? "Feedback after each answer"
+                      : "60 minutes for this set"}
                   </p>
 
                   <div className="mt-5 border-t border-white/15 pt-4">
                     <p className="font-mono-label text-[11px] uppercase tracking-wider text-stone-200/75 mb-2.5">
-                      Question Types Covered ({categoriesInPool.length})
+                      Topics in the question bank ({categoriesInPool.length})
                     </p>
                     <div className="flex flex-wrap gap-1.5">
                       {categoriesInPool.map((area) => (
@@ -656,11 +690,11 @@ function PracticeContent() {
                       <div className="flex items-center justify-between text-xs">
                         <span className="inline-flex items-center gap-1.5 font-semibold text-gold-400">
                           <History className="h-3.5 w-3.5" />
-                          Saved Past Mistakes ({savedMistakesForCluster.length})
+                          Past mistakes on this device ({savedMistakesForCluster.length})
                         </span>
                         <button
                           type="button"
-                          onClick={clearClusterMistakes}
+                          onClick={() => { if (window.confirm("Clear saved mistakes for this cluster?")) clearClusterMistakes(); }}
                           className="inline-flex items-center gap-1 text-[11px] text-stone-200/70 hover:text-white"
                         >
                           <Trash2 className="h-3 w-3" />
@@ -677,7 +711,7 @@ function PracticeContent() {
                         }
                         className="flex w-full items-center justify-center gap-2 rounded-sm border border-gold-400/60 bg-pine-950 px-4 py-2.5 text-xs font-bold text-gold-400 transition-colors hover:bg-pine-800"
                       >
-                        Drill Past Mistakes ({savedMistakesForCluster.length})
+                        Retry past mistakes ({savedMistakesForCluster.length})
                         <ArrowRight className="h-3.5 w-3.5" />
                       </button>
                     </div>
@@ -689,14 +723,14 @@ function PracticeContent() {
 
           {/* ===================== STAGE 2: ACTIVE QUESTION UI ===================== */}
           {stage === "active" && currentQuestion && (
-            <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 items-start">
+            <div ref={panel} tabIndex={-1} aria-label="Practice question" className="grid grid-cols-1 gap-6 lg:grid-cols-12 items-start">
               {/* Main Focused Question Card */}
               <div className="lg:col-span-8 space-y-4">
                 {lowTimeWarning && (
                   <div className="flex items-center gap-2 border border-amber-500 bg-amber-50 px-4 py-2.5 text-xs font-semibold text-amber-950">
                     <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0" />
                     <span>
-                      Under 5 minutes remaining in your 60-minute exam timer.
+                      Five minutes or less remaining.
                     </span>
                   </div>
                 )}
@@ -713,6 +747,7 @@ function PracticeContent() {
                       </span>
                     </div>
                     <span className="font-mono-label text-xs font-semibold text-stone-200">
+                      {practiceMode === "exam" && <span className="lg:hidden">{formatSeconds(remainingExamSeconds)} left · </span>}
                       Question {String(currentIndex + 1).padStart(2, "0")} /{" "}
                       {String(sessionQuestions.length).padStart(2, "0")}
                     </span>
@@ -752,7 +787,7 @@ function PracticeContent() {
                               "border-red-600 bg-red-600 text-white";
                           } else {
                             cardClasses =
-                              "border-stone-200 bg-white text-ink-500 opacity-75";
+                              "border-stone-200 bg-white text-ink-700";
                             badgeClasses =
                               "border-stone-200 bg-stone-100 text-ink-500";
                           }
@@ -766,6 +801,7 @@ function PracticeContent() {
                         return (
                           <button
                             key={choice}
+                            aria-pressed={isPicked}
                             type="button"
                             disabled={practiceMode === "instant" && hasAnswered}
                             onClick={() => selectAnswer(currentQuestion, idx)}
@@ -797,9 +833,9 @@ function PracticeContent() {
 
                     {practiceMode === "instant" &&
                       answers[currentQuestion.id] !== undefined && (
-                        <div className="mt-6 border-l-4 border-gold-500 bg-stone-100 p-4">
+                        <div role="status" className="mt-6 border-l-4 border-gold-500 bg-stone-100 p-4">
                           <p className="font-mono-label text-[11px] font-bold uppercase tracking-wider text-pine-900">
-                            DECA Rationale · {currentQuestion.category}
+                            {answers[currentQuestion.id] === currentQuestion.correctIndex ? "Correct" : "Incorrect"} · Answer {OPTION_LETTERS[currentQuestion.correctIndex]}
                           </p>
                           <p className="mt-1 text-sm leading-relaxed text-ink-900">
                             {currentQuestion.explanation}
@@ -822,10 +858,10 @@ function PracticeContent() {
                       Previous
                     </button>
 
-                    <div className="flex items-center gap-2.5">
+                    <div className="flex flex-wrap items-center gap-2.5">
                       <button
                         type="button"
-                        onClick={finishPracticing}
+                        onClick={requestFinish}
                         className="inline-flex items-center gap-1.5 rounded-sm border border-pine-900/25 bg-white px-4 py-2 text-xs font-bold text-pine-900 hover:border-pine-900 hover:bg-pine-50"
                       >
                         <Flag className="h-3.5 w-3.5 text-gold-600" />
@@ -848,7 +884,7 @@ function PracticeContent() {
                       ) : (
                         <button
                           type="button"
-                          onClick={finishPracticing}
+                          onClick={requestFinish}
                           className="inline-flex items-center gap-1.5 rounded-sm bg-gold-500 px-4 py-2 text-xs font-bold text-pine-950 hover:bg-gold-400"
                         >
                           Finish &amp; See Breakdown
@@ -883,7 +919,9 @@ function PracticeContent() {
                     </div>
                     <button
                       type="button"
-                      onClick={() => setStage("setup")}
+                      onClick={() => {
+                        if (!answeredCount || window.confirm("Leave this set and discard your score?")) setStage("setup");
+                      }}
                       className="text-xs font-semibold text-pine-900 underline underline-offset-4 hover:text-gold-600"
                     >
                       Switch
@@ -945,6 +983,8 @@ function PracticeContent() {
                         return (
                           <button
                             key={q.id}
+                            aria-current={isCurrent ? "step" : undefined}
+                            aria-label={`Question ${idx + 1}, ${!isAnswered ? "unanswered" : practiceMode === "exam" ? "answered" : isCorrect ? "correct" : "incorrect"}`}
                             type="button"
                             onClick={() => setCurrentIndex(idx)}
                             className={`h-9 border font-mono-label text-xs font-bold transition-all ${tileStyle} ${
@@ -962,7 +1002,7 @@ function PracticeContent() {
 
                   <button
                     type="button"
-                    onClick={finishPracticing}
+                    onClick={requestFinish}
                     className="flex w-full items-center justify-center gap-2 rounded-sm bg-gold-500 px-4 py-3 text-sm font-bold text-pine-950 hover:bg-gold-400 transition-colors"
                   >
                     <BarChart3 className="h-4 w-4" />
@@ -975,7 +1015,7 @@ function PracticeContent() {
 
           {/* ===================== STAGE 3: SUMMARY & BREAKDOWN ===================== */}
           {stage === "summary" && (
-            <div className="space-y-8">
+            <div ref={panel} tabIndex={-1} aria-label="Results" className="space-y-8">
               {/* Top Score Hero Card */}
               <div className="border border-pine-900 bg-pine-900 p-6 sm:p-8 text-white">
                 <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
@@ -1001,7 +1041,7 @@ function PracticeContent() {
                   <div className="flex flex-wrap gap-3">
                     {summaryStats.breakdown[0] &&
                       summaryStats.breakdown[0].correct <
-                        summaryStats.breakdown[0].total && (
+                        summaryStats.breakdown[0].attempted && (
                         <button
                           type="button"
                           onClick={() =>
@@ -1016,7 +1056,7 @@ function PracticeContent() {
                           className="inline-flex items-center gap-2 rounded-sm bg-gold-500 px-4 py-2.5 text-xs font-bold text-pine-950 hover:bg-gold-400 transition-colors"
                         >
                           <Sparkles className="h-3.5 w-3.5" />
-                          Drill Weakest Type ({summaryStats.breakdown[0].area})
+                          Practice this topic ({summaryStats.breakdown[0].area})
                         </button>
                       )}
                     {summaryStats.attempted > summaryStats.correct && (
@@ -1063,23 +1103,22 @@ function PracticeContent() {
                 <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between border-b border-stone-200 pb-4">
                   <div>
                     <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-600">
-                      Performance by Question Type
+                      Study priorities
                     </p>
                     <h2 className="mt-1 font-display text-3xl font-extrabold uppercase tracking-tight text-ink-900">
-                      DECA Instructional Area Breakdown
+                      Results by topic
                     </h2>
                   </div>
                   <p className="text-xs text-ink-500">
-                    Sorted from lowest accuracy to highest. Missed items are
-                    saved automatically to Past Mistakes.
+                    Your overall score includes skipped questions. Topic scores use only the questions you answered. Incorrect answers go into Past Mistakes.
                   </p>
                 </div>
 
                 <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
                   {summaryStats.breakdown.map((row) => {
                     const pct =
-                      row.total > 0
-                        ? Math.round((row.correct / row.total) * 100)
+                      row.attempted > 0
+                        ? Math.round((row.correct / row.attempted) * 100)
                         : 0;
                     const isUntouched = row.attempted === 0;
 
@@ -1126,10 +1165,9 @@ function PracticeContent() {
 
                         <div className="flex items-center justify-between font-mono-label text-xs text-ink-700">
                           <span>
-                            {row.correct}/{row.total} correct ({row.attempted}{" "}
-                            answered)
+                            {row.correct} correct · {row.attempted} answered · {row.total - row.attempted} skipped
                           </span>
-                          <span className="font-bold text-ink-900">{pct}%</span>
+                          <span className="font-bold text-ink-900">{isUntouched ? "—" : `${pct}%`}</span>
                         </div>
                       </div>
                     );
@@ -1141,7 +1179,7 @@ function PracticeContent() {
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <h2 className="font-display text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-ink-900">
-                    Answer Review &amp; Rationales
+                    Review your answers
                   </h2>
 
                   <div className="flex flex-wrap gap-2">
@@ -1162,6 +1200,7 @@ function PracticeContent() {
                     ).map((tab) => (
                       <button
                         key={tab.id}
+                        aria-pressed={reviewFilter === tab.id}
                         type="button"
                         onClick={() => setReviewFilter(tab.id)}
                         className={`rounded-sm border px-3 py-1.5 text-xs font-semibold transition-colors ${
@@ -1176,7 +1215,7 @@ function PracticeContent() {
                   </div>
                 </div>
 
-                {filteredReviewQuestions.map((q, idx) => {
+                {filteredReviewQuestions.map((q) => {
                   const picked = answers[q.id];
                   const isCorrect = picked === q.correctIndex;
                   const wasSkipped = picked === undefined;
@@ -1214,7 +1253,7 @@ function PracticeContent() {
                       </div>
 
                       <p className="text-sm sm:text-base font-bold text-ink-900">
-                        {idx + 1}. {q.prompt}
+                        {sessionQuestions.indexOf(q) + 1}. {q.prompt}
                       </p>
 
                       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 text-xs">
@@ -1269,7 +1308,7 @@ export default function PracticePage() {
     <Suspense
       fallback={
         <div className="mx-auto max-w-6xl px-4 py-16 text-sm text-ink-700">
-          Loading practice test workspace...
+          Loading questions…
         </div>
       }
     >

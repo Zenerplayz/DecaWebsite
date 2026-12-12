@@ -21,7 +21,7 @@ export function Footer() {
           </div>
 
           <nav
-            className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-stone-200/80"
+            className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium text-stone-200/90 [&_a]:py-2"
             aria-label="Footer navigation"
           >
             <Link href="/about" className="hover:text-gold-400 transition-colors">
@@ -52,7 +52,7 @@ export function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-[11px] text-stone-200/60">
-          <p>© 2026 Great Oaks Sycamore DECA. Home to Ohio’s largest chapter.</p>
+          <p>© 2026 Great Oaks Sycamore DECA.</p>
           <p>A student-run chapter site. Not affiliated with DECA Inc.</p>
         </div>
       </div>

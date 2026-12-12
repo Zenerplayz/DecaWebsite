@@ -6,10 +6,11 @@ import { PageHeader } from "@/components/PageHeader";
 export const revalidate = 300;
 
 export default async function CalendarPage() {
-  const { events: liveEvents } = await getUpcomingEvents(8);
+  const { events: liveEvents, synced } = await getUpcomingEvents(8);
   const hasLiveEvents = liveEvents.length > 0;
   const displayRows = hasLiveEvents
     ? liveEvents.map((e) => ({
+        id: e.id,
         badge: e.badge,
         title: e.title,
         detail: e.location ? `${e.timeLabel} · ${e.location}` : e.timeLabel,
@@ -21,20 +22,20 @@ export default async function CalendarPage() {
       <PageHeader
         eyebrow="Chapter Schedule"
         title="Calendar & Competition Season"
-        description="Competitions, deadlines, field trips, and workshops — synced directly with the Sycamore DECA Google Calendar."
+        description="Check the chapter calendar for meetings, workshops, trips and competition deadlines. Times are Eastern."
       />
 
       <section className="bg-stone-50 py-14 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
           <div className="lg:col-span-5 space-y-5">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2.5">
+            <div className="flex flex-wrap gap-3 items-center justify-between">
+              <div className="flex flex-wrap items-center gap-2.5">
                 <h2 className="font-display text-2xl font-extrabold uppercase tracking-tight text-ink-900">
-                  {hasLiveEvents ? "Upcoming Events" : "Key Season Dates"}
+                  {hasLiveEvents ? "Upcoming Events" : "Competition season"}
                 </h2>
                 {hasLiveEvents && (
                   <span className="rounded-sm bg-pine-50 px-2 py-0.5 font-mono-label text-[10px] font-bold uppercase text-pine-900">
-                    Live ICS Sync
+                    Google Calendar
                   </span>
                 )}
               </div>
@@ -49,10 +50,17 @@ export default async function CalendarPage() {
               </a>
             </div>
 
+            {!hasLiveEvents && (
+              <p className="mb-3 text-sm text-ink-700">
+                {synced
+                  ? "No upcoming events are listed. Check back for dates."
+                  : "We couldn’t load upcoming events. Check Google Calendar for dates."}
+              </p>
+            )}
             <div className="divide-y divide-ink-900/15 border border-ink-900/15 bg-white">
               {displayRows.map((item) => (
                 <div
-                  key={`${item.badge}-${item.title}`}
+                  key={"id" in item ? String(item.id) : item.badge}
                   className="flex items-center gap-3.5 p-4"
                 >
                   <span className="inline-flex w-24 shrink-0 items-center justify-center whitespace-nowrap rounded-sm bg-gold-500 px-2 py-1.5 font-mono-label text-[11px] font-bold uppercase text-pine-950">
@@ -83,7 +91,7 @@ export default async function CalendarPage() {
                     rel="noreferrer"
                     className="mt-3 inline-flex items-center gap-1.5 rounded-sm bg-pine-900 px-3.5 py-2 text-xs font-bold text-white hover:bg-pine-800 transition-colors"
                   >
-                    Launch Google Calendar
+                    View in Google Calendar
                     <ArrowUpRight className="h-3.5 w-3.5 text-gold-400" />
                   </a>
                 </div>

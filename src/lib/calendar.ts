@@ -1,3 +1,4 @@
+import { TZDate } from "@date-fns/tz";
 import ICAL from "ical.js";
 import { CHAPTER_LINKS } from "@/data/chapter";
 
@@ -49,13 +50,23 @@ export function parseUpcomingEvents(
   const results = new Map<string, ChapterEvent>();
   const components = calendar.getAllSubcomponents("vevent");
 
+  // Unzoned chapter events must display the same on a UTC host and in Ohio.
+  function instant(time: ICAL.Time, event: ICAL.Event) {
+    if (time.zone !== ICAL.Timezone.localTimezone) return time.toJSDate();
+    const zone = event.component.getFirstProperty("dtstart")?.getParameter("tzid");
+    return new Date(TZDate.tz(
+      typeof zone === "string" ? zone : "America/New_York",
+      time.year, time.month - 1, time.day, time.hour, time.minute, time.second
+    ).getTime());
+  }
+
   function add(event: ICAL.Event, start: ICAL.Time, end: ICAL.Time) {
     if (event.component.getFirstPropertyValue("status") === "CANCELLED") return;
     const allDay = start.isDate;
     const startValue = allDay
       ? start.toString()
-      : start.toJSDate().toISOString();
-    const endValue = allDay ? end.toString() : end.toJSDate().toISOString();
+      : instant(start, event).toISOString();
+    const endValue = allDay ? end.toString() : instant(end, event).toISOString();
 
     if (allDay ? endValue <= today : Date.parse(endValue) <= now.getTime()) {
       return;
@@ -87,7 +98,7 @@ export function parseUpcomingEvents(
     let exhausted = false;
     for (let count = 0; count < 50000; count++) {
       const next = iterator.next();
-      if (!next || next.toJSDate().getTime() > horizon) {
+      if (!next || instant(next, event).getTime() > horizon) {
         exhausted = true;
         break;
       }

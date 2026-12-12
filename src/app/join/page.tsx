@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, ChevronDown, Mail } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ChevronDown, Mail } from "lucide-react";
 import { CHAPTER_LINKS, JOIN_FAQS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
 
@@ -27,8 +28,8 @@ export default function JoinPage() {
                 Visit Mr. Steedly in Room 1243
               </h2>
               <p className="text-sm leading-relaxed text-ink-700">
-                Stop by the marketing wing classroom to get registered with the
-                chapter and pick your career cluster.
+                Stop by the marketing wing to register. If you’re unsure which
+                class counts or whether you can still join this year, ask Mr. Steedly.
               </p>
             </div>
 
@@ -37,22 +38,20 @@ export default function JoinPage() {
                 Step 02
               </span>
               <h2 className="text-xl font-bold text-ink-900">
-                Submit the Interest Form &amp; Follow @sycamore.deca
+                Come to a meeting
               </h2>
               <p className="text-sm leading-relaxed text-ink-700">
-                Fill out the chapter sign-up form and follow chapter announcements
-                for competition dates and officer workshops.
+                Check the calendar for the next meeting. If you don’t see a date,
+                email Mr. Steedly and ask when to come by.
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
-                <a
-                  href={CHAPTER_LINKS.joinFormUrl}
-                  target="_blank"
-                  rel="noreferrer"
+                <Link
+                  href="/calendar"
                   className="inline-flex items-center gap-1.5 rounded-sm bg-gold-500 px-4 py-2.5 text-xs font-bold text-pine-950 hover:bg-gold-400 transition-colors"
                 >
-                  Open Sign-Up Form
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
+                  See Meeting Dates
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
                 <a
                   href={`mailto:${CHAPTER_LINKS.email}`}
                   className="inline-flex items-center gap-1.5 rounded-sm border border-ink-900/20 px-4 py-2.5 text-xs font-bold text-ink-900 hover:border-pine-900 transition-colors"

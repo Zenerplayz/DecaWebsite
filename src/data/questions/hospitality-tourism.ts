@@ -306,7 +306,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "clusterId": "hospitality-tourism",
     "category": "Food Service",
     "difficulty": "easy",
-    "prompt": "The temperature danger zone for food, in which harmful bacteria multiply most rapidly, is generally defined as:",
+    "prompt": "Which temperature range does the USDA call the danger zone for perishable food in its guidance for consumers?",
     "choices": [
       "40°F to 140°F",
       "180°F to 250°F",
@@ -314,7 +314,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
       "150°F to 212°F"
     ],
     "correctIndex": 0,
-    "explanation": "Food safety guidelines identify 40°F to 140°F as the temperature danger zone. Perishable food should not remain in this range for extended periods because bacteria grow rapidly there."
+    "explanation": "Bacteria can multiply quickly between 40°F and 140°F. The USDA advises consumers to keep cold food at or below 40°F and hot food at or above 140°F."
   },
   {
     "id": 4122,
@@ -2826,15 +2826,15 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "clusterId": "hospitality-tourism",
     "category": "Food Service",
     "difficulty": "hard",
-    "prompt": "A catering manager bids a wedding for 150 guests. Food cost per plate is $22 and target food cost percentage is 30 percent. The MINIMUM price per plate should be approximately:",
+    "prompt": "A caterer spends $22 on food per plate. If food must cost at most 30% of the selling price, what is the lowest price per plate the caterer can charge in whole cents?",
     "choices": [
-      "$73",
-      "$30",
-      "$66",
-      "$52"
+      "$73.34",
+      "$73.33",
+      "$66.00",
+      "$28.60"
     ],
     "correctIndex": 0,
-    "explanation": "Price = cost ÷ target percentage = $22 ÷ 0.30 ≈ $73.33 per plate. Pricing below this would push actual food cost percentage above the 30 percent target."
+    "explanation": "Divide $22 by 0.30 to get $73.333… per plate. At $73.33, 30% of the price is only $21.999. Round up to $73.34 to cover the full $22."
   },
   {
     "id": 4290,

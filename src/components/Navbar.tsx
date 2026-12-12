@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { DiamondMark } from "./DiamondMark";
 
@@ -11,18 +11,51 @@ const NAV_ITEMS = [
   { href: "/calendar", label: "Calendar" },
   { href: "/compete", label: "Compete" },
   { href: "/socials", label: "Gallery" },
+  { href: "/join", label: "Join DECA" },
 ];
 
 export function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const header = useRef<HTMLElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => setOpen(false), [pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+    function dismissOutside(event: Event) {
+      if (event.target instanceof Node && !header.current?.contains(event.target)) {
+        setOpen(false);
+      }
+    }
+    function dismissOnEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setOpen(false);
+        toggle.current?.focus();
+      }
+    }
+    const desktop = window.matchMedia("(min-width: 768px)");
+    const close = () => setOpen(false);
+    desktop.addEventListener("change", close);
+    document.addEventListener("keydown", dismissOnEscape);
+    document.addEventListener("focusin", dismissOutside);
+    document.addEventListener("pointerdown", dismissOutside);
+    return () => {
+      desktop.removeEventListener("change", close);
+      document.removeEventListener("keydown", dismissOnEscape);
+      document.removeEventListener("focusin", dismissOutside);
+      document.removeEventListener("pointerdown", dismissOutside);
+    };
+  }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 bg-pine-900/95 backdrop-blur-sm border-b border-gold-500/80">
+    <header ref={header} className="sticky top-0 z-40 bg-pine-900/95 backdrop-blur-sm border-b border-gold-500/80">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           className="flex items-center gap-2.5 group"
+          aria-current={pathname === "/" ? "page" : undefined}
           onClick={() => setOpen(false)}
         >
           <DiamondMark className="h-7 w-7 text-gold-400 transition-transform group-hover:scale-105" />
@@ -31,64 +64,42 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-7" aria-label="Main navigation">
-          {NAV_ITEMS.map((item) => {
-            const active =
-              pathname === item.href || pathname.startsWith(`${item.href}/`);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`text-sm font-medium transition-colors ${
-                  active
-                    ? "text-gold-400"
-                    : "text-stone-100/85 hover:text-white"
-                }`}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-          <Link
-            href="/join"
-            className="rounded-sm bg-gold-500 px-4 py-2 text-sm font-bold text-pine-950 transition-colors hover:bg-gold-400"
-          >
-            Join DECA
-          </Link>
-        </nav>
-
         <button
           type="button"
-          className="md:hidden inline-flex items-center justify-center rounded-sm p-2 text-stone-100 hover:bg-pine-800 hover:text-white"
+          ref={toggle}
+          className="md:hidden inline-flex items-center justify-center rounded-sm p-3 text-stone-100 hover:bg-pine-800 hover:text-white"
           onClick={() => setOpen((prev) => !prev)}
           aria-expanded={open}
+          aria-controls="main-navigation"
           aria-label="Toggle menu"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
-      </div>
 
-      {open && (
-        <div className="md:hidden border-t border-white/10 bg-pine-950 px-4 py-4 space-y-2">
-          {NAV_ITEMS.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              onClick={() => setOpen(false)}
-              className="block rounded-sm px-3 py-2 text-sm font-medium text-stone-100 hover:bg-pine-800"
-            >
-              {item.label}
-            </Link>
-          ))}
-          <Link
-            href="/join"
-            onClick={() => setOpen(false)}
-            className="mt-2 block rounded-sm bg-gold-500 px-3 py-2.5 text-center text-sm font-bold text-pine-950"
-          >
-            Join DECA
-          </Link>
-        </div>
-      )}
+        <nav
+          id="main-navigation"
+          aria-label="Main navigation"
+          className={`mobile-nav ${open ? "flex" : "hidden"} absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto flex-col gap-1 border-t border-white/10 bg-pine-950 p-4 md:static md:flex md:max-h-none md:flex-row md:items-center md:gap-7 md:overflow-visible md:border-none md:bg-transparent md:p-0`}
+        >
+          {NAV_ITEMS.map(({ href, label }) => {
+            const current = pathname === href ? "page" : pathname.startsWith(`${href}/`) ? "location" : undefined;
+            const color = href === "/join"
+              ? "bg-gold-500 px-4 text-center font-bold text-pine-950 hover:bg-gold-400"
+              : `px-3 md:px-0 font-medium hover:bg-pine-800 md:hover:bg-transparent ${current ? "text-gold-400" : "text-stone-100/90 hover:text-white"}`;
+            return (
+              <Link
+                key={href}
+                href={href}
+                aria-current={current}
+                onClick={() => setOpen(false)}
+                className={`shrink-0 rounded-sm py-3 md:py-2 text-sm transition-colors ${color} ${current ? "underline underline-offset-4" : ""}`}
+              >
+                {label}
+              </Link>
+            );
+          })}
+        </nav>
+      </div>
     </header>
   );
 }

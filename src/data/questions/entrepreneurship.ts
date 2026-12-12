@@ -4116,15 +4116,15 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "clusterId": "entrepreneurship",
     "category": "Growth Strategy",
     "difficulty": "hard",
-    "prompt": "A software firm's subscription generates $60,000 monthly recurring revenue from 300 customers. To fund rapid growth, it cuts price 10 percent and gains 80 customers. Assuming no churn and constant per-customer revenue within tiers, what is the new monthly recurring revenue?",
+    "prompt": "A software company earns $60,000 a month from 300 customers on the same subscription plan. It cuts the price by 10% for everyone and gains 80 customers. No one cancels. What is the new monthly recurring revenue?",
     "choices": [
       "$66,000",
       "$68,400",
       "$64,800",
       "$72,000"
     ],
-    "correctIndex": 2,
-    "explanation": "Average revenue per customer was $200; after a 10 percent cut it becomes $180. With 380 customers, monthly recurring revenue is $180 × 380 = $64,800."
+    "correctIndex": 1,
+    "explanation": "Each customer originally paid $60,000 ÷ 300 = $200 per month. The new price is $180. With 380 customers, monthly revenue is $180 × 380 = $68,400."
   },
   {
     "id": 2377,
@@ -4648,8 +4648,8 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
       "Succession planning",
       "Market penetration"
     ],
-    "correctIndex": 1,
-    "explanation": "Succession planning is the process of identifying and preparing a successor to take over leadership and ownership of a business when the current owner exits."
+    "correctIndex": 2,
+    "explanation": "Succession planning identifies who will take over and how to prepare them. The training schedule and ownership transfer are both parts of that plan."
   },
   {
     "id": 2412,

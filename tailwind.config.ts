@@ -2,6 +2,7 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
+    "./src/data/chapter.ts",
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
@@ -28,7 +29,7 @@ const config: Config = {
         gold: {
           400: "#E8B744",
           500: "#DDA428",
-          600: "#C28B18",
+          600: "#805508",
         },
         ink: {
           900: "#111814",

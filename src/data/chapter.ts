@@ -16,7 +16,6 @@ export interface ClusterTrack {
   name: string;
   shortName: string;
   summary: string;
-  events: string;
 }
 
 export interface Officer {
@@ -29,7 +28,6 @@ export const CHAPTER_LINKS = {
   email: "steedlym@sycamoreschools.org",
   instagramHandle: "@sycamore.deca",
   instagramUrl: "https://www.instagram.com/sycamore.deca/",
-  joinFormUrl: "https://forms.gle/p5rTeYZC1sTMbNvJA",
   sponsorFormUrl:
     "https://docs.google.com/forms/d/11PadbmuAMaLJX_ocdckvgBq91qoEWoWJkLbkTEHepfQ/viewform",
   googleCalendarUrl:
@@ -50,7 +48,7 @@ export const CHAPTER_LINKS = {
 
 export const CHAPTER_STATS = [
   { value: "300+", label: "Active Members" },
-  { value: "125", label: "State Qualifiers" },
+  { value: "125", label: "2025 State Qualifiers" },
   { value: "40+", label: "ICDC Qualifiers" },
 ];
 
@@ -61,8 +59,7 @@ export const CLUSTER_TRACKS: ClusterTrack[] = [
     name: "Marketing",
     shortName: "Marketing",
     summary:
-      "Brand strategy, integrated campaigns, retail merchandising & sports marketing.",
-    events: "Role-plays, exams & campaign pitches",
+      "Choose a target audience, set a price or compare the results of two ads.",
   },
   {
     num: "02",
@@ -70,17 +67,15 @@ export const CLUSTER_TRACKS: ClusterTrack[] = [
     name: "Finance",
     shortName: "Finance",
     summary:
-      "Corporate finance, accounting, banking services & financial consulting.",
-    events: "Individual, team & stock market events",
+      "Read financial statements, compare costs and work out a budget.",
   },
   {
     num: "03",
     slug: "hospitality-tourism",
-    name: "Hospitality + Tourism",
+    name: "Hospitality and Tourism",
     shortName: "Hospitality",
     summary:
-      "Hotel & lodging, travel, restaurant management & guest experience operations.",
-    events: "Case scenarios & operations plans",
+      "Handle a guest complaint, manage bookings or plan a restaurant shift.",
   },
   {
     num: "04",
@@ -88,17 +83,15 @@ export const CLUSTER_TRACKS: ClusterTrack[] = [
     name: "Entrepreneurship",
     shortName: "Entrepreneurship",
     summary:
-      "Start-up business plans, innovation pitches, franchising & venture growth.",
-    events: "Written proposals & venture pitches",
+      "Test a business idea, estimate startup costs and find the break-even point.",
   },
   {
     num: "05",
     slug: "business-management",
-    name: "Business Management + Admin",
+    name: "Business Management and Administration",
     shortName: "Management",
     summary:
-      "Human resources, business law & ethics, supply chain & executive leadership.",
-    events: "Principles, individual & team decision",
+      "Work through staffing decisions, business ethics and supply chain problems.",
   },
 ];
 
@@ -109,7 +102,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA award winners holding ICDC trophies in Atlanta",
     title: "ICDC Winners · Atlanta",
     caption:
-      "Eight Sycamore DECA competitors returning from ICDC with 2nd place trophies, Top 10 honors, and best role-play/test medals.",
+      "Eight Sycamore students came home from Atlanta with honors, including second place finishes and medals for role-plays and exams.",
     category: "Competition",
     date: "ICDC · Atlanta",
     instagramUrl: "https://www.instagram.com/p/DX1snQkFglV/",
@@ -120,7 +113,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA competitors on stage holding plaques at the Mini Spring Competition",
     title: "Mini Spring Competition Winners",
     caption:
-      "Sycamore DECA members sweeping plaques on stage at Harrison DECA's Mini Spring Competition to kick off the season.",
+      "Sycamore students won awards at Harrison DECA’s Mini Spring Competition.",
     category: "Competition",
     date: "Nov 13, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/p/DftNxtGlp3x/",
@@ -131,7 +124,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA students on the Columbus Blue Jackets ice rink forming the DECA diamond",
     title: "Columbus Blue Jackets Field Trip",
     caption:
-      "Members on the Nationwide Arena ice rink during the Columbus Blue Jackets DECA Day sports marketing field trip.",
+      "We made a DECA diamond on the ice at Nationwide Arena during the Blue Jackets’ sports marketing day.",
     category: "Travel & Speakers",
     date: "Nov 09, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/p/DfhdaMOFn28/",
@@ -142,7 +135,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA students in chapter hoodies inside Room 1243",
     title: "DECA Swag Day · Room 1243",
     caption:
-      "Repping Sycamore DECA chapter hoodies in Mr. Steedly's classroom right before District 4 competition week.",
+      "Our chapter wore Sycamore DECA hoodies in Room 1243 before Districts.",
     category: "Chapter Life",
     date: "Dec 04, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/p/DgijZJ_Ivul/",
@@ -153,7 +146,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sam Xiao and Omkar Seth holding 2nd Place ICDC glass trophies with Mr. Steedly",
     title: "ICDC 2nd Place · Business Law & Ethics",
     caption:
-      "Sam Xiao and Omkar Seth with Mr. Steedly after earning 2nd place internationally in Business Law and Ethics Team Decision Making.",
+      "Sam Xiao and Omkar Seth took second place in Business Law and Ethics Team Decision Making.",
     category: "Competition",
     date: "ICDC · Atlanta",
     instagramUrl: "https://www.instagram.com/p/DX1snQkFglV/",
@@ -165,7 +158,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA graduating seniors gathered in front of the green and gold Sycamore emblem",
     title: "Sycamore DECA Seniors",
     caption:
-      "Graduating Sycamore DECA seniors representing the chapter in front of the green and gold Aviator crest.",
+      "The class of 2026 gathered for a final chapter photo.",
     category: "Chapter Life",
     date: "Senior Spotlight",
     instagramUrl: "https://www.instagram.com/p/DXzFC2-iCum/",
@@ -177,7 +170,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA officers and advisors outdoors at Ohio DECA Leadership Camp",
     title: "Ohio DECA Leadership Camp",
     caption:
-      "Chapter officers and advisors building leadership workshops and competition strategy at annual Ohio DECA camp.",
+      "Officers and advisors joined other Ohio chapters at leadership camp.",
     category: "Leadership",
     date: "Leadership Camp",
     instagramUrl: "https://www.instagram.com/p/Da0dUOlltAs/",
@@ -189,7 +182,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Guest speaker Molly Rizkallah smiling with Sycamore DECA officers",
     title: "Guest Speaker · Molly Rizkallah",
     caption:
-      "Cincy Carbon LLC founder & Forbes 30 Under 30 honoree Molly Rizkallah visiting Sycamore DECA to share her startup journey.",
+      "Molly Rizkallah told us how she started Cincy Carbon.",
     category: "Travel & Speakers",
     date: "Oct 28, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/p/DfCxmaslLZO/",
@@ -201,7 +194,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Packed Sycamore High School presentation room during DECA Districts prep",
     title: "Districts Prep Session",
     caption:
-      "A packed house of Sycamore competitors walking through competition strategy and logistics ahead of Districts.",
+      "Members met to go over the schedule and practice for Districts.",
     category: "Chapter Life",
     date: "Dec 01, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/p/DgbtcfKgOx7/",
@@ -212,7 +205,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA President Alp presenting to the advisory board",
     title: "Advisory Board Showcase",
     caption:
-      "Chapter President Alp sharing chapter milestones and Aviators & Innovators updates with the Sycamore DECA advisory board.",
+      "Alp shared news about Aviators & Innovators with the chapter’s advisory board.",
     category: "Leadership",
     date: "Oct 12, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/p/DealmUrIHkQ/",
@@ -223,7 +216,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Elijah Korach holding a 2nd place ICDC glass trophy at Mercedes-Benz Stadium in Atlanta",
     title: "ICDC Stage · Food Marketing",
     caption:
-      "2nd place in Food Marketing and best role-play recognition on the ICDC stage in Atlanta.",
+      "Elijah Korach took second place in Food Marketing and earned a role-play medal.",
     category: "Competition",
     date: "ICDC · Atlanta",
     objectPosition: "object-[center_42%]",
@@ -234,7 +227,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA members with guest speaker and Mr. Steedly at Ohio DECA camp",
     title: "Fall Leadership Conference",
     caption:
-      "Sycamore members connecting with Southwest Ohio DECA leadership and alumni speakers at fall conference.",
+      "We met Ohio DECA leaders and heard from alumni at camp.",
     category: "Leadership",
     date: "Ohio DECA Camp",
     instagramUrl: "https://www.instagram.com/p/Da0dUOlltAs/",
@@ -246,7 +239,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA members lined up on the auditorium stage holding award plaques",
     title: "Chapter Awards Ceremony",
     caption:
-      "Ohio's largest chapter celebrating state qualifiers, trophy winners, and senior leaders on the Sycamore auditorium stage.",
+      "We recognized state qualifiers, award winners and graduating seniors in the Sycamore auditorium.",
     category: "Competition",
     date: "Chapter Ceremony",
   },
@@ -256,7 +249,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     alt: "Sycamore DECA members interviewing in blazers at Mini Springs",
     title: "Mini Springs Interviews",
     caption:
-      "Behind-the-scenes interviews with first-time and returning competitors rocking DECA blazers at Mini Springs.",
+      "New and returning competitors talked about their events at Mini Springs.",
     category: "Chapter Life",
     date: "Nov 20, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/reel/Df_Gl7RoKRf/",
@@ -265,26 +258,9 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
 ];
 
 export const SEASON_MILESTONES = [
-  {
-    badge: "DEC 04",
-    title: "DECA Swag Day & Send-Off",
-    detail: "Sycamore HS · Room 1243",
-  },
-  {
-    badge: "DEC 08–09",
-    title: "District 4 Competition",
-    detail: "Great Oaks · Cincinnati, OH",
-  },
-  {
-    badge: "STATE",
-    title: "Ohio DECA State CDC",
-    detail: "Columbus, OH · 125+ Qualifiers",
-  },
-  {
-    badge: "ICDC",
-    title: "International CDC",
-    detail: "National & International Finals",
-  },
+  { badge: "DISTRICT", title: "District competition", detail: "Check your event, test date and travel plans with your advisor." },
+  { badge: "STATE", title: "Ohio Career Development Conference", detail: "If you qualify, confirm your registration deadline with your advisor." },
+  { badge: "ICDC", title: "International Career Development Conference", detail: "Qualifiers should check travel and permission form deadlines." },
 ];
 
 export const OFFICERS: Officer[] = [
@@ -306,61 +282,61 @@ export const OFFICERS: Officer[] = [
 export const JOIN_FAQS = [
   {
     q: "Who can join Sycamore DECA?",
-    a: "Any Sycamore High School student, grades 9–12, who is taking (or has taken) a marketing class.",
+    a: "You can join in grades 9–12 at Sycamore High School if you’re taking a marketing class or have already taken one.",
   },
   {
-    q: "When and where do events and sessions happen?",
-    a: "All competition dates, workshops, and deadlines are posted on our Calendar page and synced to the chapter Google Calendar.",
+    q: "When and where do we meet?",
+    a: "Check the Calendar page for meeting times, locations and workshop dates.",
   },
   {
     q: "Do I have to compete?",
-    a: "Competition is the heart of DECA, so part of being in DECA is competing — and our officer team mentors every new member through their first event.",
+    a: "Yes. If you’re new, tell an officer what you like about your marketing class. They can help you narrow down the events.",
   },
   {
-    q: "What is a role-play event?",
-    a: "You get a real-world business scenario and ~10 minutes to prepare, then present your solution to a judge using listed performance indicators.",
+    q: "What happens in a role-play?",
+    a: "You read a short business problem, prepare a plan and present it to a judge. For example, a store manager might ask how you’d handle a late pickup order.",
   },
   {
     q: "How do I sign up?",
-    a: "Visit Mr. Steedly in Room 1243 (the marketing wing) or fill out the chapter sign-up form linked from @sycamore.deca.",
+    a: "Visit Mr. Steedly in Room 1243 in the marketing wing. He can confirm your registration and tell you what to bring to your first meeting.",
   },
 ];
 
 export const ROLEPLAY_SECTIONS = [
   {
     num: "01",
-    title: "Pre-Competition Workflow",
+    title: "Read the last question first",
     summary:
-      "Build consistency before Districts and State with our officer-led mentoring routine: review cluster PIs, outline one scenario in 10 minutes, and present to a peer or officer for rubric feedback.",
+      "What decision does the judge need to make? Write it at the top of your paper. Read the full case and mark your role, the judge’s role and any limits on time or money.",
   },
   {
     num: "02",
-    title: "The One-Page, Six-Box Outline",
+    title: "Turn each skill into an action",
     summary:
-      "Lauren's proven scratch-paper grid: Box 1 Greeting & Role, Boxes 2–5 Performance Indicators (one per box with concrete tactics), and Box 6 Visual / Recommendation & Close.",
+      "Performance indicators (PIs) are the skills the judge scores. If one asks you to handle a complaint, say what you’d tell the customer and what you’d do next. Check the sample score sheet for your event’s point values.",
   },
   {
     num: "03",
-    title: "How Judges Score (100-Point Rubric)",
+    title: "Try the six-box outline",
     summary:
-      "48 of your 100 points come directly from hitting the 4–5 Performance Indicators clearly. Tie every recommendation back to the prompt's numbers, timeline, and customer persona.",
+      "Draw two columns and three rows. Use the first box for your opening and the last for the decision you want. Put one PI and a specific action in each middle box. Add or remove boxes to fit your prompt.",
   },
   {
     num: "04",
-    title: "High-Impact Visuals",
+    title: "Budget your prep time",
     summary:
-      "Draw one fast, legible visual during your 10-minute prep: a quick bar/pie chart, Instagram post mock-up, flyer/survey sketch, store map, or memorable framework acronym (e.g. R.A.C.E.).",
+      "For a 10-minute practice round, spend two minutes reading, five outlining your answers and two checking costs or sketching a visual. Use the last minute to rehearse your first sentence.",
   },
   {
     num: "05",
-    title: "In the Prep Room (10-Minute Split)",
+    title: "Show how the plan works",
     summary:
-      "Minutes 0–2: read prompt & circle key metrics. Minutes 2–7: map each PI into your 6-box sheet. Minutes 7–9: sketch 1 crisp visual. Minute 9–10: rehearse your opening hook.",
+      "If a sketch helps, keep it simple. For a pickup problem, draw the steps from order to handoff and mark where the mistake happened. Turn the paper toward the judge as you explain the fix.",
   },
   {
     num: "06",
-    title: "Practice Scenario · Northgate Outfitters",
+    title: "Ask for a decision",
     summary:
-      "Walk through a real customer complaint & omnichannel retention scenario using 5 targeted learning targets before testing yourself against a timer.",
+      "Name the person responsible, when they’ll start and how you’ll measure success. Ask for approval and leave time for questions. If the judge changes a constraint, explain how you’d adjust your plan.",
   },
 ];

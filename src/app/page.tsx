@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Instagram } from "lucide-react";
 import {
@@ -27,10 +28,11 @@ export default async function HomePage() {
   const primaryClusters = CLUSTER_TRACKS.slice(0, 4);
   const fifthCluster = CLUSTER_TRACKS[4];
 
-  const { events: liveEvents } = await getUpcomingEvents(4);
+  const { events: liveEvents, synced } = await getUpcomingEvents(4);
   const hasLiveEvents = liveEvents.length > 0;
   const scheduleRows = hasLiveEvents
     ? liveEvents.map((e) => ({
+        id: e.id,
         badge: e.badge,
         title: e.title,
         detail: e.location ? `${e.timeLabel} · ${e.location}` : e.timeLabel,
@@ -44,7 +46,7 @@ export default async function HomePage() {
         <div className="mx-auto grid max-w-6xl grid-cols-1 lg:grid-cols-12 items-center gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
           <div className="relative z-10 lg:col-span-5 flex flex-col justify-center">
             <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.18em] text-gold-400">
-              Great Oaks · Cincinnati · Ohio’s Largest Chapter
+              Great Oaks · Sycamore High School · Cincinnati
             </p>
             <h1 className="mt-3 font-display text-6xl sm:text-7xl lg:text-[5.25rem] font-extrabold uppercase leading-[0.9] tracking-tight text-white">
               Sycamore{" "}
@@ -52,9 +54,9 @@ export default async function HomePage() {
               DECA
             </h1>
             <p className="mt-5 max-w-md text-base leading-relaxed text-stone-100/85">
-              Sycamore High School’s student-run business &amp; marketing chapter
-              in Cincinnati. 300+ students preparing for Districts, Ohio State
-              CDC, and ICDC.
+              We’re Sycamore High School’s student-run business chapter.
+              We practice sales pitches, work through cases and compete
+              at district, state and international events.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
@@ -69,14 +71,14 @@ export default async function HomePage() {
                 href="/compete"
                 className="inline-flex items-center gap-2 rounded-sm border border-white/35 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold-400 hover:text-gold-400"
               >
-                Explore Events
+                Competition Prep
               </Link>
             </div>
           </div>
 
           <div className="relative lg:col-span-7">
             <div className="relative aspect-[16/10] w-full overflow-hidden border border-white/15 bg-pine-950">
-              <img
+              <Image priority fill sizes="(min-width: 1024px) 640px, 100vw"
                 src="/images/icdc-winners.jpg"
                 alt="Sycamore DECA award winners holding ICDC trophies in Atlanta"
                 className="h-full w-full object-cover object-[center_84%]"
@@ -123,11 +125,10 @@ export default async function HomePage() {
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between border-b border-ink-900/20 pb-4">
             <div>
               <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-ink-900">
-                What We Compete In
+                Practice by Subject
               </h2>
               <p className="mt-1 text-sm text-ink-700">
-                Five DECA career clusters — 1,738 State-grade practice exam
-                questions plus role-play &amp; written event prep.
+                Pick a subject to start a practice test and review each answer.
               </p>
             </div>
             <Link
@@ -159,7 +160,7 @@ export default async function HomePage() {
                 </div>
 
                 <div className="mt-6 flex items-center justify-between border-t border-stone-200 pt-3.5 text-xs font-semibold text-ink-700 group-hover:text-pine-900">
-                  <span>Explore track</span>
+                  <span>Practice questions</span>
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </div>
               </Link>
@@ -180,7 +181,7 @@ export default async function HomePage() {
               <span className="text-sm text-ink-700">{fifthCluster.summary}</span>
             </div>
             <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-bold text-pine-900">
-              Explore track
+              Practice questions
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </span>
           </Link>
@@ -215,8 +216,8 @@ export default async function HomePage() {
                     rel="noreferrer"
                     className="group relative flex flex-col overflow-hidden border border-ink-900/15 bg-white hover:border-pine-900 transition-colors"
                   >
-                    <div className="aspect-[4/3] w-full overflow-hidden bg-pine-950">
-                      <img
+                    <div className="relative aspect-[4/3] w-full overflow-hidden bg-pine-950">
+                      <Image fill sizes="(min-width: 768px) 360px, 100vw"
                         src={photo.src}
                         alt={photo.alt}
                         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -246,20 +247,27 @@ export default async function HomePage() {
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="font-mono-label text-xs font-bold uppercase tracking-[0.16em] text-ink-700">
                     {hasLiveEvents
-                      ? "Upcoming Chapter Calendar"
-                      : "Season Milestones & Calendar"}
+                      ? "Upcoming events"
+                      : "Competition season"}
                   </h2>
                   {hasLiveEvents && (
                     <span className="rounded-sm bg-pine-50 px-2 py-0.5 font-mono-label text-[10px] font-bold uppercase text-pine-900">
-                      Live Sync
+                      Google Calendar
                     </span>
                   )}
                 </div>
 
+                {!hasLiveEvents && (
+                  <p className="mb-3 text-sm text-ink-700">
+                    {synced
+                      ? "No upcoming events are listed. Check back for dates."
+                      : "We couldn’t load upcoming events. Check Google Calendar for dates."}
+                  </p>
+                )}
                 <div className="divide-y divide-ink-900/15 border border-ink-900/15 bg-white">
                   {scheduleRows.map((item) => (
                     <div
-                      key={`${item.badge}-${item.title}`}
+                      key={"id" in item ? String(item.id) : item.badge}
                       className="flex items-center gap-3.5 px-4 py-3.5"
                     >
                       <span className="inline-flex w-24 shrink-0 items-center justify-center whitespace-nowrap rounded-sm bg-gold-500 px-2 py-1.5 font-mono-label text-[11px] font-bold uppercase tracking-wide text-pine-950">
@@ -313,8 +321,7 @@ export default async function HomePage() {
                 Inside @sycamore.deca
               </h2>
               <p className="mt-1 text-sm text-ink-700">
-                Click any photo for the full story — straight from Room 1243,
-                leadership camp, seniors, and competition stages.
+                Open a photo to see who was there and what happened.
               </p>
             </div>
 
@@ -352,15 +359,15 @@ export default async function HomePage() {
                 Practice Tests &amp; Role-Plays
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-stone-100/80">
-                1,738 cluster practice questions with past-mistake tracking,
-                60-minute exam mode, and our six-box presentation guide.
+                Review questions you missed or grab a partner and practice
+                handling a customer complaint.
               </p>
               <div className="mt-5 flex flex-wrap items-center gap-4">
                 <Link
                   href="/compete/practice"
                   className="inline-flex items-center gap-2 rounded-sm bg-gold-500 px-4 py-2.5 text-sm font-bold text-pine-950 hover:bg-gold-400 transition-colors"
                 >
-                  Study Resources
+                  Practice Tests
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
@@ -378,8 +385,8 @@ export default async function HomePage() {
                 Sponsor Sycamore DECA
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-stone-100/80">
-                Help fund competition travel, blazers, and need-based
-                scholarships for 300+ Sycamore students.
+                Interested in helping students cover competition costs?
+                Ask about sponsoring our chapter.
               </p>
               <div className="mt-5 flex flex-wrap items-center gap-4">
                 <a
@@ -388,7 +395,7 @@ export default async function HomePage() {
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-sm bg-gold-500 px-4 py-2.5 text-sm font-bold text-pine-950 hover:bg-gold-400 transition-colors"
                 >
-                  Become a Partner
+                  Ask About Sponsorship
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
                 <a

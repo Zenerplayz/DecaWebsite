@@ -1056,7 +1056,7 @@ export const financeQuestions: PracticeQuestion[] = [
     "clusterId": "finance",
     "category": "Accounting",
     "difficulty": "hard",
-    "prompt": "Same purchases as before — 10 units at $5 and 10 units at $7 — with 12 units sold, but under LIFO costing. What is cost of goods sold?",
+    "prompt": "A shop buys 10 units for $5 each, then 10 more for $7 each. It sells 12 units. What is the cost of goods sold under LIFO?",
     "choices": [
       "$74",
       "$64",
@@ -3801,7 +3801,7 @@ export const financeQuestions: PracticeQuestion[] = [
     "clusterId": "finance",
     "category": "Accounting",
     "difficulty": "medium",
-    "prompt": "A petty cash fund of $200 is replenished after $170 in documented spending remains... the custodian holds $30 cash plus $170 in receipts. The replenishment entry debits:",
+    "prompt": "A $200 petty cash fund now contains $30 in cash and $170 in receipts for office expenses. Which debit should the bookkeeper record to replenish the fund?",
     "choices": [
       "Petty Cash for $200",
       "Various expense accounts for $170",
@@ -3809,7 +3809,7 @@ export const financeQuestions: PracticeQuestion[] = [
       "Cash Short and Over for $200"
     ],
     "correctIndex": 1,
-    "explanation": "Replenishment restores the fund by crediting Cash and debiting the specific expense accounts evidenced by the receipts — Petty Cash itself stays at $200."
+    "explanation": "Debit the expense accounts listed on the receipts and credit Cash for $170. The $200 balance in the Petty Cash account stays the same."
   },
   {
     "id": 3356,
@@ -4056,15 +4056,15 @@ export const financeQuestions: PracticeQuestion[] = [
     "clusterId": "finance",
     "category": "Professional Development",
     "difficulty": "hard",
-    "prompt": "An investment advisor representative who manages discretionary client portfolios for an ongoing asset-based fee—without earning commissions on securities transactions—generally needs which registration rather than a broker-dealer sales license?",
+    "prompt": "A graduate plans to work as an investment adviser representative. Which exam specifically tests the laws and practices of investment advising?",
     "choices": [
-      "FINRA Series 6 for mutual fund sales",
-      "FINRA Series 24 for principal oversight",
-      "NASAA Series 65 for investment advising",
-      "FINRA Series 7 for general brokerage"
+      "Series 6",
+      "Series 24",
+      "Series 65",
+      "Series 7"
     ],
     "correctIndex": 2,
-    "explanation": "The Uniform Investment Adviser Law Examination (Series 65) qualifies individuals as investment adviser representatives (IARs) providing fee-based advice and discretionary portfolio management without requiring a broker-dealer sales license like Series 6 or Series 7."
+    "explanation": "Series 65 is the Uniform Investment Adviser Law Examination. Passing it can satisfy an exam requirement for state registration. The state still has to approve the registration."
   },
   {
     "id": 3513,

@@ -896,10 +896,10 @@ export const marketingQuestions: PracticeQuestion[] = [
       "Quantity demanded exceeds quantity supplied",
       "Quantity supplied exceeds quantity demanded",
       "Marginal cost exceeds market price",
-      "Quantity demanded exceeds quantity supplied"
+      "Quantity demanded equals quantity supplied"
     ],
     "correctIndex": 3,
-    "explanation": "Market equilibrium occurs at the price where the quantity buyers are willing and able to purchase equals the quantity sellers are willing and able to offer, leaving neither a shortage nor a surplus. When quantity demanded exceeds quantity supplied there is a shortage, and when quantity supplied exceeds quantity demanded there is a surplus."
+    "explanation": "At equilibrium, buyers want to buy exactly as many units as sellers offer at that price. Excess demand creates a shortage. Excess supply creates a surplus."
   },
   {
     "id": 5161,

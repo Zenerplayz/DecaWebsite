@@ -7,9 +7,9 @@ export default function CompetePage() {
   return (
     <div>
       <PageHeader
-        eyebrow="Competition Hub"
-        title="Compete Across Five Clusters"
-        description="Explore Sycamore DECA’s competitive tracks, run practice exam drills, and study the chapter’s six-box role-play framework."
+        eyebrow="Competition practice"
+        title="Prepare for Your Event"
+        description="Look up your event’s exam and time limits, then try a practice set or work through a case with a partner."
       />
 
       <section className="bg-stone-50 py-14 sm:py-16">
@@ -24,12 +24,11 @@ export default function CompetePage() {
                 Practice Tests
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-stone-100/80">
-                Filter sample cluster questions by Marketing, Finance,
-                Hospitality, Entrepreneurship, or Business Management and get
-                instant explanations.
+                Choose a subject and try a few questions with instant feedback.
+                Once you know what to review, try a timed round.
               </p>
               <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-400">
-                Launch Practice Builder
+                Choose a Practice Test
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </span>
             </Link>
@@ -43,11 +42,11 @@ export default function CompetePage() {
                 Role-Play Guide
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-ink-700">
-                Master the one-page, six-box outline, 100-point judge rubric,
-                visuals, and real officer workshop slides &amp; sample videos.
+                Plan a response to a customer complaint, take turns playing
+                the judge and compare your answer with an example.
               </p>
               <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-pine-900">
-                Read the 6-Step Guide
+                Try the Practice Case
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </span>
             </Link>
@@ -56,7 +55,7 @@ export default function CompetePage() {
           <div>
             <div className="flex items-end justify-between border-b border-ink-900/20 pb-3 mb-6">
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-ink-900">
-                DECA Career Clusters
+                Practice by Subject
               </h2>
               <a
                 href={CHAPTER_LINKS.decaCompete}
@@ -64,11 +63,17 @@ export default function CompetePage() {
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 text-xs font-bold text-pine-900 hover:text-gold-600"
               >
-                Official DECA.org Events
+                Official DECA Event List
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
             </div>
 
+            <p className="mb-6 max-w-3xl text-sm leading-relaxed text-ink-700">
+              Check the exam listed for your event before picking a subject. For example,
+              Principles of Marketing uses the Business Administration Core exam,
+              which has a different focus from the Marketing exam. Use the official
+              event list for sample exams and guidelines.
+            </p>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {CLUSTER_TRACKS.map((cluster) => (
                 <Link
@@ -88,7 +93,7 @@ export default function CompetePage() {
                     </p>
                   </div>
                   <div className="mt-5 flex items-center justify-between border-t border-stone-200 pt-3 text-xs font-semibold text-pine-900">
-                    <span>{cluster.events}</span>
+                    <span>Practice {cluster.shortName}</span>
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </div>
                 </Link>

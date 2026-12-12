@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowUpRight, Instagram } from "lucide-react";
 import { CHAPTER_LINKS, CHAPTER_PHOTOS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
@@ -7,16 +8,16 @@ export default function SocialsPage() {
   return (
     <div>
       <PageHeader
-        eyebrow="@sycamore.deca · 812 Followers · #decadominate"
+        eyebrow="@sycamore.deca"
         title="Chapter Photo Gallery"
-        description="Real competition highlights, field trips, guest speakers, and classroom prep pulled from sycamoredeca.com and @sycamore.deca."
+        description="From practice in Room 1243 to the awards stage in Atlanta, here’s what our chapter has been up to."
       />
 
       <section className="bg-stone-50 py-14 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between border border-ink-900/15 bg-white p-5">
             <div className="flex items-center gap-4">
-              <img
+              <Image width={48} height={48}
                 src="/images/ig-profile-logo.jpg"
                 alt="Sycamore DECA Instagram profile badge"
                 className="h-12 w-12 rounded-full border border-ink-900/15 object-cover"
@@ -26,8 +27,7 @@ export default function SocialsPage() {
                   Sycamore DECA ({CHAPTER_LINKS.instagramHandle})
                 </p>
                 <p className="text-xs text-ink-700">
-                  The official Instagram for Sycamore DECA · Home to Ohio’s
-                  largest chapter
+                  Follow us for workshop dates, trip photos and competition results.
                 </p>
               </div>
             </div>
