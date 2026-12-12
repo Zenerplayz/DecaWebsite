@@ -280,16 +280,16 @@ function Setup({
   ];
 
   return (
-    <div className="mx-auto max-w-3xl">
+    <div className="test-builder mx-auto max-w-3xl">
       <h2
         tabIndex={-1}
         className="font-display text-3xl font-semibold tracking-tight text-pine-950 focus:outline-none sm:text-4xl"
       >
-        Build your <span className="italic text-pine-700">test</span>
+        Build your test
       </h2>
 
       <div className="mt-10">
-        <p className={groupLabel}>Cluster</p>
+        <p className={groupLabel}>01 · Cluster</p>
         <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
           <button
             type="button"
@@ -340,7 +340,7 @@ function Setup({
       </div>
 
       <div className="rule mt-10 pt-8">
-        <p className={groupLabel}>Difficulty</p>
+        <p className={groupLabel}>02 · Difficulty</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {difficultyChips.map((d) => (
             <button
@@ -362,7 +362,7 @@ function Setup({
       </div>
 
       <div className="rule mt-10 pt-8">
-        <p className={groupLabel}>Length</p>
+        <p className={groupLabel}>03 · Length</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {lengthOptions.map((opt) => (
             <button
@@ -448,12 +448,12 @@ function Quiz({
 
   const question = deck[current];
   const answeredCount = Object.keys(answers).length;
-  const percent = Math.round(((current + 1) / deck.length) * 100);
+  const percent = Math.round((answeredCount / deck.length) * 100);
   const isLast = current === deck.length - 1;
 
   return (
     <div className="mx-auto max-w-3xl">
-      <div className="flex items-baseline justify-between gap-4">
+      <div className="test-counter flex items-baseline justify-between gap-4">
         <p className="text-sm font-semibold text-pine-700">
           Question{" "}
           <span className="font-display text-base font-bold text-pine-950">
@@ -463,12 +463,12 @@ function Quiz({
         </p>
         <p className="text-sm text-pine-600">{answeredCount} answered</p>
       </div>
-      <div className="mt-3 h-1 w-full overflow-hidden rounded-full bg-pine-100">
+      <div className="test-track h-2 w-full overflow-hidden rounded-full bg-pine-100">
         <div
           className="h-full rounded-full bg-pine-700 transition-all duration-300"
           style={{ width: `${percent}%` }}
           role="progressbar"
-          aria-label="Quiz progress"
+          aria-label="Questions answered"
           aria-valuenow={percent}
           aria-valuemin={0}
           aria-valuemax={100}
@@ -478,7 +478,29 @@ function Quiz({
         {saved ? "Progress saved in this tab." : "Keep this page open while you practice."}
       </p>
 
-      <article className="mt-10">
+      <details key={current} className="question-map">
+        <summary>Question map</summary>
+        <p>Green numbers are answered. Select a number to jump to it.</p>
+        <div>
+          {deck.map((item, i) => {
+            const done = answers[item.id] !== undefined;
+            return (
+              <button key={item.id} type="button"
+                aria-current={i === current ? "step" : undefined}
+                aria-label={`Question ${i + 1}, ${done ? "answered" : "unanswered"}`}
+                data-done={done}
+                onClick={(event) => {
+                  event.currentTarget.closest("details")?.removeAttribute("open");
+                  onNavigate(i);
+                }}>
+                {i + 1}
+              </button>
+            );
+          })}
+        </div>
+      </details>
+
+      <article className="test-question mt-6">
         <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-bold uppercase tracking-[0.15em]">
           <span className="text-pine-600">{question.category}</span>
           <span aria-hidden="true" className="text-pine-300">
@@ -518,15 +540,16 @@ function Quiz({
                     selected ? "text-gold-300" : "text-gold-800",
                   )}
                 >
-                  {String.fromCharCode(65 + index)}.
+                  {String.fromCharCode(65 + index)}
                 </span>
-                {choice}
+                <span>{choice}</span>
+                {selected && <Check aria-hidden size={20} />}
               </button>
             );
           })}
         </div>
 
-        <div className="mt-10 flex items-center justify-between gap-3 border-t border-pine-900/10 pt-6">
+        <div className="test-nav mt-6 flex items-center justify-between gap-3 border-t border-pine-900/10 pt-6">
           <button
             type="button"
             onClick={() => onNavigate(current - 1)}
@@ -632,13 +655,12 @@ function Results({ deck, answers, onRetake, onNewSetup }: ResultsProps) {
 
   return (
     <div className="mx-auto max-w-3xl">
-      <div className="border-b border-pine-900/10 pb-10 text-center sm:pb-12">
+      <div className="score-sheet text-center">
         <h2 tabIndex={-1} className={`${groupLabel} focus:outline-none`}>
           Your score
         </h2>
-        <p className="mt-4 font-display text-6xl font-bold tracking-tight text-pine-950 sm:text-7xl">
-          {correctCount}
-          <span className="text-pine-600">/{total}</span>
+        <p className="score-ring" style={{ backgroundImage: `conic-gradient(#ffcf3e ${percent}%, #ffffff30 0)` }}>
+          <span>{correctCount}<small>/{total}</small></span>
         </p>
         <p className="mt-4 font-display text-xl italic text-pine-700">
           {scoreCopy(percent)}
@@ -654,11 +676,12 @@ function Results({ deck, answers, onRetake, onNewSetup }: ResultsProps) {
           {breakdown.map(([category, stat]) => (
             <li
               key={category}
-              className="flex items-baseline justify-between gap-4 py-3"
+              className="category-stat flex items-baseline justify-between gap-4 py-3"
             >
               <span className="text-sm font-medium text-pine-900">
                 {category}
               </span>
+              <i aria-hidden style={{ width: `${100 * stat.correct / stat.total}%` }} />
               <span className="font-display text-lg font-semibold text-pine-700">
                 {stat.correct}
                 <span className="text-pine-600">/{stat.total}</span>
@@ -690,7 +713,7 @@ function Results({ deck, answers, onRetake, onNewSetup }: ResultsProps) {
           <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-pine-600">
             Review missed questions ({missed.length})
           </h3>
-          <ol className="mt-2 divide-y divide-pine-900/10">
+          <ol className="missed-list">
             {missed.map((q) => {
               const userChoice = answers[q.id];
               return (

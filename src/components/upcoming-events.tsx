@@ -10,7 +10,7 @@ export default async function UpcomingEvents({
   const { events, unavailable } = await getUpcomingEvents(limit);
   if (!events.length) {
     return (
-      <div className="border-t border-pine-900/10 pt-5">
+      <div className="calendar-note">
         <p className="max-w-xl leading-relaxed text-pine-700">
           {unavailable
             ? "We couldn’t load the event list, so check the chapter calendar directly for the latest dates."
@@ -29,7 +29,7 @@ export default async function UpcomingEvents({
     );
   }
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="date-list grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {events.map((event) => {
         // Keep date-only events on their calendar day in Eastern time.
         const date = new Date(

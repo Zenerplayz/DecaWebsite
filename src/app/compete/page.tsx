@@ -1,3 +1,4 @@
+import ChapterBanner from "@/components/chapter-banner";
 import PageSeo from "@/components/page-seo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -8,11 +9,10 @@ export const metadata = pageMetadata("/compete");
 
 export default function Compete() {
   return (
-    <section className="pt-16">
-      <div className="container-page py-10 sm:py-12">
+    <section className="pt-16 chapter-compete">
+      <div className="container-page pb-12">
           <PageSeo route="/compete" />
-        <header className="max-w-2xl">
-          <p className="eyebrow">Member resources</p>
+        <ChapterBanner label="Member resources" symbol="trophy">
           <h1 className="page-title">
             Competition prep
           </h1>
@@ -20,7 +20,7 @@ export default function Compete() {
             Choose your cluster to practice exam questions, or use the role-play
             guide to prepare your presentation.
           </p>
-        </header>
+        </ChapterBanner>
         <section
           aria-labelledby="clusters-heading"
           className="mt-10 grid gap-6 border-t border-pine-200 pt-7 lg:grid-cols-[1fr_2fr] lg:gap-16"
@@ -37,7 +37,7 @@ export default function Compete() {
               <ArrowRight aria-hidden="true" className="h-4 w-4" />
             </Link>
           </div>
-          <ul className="divide-y divide-pine-200 border-y border-pine-200">
+          <ul className="cluster-list">
             {clusters.map((cluster) => (
               <li key={cluster.id}>
                 <Link

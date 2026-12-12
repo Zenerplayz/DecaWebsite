@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "./chapter.css";
+@import "./practice.css";
 
 @theme {
   --color-pine-50: #f1f8f3;

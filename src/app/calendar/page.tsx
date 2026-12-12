@@ -1,3 +1,4 @@
+import ChapterBanner from "@/components/chapter-banner";
 import PageSeo from "@/components/page-seo";
 import { ArrowUpRight, Bell } from "lucide-react";
 import { site } from "@/data/site";
@@ -12,11 +13,11 @@ export default async function CalendarPage() {
   const { events } = await getUpcomingEvents(1);
   const showEmbed = events.length > 0 && Boolean(site.googleCalendarEmbedUrl);
   return (
-    <section className="pt-16">
-      <div className="container-page py-10 sm:py-12">
+    <section className="pt-16 chapter-calendar">
+      <div className="container-page pb-12">
           <PageSeo route="/calendar" />
         {/* Masthead */}
-        <header className="max-w-2xl">
+        <ChapterBanner label="Chapter calendar" symbol="calendar">
           <h1 className="page-title">
             What’s coming up
           </h1>
@@ -24,7 +25,7 @@ export default async function CalendarPage() {
             Meetings, competitions, deadlines, and socials — everything coming
             up this year lives right here.
           </p>
-        </header>
+        </ChapterBanner>
 
         <section aria-labelledby="upcoming-heading" className="mt-8">
           <h2

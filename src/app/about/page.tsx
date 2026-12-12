@@ -1,3 +1,4 @@
+import ChapterBanner from "@/components/chapter-banner";
 import PageSeo from "@/components/page-seo";
 import Image from "next/image";
 
@@ -31,18 +32,19 @@ function RosterRow({ name, role }: { name: string; role: string }) {
 
 export default function About() {
   return (
-    <section className="pt-16">
+    <section className="pt-16 chapter-about">
       {/* ── Masthead ─────────────────────────────────────────────── */}
-      <div className="container-page pt-10 pb-10 sm:pt-12 sm:pb-12">
+      <div className="container-page pb-12">
           <PageSeo route="/about" />
 
-        <p className="eyebrow">Great Oaks Sycamore DECA</p>
-        <h1 className="page-title max-w-4xl">
+        <ChapterBanner label="Great Oaks · Sycamore DECA" symbol="team">
+          <h1 className="page-title max-w-4xl">
           Our chapter
         </h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-pine-700">
           {site.mission}
         </p>
+        </ChapterBanner>
 
         {/* Wide editorial photograph */}
         <figure className="mt-8 sm:mt-10">

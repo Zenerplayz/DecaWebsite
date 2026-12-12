@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 export default function Logo({
@@ -9,7 +10,14 @@ export default function Logo({
 }) {
   return (
     <span className={cn("inline-flex items-center gap-2", className)}>
-      <span aria-hidden="true" className="mx-1 h-4 w-4 rotate-45 shrink-0 border-[4px] border-[#f6bb1c]" />
+      <Image
+        src="https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/639a016e5a7a932efe148253_DECA%20Logo%20Blue.png"
+        width={48}
+        height={48}
+        alt=""
+        unoptimized
+        className={cn("h-12 w-12 shrink-0 object-contain", variant === "light" && "bg-white p-1")}
+      />
       <span
         className={cn(
           "font-display text-xl font-bold tracking-tight",

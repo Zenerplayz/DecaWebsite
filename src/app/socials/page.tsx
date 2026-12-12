@@ -1,3 +1,4 @@
+import ChapterBanner from "@/components/chapter-banner";
 import PageSeo from "@/components/page-seo";
 import InstagramFeed from "@/components/instagram-feed";
 import { site } from "@/data/site";
@@ -10,12 +11,11 @@ export const metadata = pageMetadata("/socials");
 
 export default function Socials() {
   return (
-    <section className="pt-16">
-      <div className="container-page py-10 sm:py-12">
+    <section className="pt-16 chapter-socials">
+      <div className="container-page pb-12">
           <PageSeo route="/socials" />
         {/* Masthead */}
-        <header className="max-w-2xl">
-
+        <ChapterBanner label="Socials" symbol="camera">
           <h1 className="page-title">
             Chapter photos & updates
           </h1>
@@ -39,7 +39,7 @@ export default function Socials() {
               );
             })}
           </div>
-        </header>
+        </ChapterBanner>
 
         <section className="mt-10 border-t border-pine-200 pt-7" aria-label="Instagram">
           <InstagramFeed feedId={site.beholdFeedId} />

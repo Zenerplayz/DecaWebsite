@@ -1,3 +1,4 @@
+import ChapterBanner from "@/components/chapter-banner";
 import PageSeo from "@/components/page-seo";
 import { practiceQuestions } from "@/data/questions";
 import { clusters } from "@/data/content";
@@ -8,19 +9,18 @@ export const metadata = pageMetadata("/compete/practice");
 
 export default function PracticePage() {
   return (
-    <section className="pt-16">
-      <div className="container-page py-10 sm:py-12">
+    <section className="pt-16 chapter-practice">
+      <div className="container-page pb-12">
           <PageSeo route="/compete/practice" />
-        <div className="max-w-2xl">
-
+        <ChapterBanner label="Competition prep" symbol="pencil">
           <h1 className="page-title">
             Practice tests
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-pine-600">
             Choose your cluster and test length. After the test, review your score and explanations for the questions you missed.
           </p>
-        </div>
-        <div className="mt-10 border-t border-pine-900/10 pt-8">
+        </ChapterBanner>
+        <div className="practice-stage mt-10">
           <QuizClient questions={practiceQuestions} clusters={clusters} />
         </div>
         <section className="mt-12 max-w-3xl border-t border-pine-900/10 pt-8" aria-labelledby="practice-guide-heading">

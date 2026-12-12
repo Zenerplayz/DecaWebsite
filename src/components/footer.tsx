@@ -4,16 +4,16 @@ import { site } from "@/data/site";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-pine-200 bg-white">
+    <footer className="chapter-footer">
       <div className="container-page grid gap-7 py-8 sm:grid-cols-[1fr_auto] sm:py-10">
         <div>
-          <Logo variant="dark" />
-          <p className="mt-2 text-sm text-pine-700">
+          <Logo variant="light" />
+          <p className="mt-2 text-sm text-pine-100">
             Great Oaks · {site.school} · Cincinnati, Ohio
           </p>
           <nav
             aria-label="Footer"
-            className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm font-semibold text-pine-800"
+            className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm font-semibold text-pine-100"
           >
             {site.nav.map((item) => (
               <Link
@@ -32,7 +32,7 @@ export default function Footer() {
             </Link>
           </nav>
         </div>
-        <div className="flex flex-col items-start text-sm text-pine-700 sm:items-end">
+        <div className="flex flex-col items-start text-sm text-pine-100 sm:items-end">
           <a
             href={`mailto:${site.advisorEmail}`}
             className="text-link break-all"
@@ -52,7 +52,7 @@ export default function Footer() {
           </Link>
         </div>
       </div>
-      <div className="container-page flex flex-col gap-2 border-t border-pine-100 py-5 text-xs text-pine-700 sm:flex-row sm:justify-between">
+      <div className="container-page flex flex-col gap-2 border-t border-pine-100 py-5 text-xs text-pine-100 sm:flex-row sm:justify-between">
         <p>
           © {new Date().getFullYear()} {site.chapterName}
         </p>

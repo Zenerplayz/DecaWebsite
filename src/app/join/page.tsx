@@ -1,3 +1,4 @@
+import ChapterBanner from "@/components/chapter-banner";
 import PageSeo from "@/components/page-seo";
 import Link from "next/link";
 import { ArrowRight, ChevronDown } from "lucide-react";
@@ -35,18 +36,17 @@ const steps = [
 
 export default function Join() {
   return (
-    <section className="pt-16">
+    <section className="pt-16 chapter-join">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c"),
         }}
       />
-      <div className="container-page py-10 sm:py-12">
+      <div className="container-page pb-12">
           <PageSeo route="/join" />
         {/* Masthead */}
-        <header className="mx-auto max-w-2xl">
-
+        <ChapterBanner label="Join Sycamore DECA" symbol="plane">
           <h1 className="page-title">
             Become a member
           </h1>
@@ -54,7 +54,7 @@ export default function Join() {
             Taking a marketing class, or taken one before? Visit Mr. Steedly
             to confirm your registration, then join us at a meeting.
           </p>
-        </header>
+        </ChapterBanner>
 
         {/* Steps — open typographic sequence */}
         <ol className="mx-auto mt-8 max-w-2xl border-t border-pine-900/10 sm:mt-10">

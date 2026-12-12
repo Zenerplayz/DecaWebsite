@@ -1,3 +1,4 @@
+import ChapterBanner from "@/components/chapter-banner";
 import PageSeo from "@/components/page-seo";
 import Link from "next/link";
 import {
@@ -475,10 +476,10 @@ function SectionHeader({
 
 export default function Roleplay() {
   return (
-    <section className="pt-16">
-      <div className="container-page py-10 sm:py-12">
+    <section className="pt-16 chapter-roleplay">
+      <div className="container-page pb-12">
         <PageSeo route="/compete/roleplay" />
-        <header>
+        <ChapterBanner label="Competition prep" symbol="mic">
           <h1 className="page-title max-w-3xl">Role-play preparation</h1>
           <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-pine-700">
             Build a clear response, apply the case facts and rehearse your
@@ -507,7 +508,7 @@ export default function Roleplay() {
             </a>{" "}
             specify 30-minute preparation and a 15-minute interview.
           </p>
-        </header>
+        </ChapterBanner>
 
         <ul className="mt-8 grid grid-cols-1 divide-y divide-pine-900/10 border-y border-pine-900/10 sm:mt-10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           {formatStats.map((s) => (
