@@ -1,52 +1,51 @@
-import PageSeo from "@/components/page-seo";
-import InstagramFeed from "@/components/instagram-feed";
-import { site } from "@/data/site";
-import { InstagramIcon, TikTokIcon, XIcon } from "@/components/social-icons";
-import { pageMetadata } from "@/data/seo";
+import Image from "next/image";
+import { ArrowUpRight, Instagram } from "lucide-react";
+import { CHAPTER_LINKS, CHAPTER_PHOTOS } from "@/data/chapter";
+import { PageHeader } from "@/components/PageHeader";
+import { PhotoShowcase } from "@/components/PhotoShowcase";
 
-const platformIcon = { Instagram: InstagramIcon, TikTok: TikTokIcon, X: XIcon };
-
-export const metadata = pageMetadata("/socials");
-
-export default function Socials() {
+export default function SocialsPage() {
   return (
-    <section className="pt-16">
-      <div className="container-page py-10 sm:py-12">
-          <PageSeo route="/socials" />
-        {/* Masthead */}
-        <header className="max-w-2xl">
+    <div>
+      <PageHeader
+        eyebrow="@sycamore.deca"
+        title="Chapter Photo Gallery"
+        description="From practice in Room 1243 to the awards stage in Atlanta, here’s what our chapter has been up to."
+      />
 
-          <h1 className="page-title">
-            Chapter photos & updates
-          </h1>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-pine-600">
-            See chapter photos, competition results, and announcements from @sycamore.deca.
-          </p>
-          <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-3">
-            {site.socials.map((s) => {
-              const Icon = platformIcon[s.platform];
-              return (
-                <a
-                  key={s.platform}
-                  href={s.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-link"
-                >
-                  <Icon aria-hidden="true" className="h-4 w-4" />
-                  {s.handle}
-                </a>
-              );
-            })}
+      <section className="bg-stone-50 py-14 sm:py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between border border-ink-900/15 bg-white p-5">
+            <div className="flex items-center gap-4">
+              <Image width={48} height={48}
+                src="/images/ig-profile-logo.jpg"
+                alt="Sycamore DECA Instagram profile badge"
+                className="h-12 w-12 rounded-full border border-ink-900/15 object-cover"
+              />
+              <div>
+                <p className="text-sm font-bold text-ink-900">
+                  Sycamore DECA ({CHAPTER_LINKS.instagramHandle})
+                </p>
+                <p className="text-xs text-ink-700">
+                  Follow us for workshop dates, trip photos and competition results.
+                </p>
+              </div>
+            </div>
+            <a
+              href={CHAPTER_LINKS.instagramUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-sm bg-pine-900 px-4 py-2.5 text-xs font-bold text-white hover:bg-pine-800 transition-colors"
+            >
+              <Instagram className="h-4 w-4 text-gold-400" />
+              Follow on Instagram
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
           </div>
-        </header>
 
-        <section className="mt-10 border-t border-pine-200 pt-7" aria-label="Instagram">
-          <InstagramFeed feedId={site.beholdFeedId} />
-        </section>
-      </div>
-
-
-    </section>
+          <PhotoShowcase photos={CHAPTER_PHOTOS} enableFilter />
+        </div>
+      </section>
+    </div>
   );
 }

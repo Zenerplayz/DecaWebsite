@@ -1,94 +1,21 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+import "@fontsource/barlow-condensed/600.css";
+import "@fontsource/barlow-condensed/700.css";
+import "@fontsource/barlow-condensed/800.css";
+import "@fontsource/plus-jakarta-sans/400.css";
+import "@fontsource/plus-jakarta-sans/500.css";
+import "@fontsource/plus-jakarta-sans/600.css";
+import "@fontsource/plus-jakarta-sans/700.css";
+import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/jetbrains-mono/600.css";
 import "./globals.css";
-import Navbar from "@/components/navbar";
-import Footer from "@/components/footer";
-import { site } from "@/data/site";
-import { siteUrl } from "@/data/seo";
-
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": `${siteUrl}/#organization`,
-  name: site.shortName,
-  alternateName: [
-    site.chapterName,
-    `${site.school} DECA`,
-    "Sycamore DECA Ohio",
-  ],
-  url: siteUrl,
-  image: `${siteUrl}/images/icdc-winners.jpg`,
-  description:
-    "Great Oaks Sycamore DECA is the DECA chapter at Sycamore High School in Cincinnati, Ohio, preparing emerging leaders and entrepreneurs in marketing, finance, hospitality, and management.",
-  location: {
-    "@type": "Place",
-    name: "Sycamore High School, Cincinnati, Ohio",
-  },
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Cincinnati",
-    addressRegion: "OH",
-    addressCountry: "US",
-  },
-  memberOf: {
-    "@type": "Organization",
-    "@id": "https://www.ohiodeca.org/#organization",
-    name: "Ohio DECA",
-    url: "https://www.ohiodeca.org/",
-  },
-  sameAs: site.socials.map((s) => s.url),
-};
-
-const websiteJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": `${siteUrl}/#website`,
-  url: siteUrl,
-  name: site.shortName,
-  alternateName: site.chapterName,
-  inLanguage: "en-US",
-  publisher: { "@id": `${siteUrl}/#organization` },
-};
-
-const sans = localFont({
-  src: [
-    { path: "./fonts/source-sans-pro-400-normal.woff2", weight: "400", style: "normal" },
-    { path: "./fonts/source-sans-pro-600-normal.woff2", weight: "600", style: "normal" },
-    { path: "./fonts/source-sans-pro-700-normal.woff2", weight: "700", style: "normal" },
-    { path: "./fonts/source-sans-pro-400-italic.woff2", weight: "400", style: "italic" },
-    { path: "./fonts/source-sans-pro-600-italic.woff2", weight: "600", style: "italic" },
-    { path: "./fonts/source-sans-pro-700-italic.woff2", weight: "700", style: "italic" },
-  ],
-  display: "swap",
-  variable: "--font-source-sans-pro",
-});
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: {
-    default: "Sycamore DECA | Sycamore High School, Cincinnati",
-    template: "%s | Sycamore DECA",
-  },
+  title: "Sycamore DECA | Sycamore High School, Cincinnati",
   description:
-    "Great Oaks Sycamore DECA is the DECA chapter at Sycamore High School in Cincinnati, Ohio. Chapter info, event calendar, competition prep, and practice tests for members and future members.",
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: "/",
-    siteName: site.shortName,
-    title: site.shortName,
-    description:
-      "The DECA chapter at Sycamore High School in Cincinnati, Ohio — chapter info, event calendar, competition prep, and practice tests.",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: site.shortName,
-    description:
-      "The DECA chapter at Sycamore High School in Cincinnati, Ohio — chapter info, event calendar, competition prep, and practice tests.",
-  },
+    "Find Sycamore High School DECA meetings, learn how to join, and prepare for competition with practice questions and role-play guides.",
 };
 
 export default function RootLayout({
@@ -97,16 +24,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`scroll-smooth ${sans.variable}`}>
-      <body>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify([organizationJsonLd, websiteJsonLd]).replace(/</g, "\\u003c"),
-          }}
-        />
+    <html lang="en">
+      <body className="min-h-screen flex flex-col bg-stone-50 text-ink-900 antialiased selection:bg-gold-500/30 selection:text-pine-950">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-white focus:p-3">
+          Skip to content
+        </a>
         <Navbar />
-        <main id="main-content" tabIndex={-1} className="focus:outline-none">{children}</main>
+        <main id="main" tabIndex={-1} className="flex-1 min-w-0">{children}</main>
         <Footer />
       </body>
     </html>

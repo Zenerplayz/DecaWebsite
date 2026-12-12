@@ -1,124 +1,104 @@
-import PageSeo from "@/components/page-seo";
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ChevronDown } from "lucide-react";
-import { faqs } from "@/data/content";
-import { site } from "@/data/site";
-import { pageMetadata } from "@/data/seo";
+import { ArrowRight, ChevronDown, Mail } from "lucide-react";
+import { CHAPTER_LINKS, JOIN_FAQS } from "@/data/chapter";
+import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = pageMetadata("/join");
+export default function JoinPage() {
+  const [openIdx, setOpenIdx] = useState<number | null>(0);
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
-    "@type": "Question",
-    name: f.question,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: f.answer,
-    },
-  })),
-};
-
-const steps = [
-  {
-    numeral: "01",
-    title: "Visit Mr. Steedly",
-    desc: "Stop by his room in the marketing wing — he’ll get you signed up.",
-  },
-  {
-    numeral: "02",
-    title: "Come to meetings",
-    desc: "Dates and locations are posted on the calendar. That’s it — you’re in.",
-  },
-];
-
-export default function Join() {
   return (
-    <section className="pt-16">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c"),
-        }}
+    <div>
+      <PageHeader
+        eyebrow="2026–27 Chapter Membership"
+        title="Join Sycamore DECA"
+        description="Open to any Sycamore High School student in grades 9–12 who is taking or has taken a marketing class."
       />
-      <div className="container-page py-10 sm:py-12">
-          <PageSeo route="/join" />
-        {/* Masthead */}
-        <header className="mx-auto max-w-2xl">
 
-          <h1 className="page-title">
-            Become a member
-          </h1>
-          <p className="mt-5 text-lg leading-relaxed text-pine-600">
-            Taking a marketing class, or taken one before? Visit Mr. Steedly
-            to confirm your registration, then join us at a meeting.
-          </p>
-        </header>
-
-        {/* Steps — open typographic sequence */}
-        <ol className="mx-auto mt-8 max-w-2xl border-t border-pine-900/10 sm:mt-10">
-          {steps.map((s) => (
-            <li key={s.numeral} className="rule flex items-start gap-6 py-6 sm:gap-8 sm:py-8">
-              <span className="ghost-numeral shrink-0" aria-hidden="true">
-                {s.numeral}
+      <section className="bg-stone-50 py-14 sm:py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-5 space-y-5">
+            <div className="border border-ink-900/15 bg-white p-6 space-y-4">
+              <span className="font-mono-label text-xs font-semibold uppercase tracking-wider text-gold-600">
+                Step 01
               </span>
-              <div className="pt-1 sm:pt-2">
-                <h2 className="font-display text-xl font-semibold text-pine-950 sm:text-2xl">
-                  {s.title}
-                </h2>
-                <p className="mt-2 max-w-md leading-relaxed text-pine-600">{s.desc}</p>
+              <h2 className="text-xl font-bold text-ink-900">
+                Visit Mr. Steedly in Room 1243
+              </h2>
+              <p className="text-sm leading-relaxed text-ink-700">
+                Stop by the marketing wing to register. If you’re unsure which
+                class counts or whether you can still join this year, ask Mr. Steedly.
+              </p>
+            </div>
+
+            <div className="border border-ink-900/15 bg-white p-6 space-y-4">
+              <span className="font-mono-label text-xs font-semibold uppercase tracking-wider text-gold-600">
+                Step 02
+              </span>
+              <h2 className="text-xl font-bold text-ink-900">
+                Come to a meeting
+              </h2>
+              <p className="text-sm leading-relaxed text-ink-700">
+                Check the calendar for the next meeting. If you don’t see a date,
+                email Mr. Steedly and ask when to come by.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-1">
+                <Link
+                  href="/calendar"
+                  className="inline-flex items-center gap-1.5 rounded-sm bg-gold-500 px-4 py-2.5 text-xs font-bold text-pine-950 hover:bg-gold-400 transition-colors"
+                >
+                  See Meeting Dates
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+                <a
+                  href={`mailto:${CHAPTER_LINKS.email}`}
+                  className="inline-flex items-center gap-1.5 rounded-sm border border-ink-900/20 px-4 py-2.5 text-xs font-bold text-ink-900 hover:border-pine-900 transition-colors"
+                >
+                  <Mail className="h-3.5 w-3.5" />
+                  Email Advisor
+                </a>
               </div>
-            </li>
-          ))}
-        </ol>
-
-        <div className="mx-auto flex max-w-2xl flex-wrap gap-x-6 gap-y-2">
-          <Link href="/calendar" className="text-link">
-            See meeting dates
-            <ArrowRight aria-hidden="true" className="h-4 w-4" />
-          </Link>
-          <a href={`mailto:${site.advisorEmail}`} className="text-link">
-            Ask {site.advisorName} about joining
-          </a>
-        </div>
-
-        {/* FAQ — borderless accordion */}
-        <section aria-labelledby="faq-heading" className="mx-auto mt-12 max-w-2xl sm:mt-14">
-          <h2 id="faq-heading" className="font-display text-2xl font-bold text-pine-950 sm:text-3xl">
-            Common questions
-          </h2>
-          <div className="mt-6">
-            {faqs.map((f) => (
-              <details key={f.question} className="group rule">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-display text-lg font-medium text-pine-950 marker:hidden [&::-webkit-details-marker]:hidden">
-                  {f.question}
-                  <ChevronDown
-                    aria-hidden="true"
-                    className="h-4 w-4 shrink-0 text-gold-600 transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
-                  />
-                </summary>
-                <p className="max-w-xl pb-6 pr-8 leading-relaxed text-pine-600">{f.answer}</p>
-              </details>
-            ))}
+            </div>
           </div>
-        </section>
 
-        {/* Contact CTA */}
-        <div className="mx-auto mt-16 max-w-2xl rule pt-12 pb-4 sm:mt-20">
-          <span className="eyebrow">Still have questions?</span>
-          <p className="font-display text-2xl font-medium leading-snug text-pine-950 sm:text-3xl">
-            Email{" "}
-            <a
-              href={`mailto:${site.advisorEmail}`}
-              className="text-link italic"
-            >
-              {site.advisorName}
-            </a>{" "}
-            — he’ll take care of the rest.
-          </p>
+          <div className="lg:col-span-7">
+            <h2 className="font-display text-3xl font-extrabold uppercase tracking-tight text-ink-900 mb-5">
+              Frequently Asked Questions
+            </h2>
+            <div className="divide-y divide-ink-900/15 border border-ink-900/15 bg-white">
+              {JOIN_FAQS.map((item, idx) => {
+                const isOpen = openIdx === idx;
+                return (
+                  <div key={item.q}>
+                    <button
+                      type="button"
+                      onClick={() => setOpenIdx(isOpen ? null : idx)}
+                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left hover:bg-stone-50 transition-colors"
+                      aria-expanded={isOpen}
+                    >
+                      <span className="text-sm font-bold text-ink-900">
+                        {item.q}
+                      </span>
+                      <ChevronDown
+                        className={`h-4 w-4 shrink-0 text-ink-700 transition-transform ${
+                          isOpen ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+                    {isOpen && (
+                      <div className="px-5 pb-4 text-sm leading-relaxed text-ink-700">
+                        {item.a}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }

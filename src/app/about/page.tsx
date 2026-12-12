@@ -1,169 +1,152 @@
-import PageSeo from "@/components/page-seo";
 import Image from "next/image";
+import { ArrowUpRight, Mail } from "lucide-react";
+import { CHAPTER_LINKS, CLUSTER_TRACKS, OFFICERS } from "@/data/chapter";
+import { PageHeader } from "@/components/PageHeader";
 
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
-import { officers } from "@/data/content";
-import { site } from "@/data/site";
-import { aboutPhoto, advisorPhoto } from "@/data/photos";
-import { pageMetadata } from "@/data/seo";
+export default function AboutPage() {
+  const executives = OFFICERS.filter((o) => o.tier === "Executive");
+  const vps = OFFICERS.filter((o) => o.tier === "Vice President");
+  const associates = OFFICERS.filter((o) => o.tier === "Associate");
 
-export const metadata = pageMetadata("/about");
-
-const president = officers.find((o) => o.role === "President");
-const vicePresidents = officers.filter((o) => o.role.startsWith("VP"));
-const associates = officers.filter(
-  (o) => o.role !== "President" && !o.role.startsWith("VP"),
-);
-
-function RosterRow({ name, role }: { name: string; role: string }) {
   return (
-    <li className="group rule flex flex-col gap-0.5 py-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8">
-      <span className="text-xl font-semibold text-pine-950">
-        {name}
-      </span>
-      <span className="text-sm font-semibold uppercase tracking-[0.15em] text-pine-600 sm:text-right">
-        {role}
-      </span>
-    </li>
-  );
-}
+    <div>
+      <PageHeader
+        eyebrow="About the Chapter"
+        title="Meet Sycamore DECA"
+        description="At Sycamore High School, we practice business decisions together. You might pitch a new product one week and play the judge for a teammate the next."
+      />
 
-export default function About() {
-  return (
-    <section className="pt-16">
-      {/* ── Masthead ─────────────────────────────────────────────── */}
-      <div className="container-page pt-10 pb-10 sm:pt-12 sm:pb-12">
-          <PageSeo route="/about" />
-
-        <p className="eyebrow">Great Oaks Sycamore DECA</p>
-        <h1 className="page-title max-w-4xl">
-          Our chapter
-        </h1>
-        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-pine-700">
-          {site.mission}
-        </p>
-
-        {/* Wide editorial photograph */}
-        <figure className="mt-8 sm:mt-10">
-          <div className="relative aspect-[4/3] w-full overflow-hidden md:aspect-video">
-            <Image
-              src={aboutPhoto.src}
-              alt={aboutPhoto.alt}
-              fill
-              preload
-              sizes="(min-width: 1152px) 1088px, 100vw"
-              className="object-cover object-[center_40%]"
+      {/* STAGE FEATURE PHOTO */}
+      <section className="bg-stone-50 py-14 sm:py-16 border-b border-stone-200">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 gap-8 lg:grid-cols-12 items-center">
+          <div className="lg:col-span-7 overflow-hidden border border-ink-900/15 bg-white">
+            <Image priority width={1050} height={450} sizes="(min-width: 1024px) 640px, 100vw"
+              src="/images/awards-stage.jpg"
+              alt="Sycamore DECA members on stage with award plaques at a chapter ceremony"
+              className="aspect-[21/9] w-full object-cover object-center"
             />
           </div>
-          <figcaption className="mt-3 text-sm text-pine-700">
-            Chapter members at our awards ceremony.
-          </figcaption>
-        </figure>
-      </div>
-
-      {/* ── Officer roster: typographic list on a white band ─────── */}
-      <div className="border-y border-pine-100 bg-white">
-        <div className="container-page py-10 sm:py-14">
-          <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-semibold tracking-tight text-pine-950 sm:text-4xl">
-              The officer team
-            </h2>
-            <p className="mt-4 leading-relaxed text-pine-600">
-              Thirteen students plan every meeting, social, and competition
-              season. Find any of them in the halls — they&rsquo;re happy to talk
-              DECA.
+          <div className="lg:col-span-5 space-y-4">
+            <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-600">
+              Sycamore High School · Great Oaks
             </p>
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-ink-900">
+              What we do at meetings
+            </h2>
+            <p className="text-sm leading-relaxed text-ink-700">
+              Our officers run workshops on exams and role-plays. Bring a
+              question you missed or a case you want to try. If you’re choosing
+              your first event, ask an officer to walk you through theirs.
+            </p>
+            <div className="grid grid-cols-2 gap-3 pt-2">
+              <div className="border border-ink-900/15 bg-white p-4">
+                <p className="font-display text-3xl font-bold text-pine-900">{OFFICERS.length}</p>
+                <p className="text-xs font-medium text-ink-700">Student Officers</p>
+              </div>
+              <div className="border border-ink-900/15 bg-white p-4">
+                <p className="font-display text-3xl font-bold text-pine-900">{CLUSTER_TRACKS.length}</p>
+                <p className="text-xs font-medium text-ink-700">Practice Subjects</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* OFFICER TEAM */}
+      <section className="bg-stone-50 py-14 sm:py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="border-b border-ink-900/20 pb-4">
+            <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-600">
+              Student Leadership
+            </p>
+            <h2 className="mt-1 font-display text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-ink-900">
+              Chapter Officer Team
+            </h2>
           </div>
 
-          {/* President, given room to breathe */}
-          {president && (
-            <article className="mt-8 pb-4 sm:mt-10">
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-gold-700">
-                {president.role}
-              </p>
-              <h3 className="mt-2 font-display text-3xl font-semibold tracking-tight text-pine-950 sm:text-4xl">
-                {president.name}
-              </h3>
-            </article>
-          )}
+          <div className="mt-8 space-y-8">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[...executives, ...vps].map((officer) => (
+                <div
+                  key={officer.name}
+                  className="border border-ink-900/15 bg-white p-5"
+                >
+                  <span className="font-mono-label text-[11px] font-semibold uppercase tracking-wider text-gold-600">
+                    {officer.tier}
+                  </span>
+                  <h3 className="mt-1.5 text-lg font-bold text-ink-900">
+                    {officer.name}
+                  </h3>
+                  <p className="text-sm text-ink-700">{officer.role}</p>
+                </div>
+              ))}
+            </div>
 
-          {vicePresidents.length > 0 && (
-            <section aria-label="Vice presidents">
-              <h3 className="pt-8 text-sm font-bold uppercase tracking-[0.2em] text-pine-600">
-                Vice Presidents
+            <div>
+              <h3 className="font-mono-label text-xs font-bold uppercase tracking-[0.14em] text-ink-700 mb-3">
+                Chapter Associates
               </h3>
-              <ul className="mt-2">
-                {vicePresidents.map((o) => (
-                  <RosterRow key={o.name} name={o.name} role={o.role} />
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {associates.map((officer) => (
+                  <div
+                    key={officer.name}
+                    className="border border-ink-900/15 bg-white px-4 py-3.5"
+                  >
+                    <p className="text-sm font-bold text-ink-900">{officer.name}</p>
+                    <p className="text-xs text-ink-700 mt-0.5">{officer.role}</p>
+                  </div>
                 ))}
-              </ul>
-            </section>
-          )}
-
-          {associates.length > 0 && (
-            <section aria-label="Associates">
-              <h3 className="pt-12 text-sm font-bold uppercase tracking-[0.2em] text-pine-600">
-                Associates
-              </h3>
-              <ul className="mt-2">
-                {associates.map((o) => (
-                  <RosterRow key={o.name} name={o.name} role={o.role} />
-                ))}
-              </ul>
-            </section>
-          )}
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
+      </section>
 
-      {/* ── Advisor: drop-cap profile paired with portrait ───────── */}
-      <div className="container-page py-10 sm:py-14">
-        <div className="grid items-center gap-10 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-16">
-          <figure className="order-2 mx-auto w-full max-w-sm md:order-1 md:mx-0">
-            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm">
-              <Image
-                src={advisorPhoto.src}
-                alt={advisorPhoto.alt}
-                fill
-                sizes="(min-width: 768px) 320px, (min-width: 640px) 384px, calc(100vw - 2rem)"
-                className="object-cover"
+      {/* ADVISOR SPOTLIGHT */}
+      <section className="bg-stone-100 border-t border-stone-200 py-14 sm:py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-12 items-center border border-ink-900/15 bg-white p-6 sm:p-8">
+            <div className="md:col-span-4 overflow-hidden bg-pine-950">
+              <Image width={360} height={360} sizes="(min-width: 768px) 360px, 100vw"
+                src="/images/advisor-steedly.jpg"
+                alt="Chapter advisor Mr. Steedly at the Cincinnati Open tennis tournament"
+                className="aspect-square w-full object-cover"
               />
             </div>
-          </figure>
-
-          <div className="order-1 md:order-2">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-gold-700">
-              Chapter Advisor
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-pine-950 sm:text-4xl">
-              {site.advisorName}
-            </h2>
-            <p className="mt-5 leading-relaxed text-pine-700">
-              Every meeting, fundraiser, and competition entry passes through one
-              classroom in the marketing wing. {site.advisorName} teaches the
-              chapter’s business courses and helps members prepare for exams,
-              role-plays, and competition.
-            </p>
-            <p className="mt-6">
-              <a href={`mailto:${site.advisorEmail}`} className="text-link">
-                Email {site.advisorName}
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
-            </p>
+            <div className="md:col-span-8 space-y-3">
+              <span className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-600">
+                Chapter Advisor · Room 1243
+              </span>
+              <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-ink-900">
+                Mr. Steedly
+              </h2>
+              <p className="text-sm leading-relaxed text-ink-700">
+                Mr. Steedly advises the chapter and helps members prepare for
+                competition. Stop by Room 1243 in the marketing wing to ask
+                about joining, registering for an event or traveling with the team.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-4">
+                <a
+                  href={`mailto:${CHAPTER_LINKS.email}`}
+                  className="inline-flex items-center gap-2 rounded-sm bg-pine-900 px-4 py-2.5 text-xs font-bold text-white hover:bg-pine-800 transition-colors"
+                >
+                  <Mail className="h-3.5 w-3.5 text-gold-400" />
+                  {CHAPTER_LINKS.email}
+                </a>
+                <a
+                  href={CHAPTER_LINKS.sponsorFormUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-sm border border-ink-900/20 px-4 py-2.5 text-xs font-bold text-ink-900 hover:border-pine-900 transition-colors"
+                >
+                  Sponsorship Inquiry
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
-
-        {/* ── Quiet closing invitation ───────────────────────────── */}
-        <div className="rule mt-20 flex flex-col gap-6 pt-10 sm:flex-row sm:items-end sm:justify-between">
-          <p className="max-w-lg text-2xl font-semibold leading-snug text-pine-950">
-            Interested in joining?
-          </p>
-          <Link href="/join" className="text-link shrink-0">
-            Join the chapter
-            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
-        </div>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }

@@ -1,58 +1,31 @@
 # Sycamore DECA
 
-The student-run website for Great Oaks Sycamore DECA at Sycamore High School in Cincinnati, Ohio. It brings chapter information, competition preparation and study tools into one place.
+Next.js chapter website for Sycamore High School in Cincinnati. Use Node 22 or 24 and npm. Run `npm ci` and `npm run dev` for local development.
 
-**[Visit the website](https://sycamoredeca.com)** · **[Practice tests](https://sycamoredeca.com/compete/practice)** · **[Role-play guide](https://sycamoredeca.com/compete/roleplay)**
+## How the site works
 
-Built and maintained as a student project by Sebastian Schuermeyer, with chapter content supplied by the chapter. Independent chapter website; not affiliated with DECA Inc.
+- The chapter links, officers, photos, FAQs and role-play tips live in `src/data/chapter.ts`. Review the roster, registration instructions and membership year each season.
+- The homepage and calendar fetch the public Google Calendar feed on the server. Pages revalidate every five minutes. Times display in Eastern time. An empty calendar and a failed request show different messages. The season overview intentionally omits dates.
+- The five unofficial question banks in `src/data/questions` use stable numeric IDs. Keep IDs unique and preserve them when correcting a question. The quiz shuffles choices, scores in the browser and stores past mistakes in local storage on that browser. A refresh ends the current session. There is no account or server-side score history.
+- The role-play guide includes an original case, a judge question and a sample response. Some chapter resources require a Google account. Confirm permissions with a student account before distributing them.
 
-## Features
+## Release checks
 
-- Chapter leadership, membership guidance, photos and contact information.
-- Google Calendar summaries with recurrence, cancellation and Eastern-time handling.
-- Cluster practice tests with randomized answers, explanations and recoverable progress in the same browser tab.
-- Event-aware role-play coaching and links to official competition guidelines.
-- Search metadata, canonical URLs, structured data and social sharing previews.
-
-## Development
-
-Use Node.js 22 or newer and npm.
-
-```sh
-npm ci
-npm run dev
-```
-
-Open [localhost:3000](http://localhost:3000). No application secrets or database are required. Calendar and optional Instagram content depend on external services; chapter pages remain usable when those services are unavailable.
+Run these commands from the repository root, with the development server stopped.
 
 ```sh
 npm run lint
+npm run typecheck
 npm test
+npm audit
 npm run build
-npm run test:seo
-npm audit --omit=dev
-npm start
+npm start -- -H 127.0.0.1 -p 3188
 ```
 
-`build` uses Next.js's Webpack production compiler for a reproducible build across supported development environments. `test:seo` checks the built pages; run it after `build`. GitHub Actions runs lint, functional checks, build and metadata checks before release.
+In another terminal run `npm run qa:browser`. Use `npx playwright install chromium` once if Chromium is missing, or set `$env:QA_BROWSER="msedge"` in PowerShell to use installed Edge. Set `QA_URL` to override the local URL.
 
-## Project structure
+The browser suite checks eight routes, image decoding, internal links, responsive widths, keyboard navigation, the FAQ and photo dialog, quiz scores, saved mistakes and exam expiry. It reports accessibility findings from Google's external calendar frame separately. Test keyboard access to the direct calendar link as well.
 
-| Path | Purpose |
-| --- | --- |
-| `src/app/` | Public pages, metadata routes and shared layout |
-| `src/components/` | Navigation, calendar summaries and chapter UI |
-| `src/data/` | Chapter content, question bank and search metadata |
-| `src/lib/` | Calendar parsing and quiz-session persistence |
-| `public/images/` | Chapter photography |
-| `scripts/` | Calendar, quiz-session and built-page checks |
-| `docs/maintenance.md` | Content ownership, deployment and maintenance notes |
-| `AGENTS.md`, `CLAUDE.md` | Guidance for coding assistants |
+The question audit checks structure, duplicate IDs and prompts, choice validity and selected answer regressions. Have an advisor review new answer keys and explanations. Passing a structural check cannot establish subject accuracy.
 
-## Content and limitations
-
-Practice questions are independent study material, not official DECA exams. Answer explanations should be reviewed by an advisor when uncertain. Official event rules and the actual judge's form take precedence over this site's coaching guidance.
-
-Quiz progress uses session storage in the current tab; closing the tab can remove it. Chapter statistics, officer titles and event dates must be confirmed with the chapter. This repository does not establish search rankings, AI citations or measured student outcomes.
-
-Photography and chapter branding retain their owners' rights. Source Sans Pro's SIL Open Font License is included in `src/app/fonts/LICENSE.md`.
+The calendar suite covers empty and failed feeds, Eastern time, all-day events, daylight saving time, recurring exceptions, cancellations and limits. Run with `$env:TZ="UTC"` to simulate a UTC host.
