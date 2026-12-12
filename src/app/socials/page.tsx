@@ -15,7 +15,7 @@ export default function Socials() {
       <div className="container-page pb-12">
           <PageSeo route="/socials" />
         {/* Masthead */}
-        <ChapterBanner label="Socials" symbol="camera">
+        <ChapterBanner label="Socials">
           <h1 className="page-title">
             Chapter photos & updates
           </h1>

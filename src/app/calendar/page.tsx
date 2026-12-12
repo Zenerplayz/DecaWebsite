@@ -17,7 +17,7 @@ export default async function CalendarPage() {
       <div className="container-page pb-12">
           <PageSeo route="/calendar" />
         {/* Masthead */}
-        <ChapterBanner label="Chapter calendar" symbol="calendar">
+        <ChapterBanner label="Chapter calendar">
           <h1 className="page-title">
             What’s coming up
           </h1>

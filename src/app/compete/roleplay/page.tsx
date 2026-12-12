@@ -479,7 +479,7 @@ export default function Roleplay() {
     <section className="pt-16 chapter-roleplay">
       <div className="container-page pb-12">
         <PageSeo route="/compete/roleplay" />
-        <ChapterBanner label="Competition prep" symbol="mic">
+        <ChapterBanner label="Competition prep">
           <h1 className="page-title max-w-3xl">Role-play preparation</h1>
           <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-pine-700">
             Build a clear response, apply the case facts and rehearse your

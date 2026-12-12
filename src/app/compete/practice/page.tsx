@@ -12,7 +12,7 @@ export default function PracticePage() {
     <section className="pt-16 chapter-practice">
       <div className="container-page pb-12">
           <PageSeo route="/compete/practice" />
-        <ChapterBanner label="Competition prep" symbol="pencil">
+        <ChapterBanner label="Competition prep">
           <h1 className="page-title">
             Practice tests
           </h1>

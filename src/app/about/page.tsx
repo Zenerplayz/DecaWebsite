@@ -37,7 +37,7 @@ export default function About() {
       <div className="container-page pb-12">
           <PageSeo route="/about" />
 
-        <ChapterBanner label="Great Oaks · Sycamore DECA" symbol="team">
+        <ChapterBanner label="Great Oaks · Sycamore DECA">
           <h1 className="page-title max-w-4xl">
           Our chapter
         </h1>

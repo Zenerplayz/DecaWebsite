@@ -65,23 +65,6 @@ main .text-link:hover { text-decoration-thickness: 4px; }
 .chapter-banner p:not(.chapter-label) { color: #edf6ef; max-width: 59ch; }
 .chapter-banner .text-link { color: var(--sun); text-decoration-color: currentColor; }
 .chapter-banner :focus-visible, .chapter-footer :focus-visible { outline-color: var(--sun); }
-.chapter-stamp {
-  position: relative;
-  width: clamp(9rem,17vw,13rem);
-  flex-shrink: 0;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--sun);
-  color: var(--ink);
-  border: 5px solid var(--paper);
-  outline: 2px solid var(--ink);
-  box-shadow: 5px 8px 0 #001c185e;
-  transform: rotate(12deg);
-  display: grid;
-  place-items: center;
-}
-.chapter-stamp svg:first-child { position: absolute; inset: 0; width: 100%; fill: currentColor; font-size: 17px; font-weight: 700; letter-spacing: 2px; }
-.chapter-stamp svg:last-child { width: 58%; height: 58%; padding: 8%; border: 2px solid; border-radius: 50%; }
 .chapter-socials .chapter-banner a { background: var(--sun); color: var(--ink); padding: .5rem 1rem; text-decoration: none; }
 .chapter-socials .chapter-banner a:hover { background: var(--paper); }
 .chapter-about figure {
@@ -136,15 +119,12 @@ main .chapter-life h3::before { background: var(--sun); color: var(--ink); displ
 section[aria-labelledby="practice-heading"] a { color: var(--sun); text-decoration-color: currentColor; }
 section[aria-labelledby="practice-heading"] > div { padding-block: 4rem; }
 @media (max-width: 740px) {
-  .chapter-stamp { display: none; }
   .chapter-banner .page-title { font-size: clamp(2.45rem,10vw,4rem); }
   .cluster-list a { padding: 1rem; gap: .8rem; }
   .cluster-list a::before { font-size: 1.3rem; }
   .chapter-join ol li { gap: 1rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .chapter-stamp svg:first-child { animation: stamp-turn 48s linear infinite; }
-  @keyframes stamp-turn { to { transform: rotate(360deg); } }
   .cluster-list a, .chapter-about figure { transition: transform .2s; }
   .chapter-about figure:hover { transform: rotate(0); }
   .cluster-list a:hover { transform: translateY(-3px); }

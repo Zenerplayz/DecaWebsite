@@ -12,7 +12,7 @@ export default function Compete() {
     <section className="pt-16 chapter-compete">
       <div className="container-page pb-12">
           <PageSeo route="/compete" />
-        <ChapterBanner label="Member resources" symbol="trophy">
+        <ChapterBanner label="Member resources">
           <h1 className="page-title">
             Competition prep
           </h1>

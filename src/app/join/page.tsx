@@ -46,7 +46,7 @@ export default function Join() {
       <div className="container-page pb-12">
           <PageSeo route="/join" />
         {/* Masthead */}
-        <ChapterBanner label="Join Sycamore DECA" symbol="plane">
+        <ChapterBanner label="Join Sycamore DECA">
           <h1 className="page-title">
             Become a member
           </h1>
