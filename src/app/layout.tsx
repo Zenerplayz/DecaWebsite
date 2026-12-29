@@ -7,11 +7,11 @@ import "./globals.css";
 import "./chapter.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Sycamore DECA | Sycamore High School, Cincinnati",
-  description:
-    "Find Sycamore High School DECA meetings, learn how to join, and prepare for competition with practice questions and role-play guides.",
+  metadataBase: new URL(SITE_URL),
+  title: "Sycamore DECA",
 };
 
 export default function RootLayout({

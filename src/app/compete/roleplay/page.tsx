@@ -1,6 +1,9 @@
 import { ArrowUpRight, FileText, PlayCircle } from "lucide-react";
 import { CHAPTER_LINKS, ROLEPLAY_SECTIONS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata("/compete/roleplay");
 
 const CHAPTER_RESOURCES = [
   {

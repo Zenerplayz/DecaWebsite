@@ -2,6 +2,9 @@ import { ArrowUpRight } from "lucide-react";
 import { CHAPTER_LINKS, CHAPTER_PHOTOS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
 import { PhotoShowcase } from "@/components/PhotoShowcase";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata("/socials");
 
 export default function SocialsPage() {
   return <>

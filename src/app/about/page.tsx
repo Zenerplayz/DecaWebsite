@@ -2,6 +2,9 @@ import Image from "next/image";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { CHAPTER_LINKS, CLUSTER_TRACKS, OFFICERS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata("/about");
 
 export default function AboutPage() {
   return <>

@@ -2,6 +2,9 @@ import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { CHAPTER_LINKS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
 import { Season } from "@/components/Season";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata("/calendar");
 
 export const revalidate = 300;
 

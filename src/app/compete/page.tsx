@@ -3,6 +3,9 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { CHAPTER_LINKS } from "@/data/chapter";
 import { PageHeader } from "@/components/PageHeader";
 import { SubjectIndex } from "@/components/SubjectIndex";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata("/compete");
 
 export default function CompetePage() {
   return <>

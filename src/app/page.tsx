@@ -5,6 +5,9 @@ import { CHAPTER_LINKS as links, CHAPTER_PHOTOS as photos, CHAPTER_STATS } from 
 import { PhotoShowcase } from "@/components/PhotoShowcase";
 import { SubjectIndex } from "@/components/SubjectIndex";
 import { Season } from "@/components/Season";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata("/");
 
 export const revalidate = 300;
 

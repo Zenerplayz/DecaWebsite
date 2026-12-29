@@ -39,11 +39,35 @@ async function inspect(name) {
 }
 try {
   const links = new Set();
+  const titles = new Set();
+  const origin = "https://sycamoredeca.com";
+  const sitemap = await context.request.get("/sitemap.xml");
+  assert.equal(sitemap.status(), 200);
+  const indexed = new Set([...(await sitemap.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]).href));
+  const robots = await context.request.get("/robots.txt");
+  assert.equal(robots.status(), 200);
+  assert((await robots.text()).includes("Sitemap: " + origin + "/sitemap.xml"));
+  for (const path of ["/favicon.ico", "/apple-icon.png"]) {
+    const icon = await context.request.get(path);
+    assert.equal(icon.status(), 200);
+    assert.match(icon.headers()["content-type"], /^image\//);
+  }
+  const missing = await context.request.get("/missing-page-check");
+  assert.equal(missing.status(), 404);
+  assert((await missing.text()).includes("Page not found"));
   for (const route of ["/", "/about", "/join", "/socials", "/calendar", "/compete", "/compete/roleplay", "/compete/practice?cluster=finance"]) {
     await page.setViewportSize({ width: 1366, height: 900 });
     const res = await page.goto(route, {waitUntil:"domcontentloaded"});
     assert.equal(res.status(), 200);
     await page.locator("main h1").first().waitFor();
+    const canonical = new URL(route.split("?")[0], origin).href;
+    assert(indexed.delete(canonical), canonical);
+    assert.equal(new URL(await page.locator('link[rel="canonical"]').getAttribute("href")).href, canonical);
+    assert.equal(new URL(await page.locator('meta[property="og:url"]').getAttribute("content")).href, canonical);
+    assert.equal(res.headers()["x-content-type-options"], "nosniff");
+    const title = await page.title();
+    assert(title.includes("Sycamore DECA") && !titles.has(title), title);
+    titles.add(title);
     await page.evaluate(() => document.fonts.ready);
     for (const width of [1366, 768, 375, 320]) {
       await page.setViewportSize({ width, height: 840 });
@@ -84,6 +108,7 @@ try {
       assert.equal(await page.getByText(/Northgate Outfitters/).count(), 0);
     }
   }
+  assert.equal(indexed.size, 0);
   for (const path of links) assert.equal((await context.request.get(path)).status(), 200, path);
   console.log("Internal links", links.size);
   await button(/^Start practice/).waitFor();
