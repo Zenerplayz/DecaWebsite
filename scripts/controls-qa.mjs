@@ -54,9 +54,11 @@ async function verify(width) {
     if (path === "/") {
       assert.match(await main.innerText(),/We compete at the district, state, and international levels\./);
       assert.match(await main.innerText(),/300\+/);
+      assert.equal(await main.locator("figcaption").innerText(),"ICDC Qualifiers in Atlanta");
     }
     if (path === "/about") assert.match(await main.innerText(),/We cover various topics at meetings\./);
     if (path === "/socials") {
+      assert.equal(await main.locator('[data-photo="icdc-qualifiers"] strong').innerText(),"ICDC Qualifiers in Atlanta");
       assert.equal(await main.locator("button[aria-pressed]").count(),0);
       assert.doesNotMatch(await main.innerText(),/From practice in Room/);
     }
@@ -68,8 +70,19 @@ async function verify(width) {
         const dialog = page.locator("dialog[open]");
         await dialog.waitFor();
         assert((await photo.innerText()).includes(await dialog.locator("h3").innerText()));
-        await dialog.locator("img").evaluate(img=>img.decode());
+        await page.waitForFunction(() => {
+          const image = document.querySelector("dialog[open] img");
+          return image?.complete && image.naturalWidth > 0;
+        });
         await collect(dialog);
+        const title = await dialog.locator("h3").innerText();
+        await click("Next photo");
+        assert.notEqual(title,await dialog.locator("h3").innerText());
+        await click("Previous photo");
+        assert.equal(title,await dialog.locator("h3").innerText());
+        await page.keyboard.press("ArrowLeft");
+        await page.keyboard.press("ArrowRight");
+        assert.equal(title,await dialog.locator("h3").innerText());
         await click("Close photo preview");
         await dialog.waitFor({state:"hidden"});
       }
@@ -85,7 +98,12 @@ async function verify(width) {
         assert.equal(await faq.getAttribute("aria-expanded"),"false");
       }
     }
-    if (path === "/calendar") console.log(width,"calendar", (await main.innerText()).slice(100,260));
+    if (path === "/calendar" && width < 768) {
+      const frame = page.locator("#month-frame");
+      assert(await frame.isHidden());
+      await page.locator("label[for=show-month]").click();
+      assert(await frame.isVisible());
+    }
     if (path === "/" && width < 768) await click("Toggle menu");
     const selector = (path === "/" ? "header a[href^='/'],footer a[href^='/']," : "") + "main a[href^='/']";
     const anchors = page.locator(selector);
@@ -96,8 +114,14 @@ async function verify(width) {
       await page.waitForURL(url);
       await page.locator("main h1").waitFor();
       const slug = new URL(url).searchParams.get("cluster");
-      if (slug) await btn(new RegExp("^0"+(clusters.indexOf(slug)+1)+" ")).waitFor();
-      if (slug) assert.equal(await btn(new RegExp("^0"+(clusters.indexOf(slug)+1)+" ")).getAttribute("aria-pressed"),"true");
+      if (slug) {
+        const selected = page.locator(`[data-slug="${slug}"]`);
+        await selected.waitFor();
+        assert.equal(await selected.getAttribute("aria-pressed"),"true");
+        assert.equal(await page.locator("[data-slug]").count(),1);
+        await click("Change subject");
+        assert.equal(await page.locator("[data-slug]").count(),5);
+      }
       links++;
       await goto(path);
     }
@@ -122,7 +146,7 @@ async function verify(width) {
     await click(level);
     assert.equal(await btn(level).getAttribute("aria-pressed"),"true");
   }
-  for (const label of [/^All \(/,/^100 Qs/,/^25 Qs/,/^10 Qs/]) {
+  for (const label of [/^All \(/,/^100$/,/^25$/,/^10$/]) {
     await click(label);
     assert.equal(await btn(label).getAttribute("aria-pressed"),"true");
     assert.equal(await btn("State").isDisabled(),label.source.includes("All"));
@@ -130,38 +154,43 @@ async function verify(width) {
   await click(/^Exam ·/);
   await click(/^Study/);
   await click("State");
-  for (const [i,slug] of clusters.entries()) {
-    await click(new RegExp("^0"+(i+1)+" "));
+  for (const slug of clusters) {
+    await page.locator(`[data-slug="${slug}"]`).click();
     await click(/^Start /);
     await prompt.waitFor();
     await answer(false);
-    await click("Next Question");
+    await click("Next question");
     await answer(true);
     await click("Previous");
+    if (width < 960) await click(/^Questions ·/);
     await click(/^Question 10,/);
-    await click(/Finish & See Breakdown/);
+    await click(/Finish set/);
     await page.getByText("1 / 10 correct").waitFor();
     await checkWidth();
-    for (const filter of [/^Correct \(1\)/,/^Missed \/ Unanswered \(9\)/,/^All \(10\)/]) {
+    assert.equal(await page.locator(".review").count(),9);
+    assert.equal(await page.locator(".review[open]").count(),1);
+    await page.locator(".review summary").nth(1).click();
+    assert.equal(await page.locator(".review[open]").count(),2);
+    for (const filter of [/^Correct \(1\)/,/^Missed \/ skipped \(9\)/,/^All \(10\)/]) {
       await click(filter);
       assert.equal(await btn(filter).getAttribute("aria-pressed"),"true");
     }
     await click(/^Practice this topic/);
     await prompt.waitFor();
-    await click("Switch");
+    await click("Switch subject");
     await click(/^Retry past mistakes/);
     await answer(false);
-    await btn("Done Practicing").click();
-    await click(/^Retry Missed/);
+    await btn("Finish set").click();
+    await click(/^Retry missed/);
     await answer(false);
-    await btn("Done Practicing").click();
-    await click(/^New .* Set$/);
+    await btn("Finish set").click();
+    await click(/^New set$/);
     await answer(true);
     confirm(false);
-    await click("Switch");
+    await click("Switch subject");
     await prompt.waitFor();
     confirm(true);
-    await click("Switch");
+    await click("Switch subject");
     if (await btn("Clear").count()) {
       confirm(false);
       await click("Clear");
@@ -173,18 +202,21 @@ async function verify(width) {
   }
   await click("District");
   await click(/^Exam ·/);
-  await click(/^Start /);
+  await click(/^Start exam/);
   await prompt.waitFor();
   for (let i=0;i<4;i++) {
     await opts.nth(i).click();
     assert.equal(await opts.nth(i).getAttribute("aria-pressed"),"true");
   }
   assert.equal(await panel.getByRole("status").count(),0);
-  for (let i=2;i<=10;i++) await click(new RegExp("^Question "+i+","));
+  for (let i=2;i<=10;i++) {
+    if (width < 960) await click(/^Questions ·/);
+    await click(new RegExp("^Question "+i+","));
+  }
   confirm(true);
-  await page.getByRole("button",{name:"Done Practicing"}).last().click();
+  await page.getByRole("button",{name:"Finish set"}).last().click();
   await page.getByText(/Attempted 1 of 10 /).waitFor();
-  await click("Switch Cluster");
+  await click("Switch subject");
   assert.deepEqual(errors,[]);
   console.log(width,links,"navigation clicks, exam submission OK");
   await ctx.close();

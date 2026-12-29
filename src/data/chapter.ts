@@ -46,9 +46,9 @@ export const CHAPTER_LINKS = {
 };
 
 export const CHAPTER_STATS = [
-  { value: "300+", label: "Active Members" },
-  { value: "125", label: "2025 State Qualifiers" },
-  { value: "40+", label: "ICDC Qualifiers" },
+  { value: "300+", label: "Active members" },
+  { value: "125", label: "2025 state qualifiers" },
+  { value: "40+", label: "ICDC qualifiers" },
 ];
 
 export const CLUSTER_TRACKS: ClusterTrack[] = [
@@ -86,14 +86,14 @@ export const CLUSTER_TRACKS: ClusterTrack[] = [
 
 export const CHAPTER_PHOTOS: ChapterPhoto[] = [
   {
-    id: "icdc-winners",
+    id: "icdc-qualifiers",
     src: "/images/icdc-winners.jpg",
-    alt: "Sycamore DECA award winners holding ICDC trophies in Atlanta",
-    title: "ICDC Winners · Atlanta",
+    alt: "Eight Sycamore DECA qualifiers with their medals and trophies in Atlanta",
+    title: "ICDC Qualifiers in Atlanta",
     caption:
-      "Eight Sycamore students came home from Atlanta with honors, including second place finishes and medals for role-plays and exams.",
+      "Eight Sycamore students represented the chapter at DECA’s International Career Development Conference in Atlanta.",
     category: "Competition",
-    date: "ICDC · Atlanta",
+    date: "",
     instagramUrl: "https://www.instagram.com/p/DX1snQkFglV/",
   },
   {
@@ -139,7 +139,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     category: "Competition",
     date: "ICDC · Atlanta",
     instagramUrl: "https://www.instagram.com/p/DX1snQkFglV/",
-    objectPosition: "object-top",
+    objectPosition: "object-center",
   },
   {
     id: "seniors-2026",
@@ -151,7 +151,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     category: "Chapter Life",
     date: "Senior Spotlight",
     instagramUrl: "https://www.instagram.com/p/DXzFC2-iCum/",
-    objectPosition: "object-top",
+    objectPosition: "object-center",
   },
   {
     id: "deca-camp-2",
@@ -163,7 +163,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     category: "Leadership",
     date: "Leadership Camp",
     instagramUrl: "https://www.instagram.com/p/Da0dUOlltAs/",
-    objectPosition: "object-top",
+    objectPosition: "object-center",
   },
   {
     id: "speaker-molly",
@@ -175,7 +175,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     category: "Travel & Speakers",
     date: "Oct 28, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/p/DfCxmaslLZO/",
-    objectPosition: "object-top",
+    objectPosition: "object-center",
   },
   {
     id: "districts-prep",
@@ -208,7 +208,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
       "Elijah Korach took second place in Food Marketing and earned a role-play medal.",
     category: "Competition",
     date: "ICDC · Atlanta",
-    objectPosition: "object-[center_42%]",
+    objectPosition: "object-[center_48%]",
   },
   {
     id: "deca-camp-1",
@@ -220,7 +220,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     category: "Leadership",
     date: "Ohio DECA Camp",
     instagramUrl: "https://www.instagram.com/p/Da0dUOlltAs/",
-    objectPosition: "object-top",
+    objectPosition: "object-center",
   },
   {
     id: "awards-stage",
@@ -242,7 +242,7 @@ export const CHAPTER_PHOTOS: ChapterPhoto[] = [
     category: "Chapter Life",
     date: "Nov 20, 2026",
     instagramUrl: "https://www.instagram.com/sycamore.deca/reel/Df_Gl7RoKRf/",
-    objectPosition: "object-top",
+    objectPosition: "object-[center_55%]",
   },
 ];
 

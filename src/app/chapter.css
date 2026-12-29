@@ -1,0 +1,218 @@
+/* The cover and the chapter index */
+.wash {background:var(--wash)}
+.cover-layout {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;gap:clamp(32px,5vw,80px);padding:48px 0 32px}
+.cover-intro {padding-bottom:36px}
+.cover-intro .kicker {color:#e2e8e3;margin-bottom:20px}
+.cover-intro h1 {font-size:clamp(60px,5.5vw,80px);line-height:.98;letter-spacing:-.03em}
+.cover-copy {font-size:18px;line-height:1.6;max-width:39ch;margin:24px 0 32px}
+.cover-image {position:relative;aspect-ratio:1.65;background:#132e21;overflow:hidden;border-radius:4px}
+.cover-image img {object-fit:cover;object-position:center 84%}
+figcaption {font-size:14px;color:var(--muted);margin-top:12px}
+.cover-layout figcaption {margin:0;color:var(--on-dark)}
+.cover-layout figcaption a {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.cover-layout figcaption a:hover {color:white;text-decoration:underline;text-underline-offset:4px}
+.stats {display:grid;grid-template-columns:repeat(3,1fr);padding-block:28px 32px;border-top:1px solid var(--rule)}
+.stats div {display:flex;align-items:center;justify-content:center;flex-direction:row-reverse;gap:16px;padding-inline:12px}
+.stats div+div {border-left:1px solid var(--rule)}
+.stats dt {font-size:15px;color:var(--on-dark)}
+.figure-number {font-size:48px;line-height:1;color:white}
+.split {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(32px,5vw,80px);align-items:start}
+.intro-column p,.resources p {margin:16px 0 8px;max-width:38ch}
+.subjects {border-top:1px solid var(--pine)}
+.subjects a {min-height:72px;padding:16px 0;display:grid;grid-template-columns:1fr auto 24px;align-items:center;gap:24px;border-bottom:1px solid var(--line)}
+.subject-name {font-size:clamp(18px,1.5vw,22px);font-weight:500;line-height:1.35}
+.subjects a:hover,.resources a:not(.inline-link):hover,.faq button:hover {background:#0c241806;color:var(--ochre)}
+.subjects svg,.resources svg {justify-self:end}
+.chapter-action {border-top:1px solid var(--line);display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(32px,4vw,64px)}
+.action-pair {display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.action-photo,.print {position:relative;display:block;overflow:hidden;border-radius:4px;background:#e3e6e1}
+.action-photo {aspect-ratio:1.7}
+.action-photo img,.print img {object-fit:cover}
+.action-pair p {font-size:14px;margin-top:8px}
+.photo-line {display:flex;gap:8px 12px;align-items:baseline;justify-content:space-between;margin-top:12px;line-height:1.4}
+.photo-line svg {align-self:center}
+.photo-line small {flex:none;font-size:13px}
+.album button:hover strong,.action-pair a:hover strong,.section-head h2 a:hover {text-decoration:underline;text-underline-offset:4px}
+.chapter-action h2,.end-links h2 {font-size:clamp(30px,2.5vw,36px)}
+.season h2 {margin-bottom:16px}
+.season>.meta {margin-bottom:16px}
+.agenda {border-top:1px solid var(--line)}
+.agenda li {display:grid;grid-template-columns:80px auto;gap:12px;border-bottom:1px solid var(--line);padding:16px 0}
+.agenda li>span {font-size:14px;font-weight:600;color:var(--ochre);padding-top:2px}
+.agenda p {font-size:14px;margin-top:4px}
+.season .flow {margin-top:16px}
+.end-links {display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.end-links p {margin-block:12px 20px}
+.end-links .flow {align-items:center}
+
+/* Photo spreads */
+.all-photos {padding-block:32px var(--section)}
+.album {display:grid;grid-template-columns:repeat(12,1fr);gap:36px 24px;align-items:start}
+.album button {grid-column:span 4;text-align:left;min-width:0}
+.album .photo-line {flex-wrap:wrap;gap:4px 16px}
+
+[data-photo="icdc-qualifiers"] img {object-position:center 84%}
+[data-photo="deca-camp-1"] img {object-position:center 14%}
+[data-photo="icdc-portrait-1"] img {object-position:center top}
+[data-photo="mini-springs-interviews"] img {object-position:center 30%}
+@media(min-width:768px) {
+  .print {aspect-ratio:1.14}
+  .album:not(.featured) button:nth-child(-n+2) {grid-column:span 6}
+  .album:not(.featured) button:nth-child(-n+2) .print {aspect-ratio:1.67}
+  .album:not(.featured) button:nth-child(n+9):nth-child(-n+12) {grid-column:span 6}
+  .album:not(.featured) button:nth-child(n+9):nth-child(-n+12) .print {aspect-ratio:1.5}
+  .album button[data-photo="awards-stage"],.featured button:first-child {grid-column:span 8}
+  .album button[data-photo="awards-stage"] .print,.album button[data-photo="mini-springs-interviews"] .print {aspect-ratio:auto;height:min(22vw,304px)}
+  .featured button:nth-child(-n+2) .print {aspect-ratio:auto;height:min(33vw,448px)}
+}
+[data-photo="swag-day"] img {object-position:center 72%}
+.featured button:nth-child(2) img {object-position:center 60%}
+.viewer {margin:auto;background:var(--paper);border:0;border-radius:12px;width:min(920px,100% - 24px);max-width:none;max-height:94dvh;overscroll-behavior:contain}
+.viewer::backdrop {background:#07180fe6}
+.viewer-bar {background:var(--pine);color:white;padding:4px 12px;font-size:14px}
+.viewer-bar .flow{gap:8px}
+.viewer-bar button {width:44px;height:44px;display:grid;place-items:center;border-radius:8px}
+.viewer-bar button:hover {background:var(--green)}
+.original {position:relative;background:#07180f;height:min(58dvh,90vw)}
+.original img {object-fit:contain}
+.viewer-details {padding:16px 24px 20px}
+.viewer-details h3 {margin:4px 0 8px}
+.viewer-details p {max-width:70ch}
+
+/* Chapter information */
+.chapter-story {padding-block:32px 48px;border-bottom:1px solid var(--line)}
+.chapter-story img {width:100%;height:auto;border-radius:4px}
+.meeting {margin-top:40px}
+.meeting p {margin-top:8px}
+.meeting>p {color:var(--muted)}
+.roster section+section {margin-top:32px}
+.roster h3 {margin-bottom:12px;font-size:17px;color:var(--green)}
+.roster dl {border-top:1px solid var(--line)}
+.roster dl div {display:grid;grid-template-columns:1fr 2fr;gap:12px;padding-block:14px;border-bottom:1px solid var(--line)}
+.roster dt {font-weight:600}
+.roster dd {color:var(--text)}
+.advisor {display:grid;grid-template-columns:min(30%,300px) auto;gap:clamp(24px,5vw,80px);align-items:center}
+.advisor img {object-fit:cover;width:100%;aspect-ratio:1;border-radius:4px}
+.advisor h2+p {max-width:57ch;margin:16px 0 24px}
+.join,.schedule-page {display:grid;grid-template-columns:2fr 3fr;gap:clamp(28px,5vw,80px)}
+.join {grid-template-columns:4fr 5fr}
+.registration {padding:clamp(24px,3vw,44px);border-radius:12px}
+.registration h2 {font-size:clamp(48px,5vw,72px);margin:12px 0}
+.registration h3 {font-size:18px;margin-bottom:20px}
+.mail-step {margin-top:32px}
+.mail-step p {margin-top:8px}
+.faq h2 {margin-bottom:24px}
+.faq>div {border-top:1px solid var(--line)}
+.faq>div:last-child {border-bottom:1px solid var(--line)}
+.faq button {font-size:16px;text-align:left;width:100%;display:flex;align-items:center;justify-content:space-between;min-height:52px;gap:12px;padding-block:20px}
+.faq button[aria-expanded="true"] svg,.month input:checked+label svg {transform:rotate(180deg)}
+.faq p {padding:0 24px 20px 0}
+.subscribe {margin-top:28px}
+.subscribe p {margin-bottom:16px}
+.month iframe {width:100%;height:560px;border-radius:8px;border:1px solid var(--line);background:white}
+.month label {display:none}
+
+/* Competition preparation */
+.prep-paths {display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.prep-paths a {padding:clamp(24px,3vw,40px);border-radius:12px}
+.prep-paths a:hover {background:#e8e8df}
+.prep-paths .dark:hover {background:var(--green)}
+.prep-paths h2 {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:clamp(30px,3vw,40px)}
+.prep-paths p {margin-top:16px;max-width:44ch}
+.guide table {width:100%;margin:32px 0 12px}
+.guide caption {font-size:24px;font-weight:600;text-align:left;margin-bottom:16px}
+.guide th,.guide td {padding:16px;text-align:right;border-bottom:1px solid var(--line)}
+.guide th {font-weight:600}
+.guide th:first-child {width:55%;text-align:left}
+.guide td {white-space:nowrap}
+.guide thead {background:var(--pine);color:white}
+.guide tbody tr:last-child {background:#e8f0e8}
+.inline-link {color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.guide li {display:grid;grid-template-columns:40px auto;gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.guide li:first-child {padding-top:0}
+.guide li .display {color:var(--ochre);font-size:32px}
+.guide li p {margin-top:8px;max-width:62ch}
+.resources {border-top:1px solid var(--line)}
+.resources a:not(.inline-link) {display:grid;align-items:center;grid-template-columns:20px 1fr auto 20px;gap:12px;padding:20px 0;border-bottom:1px solid var(--line);font-weight:500}
+.resources a:not(.inline-link):first-child {border-top:1px solid var(--line)}
+@media(max-width:1023px){
+  .album {gap:28px 16px}
+  .chapter-action {grid-template-columns:1fr;gap:48px}
+  .cover-layout {grid-template-columns:1fr 1.1fr;gap:24px}
+  .cover-image {aspect-ratio:1.1;max-height:400px}
+  .cover-intro h1{font-size:clamp(46px,6.6vw,64px)}
+  .cover-copy {font-size:16px}
+  .cover-intro .flow {column-gap:16px}
+  .cover-intro .btn {padding-inline:12px}
+  .stats div {flex-direction:column-reverse;gap:8px;text-align:center}
+  .stats dt {font-size:14px}
+  .split {grid-template-columns:1fr 1.6fr;gap:32px}
+  .subjects a {gap:16px}
+  .schedule-page {grid-template-columns:1fr 1fr;gap:24px}
+  .resources a:not(.inline-link) {grid-template-columns:20px 1fr 20px;row-gap:4px}
+  .resources small {grid-column:2}
+  .resources svg:last-child {grid-area:1/3/3/4}
+}
+@media(max-width:767px){
+  .cover-layout,.split,.end-links,.advisor,.join,.schedule-page,.prep-paths {grid-template-columns:1fr}
+  .cover-layout {padding:32px 0 8px;gap:24px}
+  .cover-intro {padding-bottom:0}
+  .cover-intro h1 {font-size:clamp(44px,13vw,68px)}
+  .cover-intro .kicker {margin-bottom:12px}
+  .cover-copy {margin:16px 0 20px;max-width:48ch;line-height:1.55}
+  .cover-intro .flow {gap:6px 16px}
+  .cover-intro .btn,.cover-intro .underlink {font-size:14px}
+  .cover-image {aspect-ratio:1.65}
+  .cover-layout figcaption {font-size:13px}
+  .stats {padding-block:20px 24px;align-items:start}
+  .stats div {padding-inline:4px;gap:6px}
+  .stats dt {font-size:13px;line-height:1.35;max-width:12ch}
+  .figure-number {font-size:32px}
+  .split {gap:24px}
+  .subjects a {min-height:60px;gap:12px;padding-block:12px;grid-template-columns:1fr auto 20px}
+  .subjects .meta {font-size:13px}
+  .intro-column p {margin:8px 0 0}
+  .subject-index {gap:12px}
+  .chapter-action {gap:36px}
+  .action-pair {grid-template-columns:1fr;gap:24px}
+  .agenda li {grid-template-columns:64px auto}
+  .end-links {gap:32px}
+  .end-links>div+div {padding-top:32px;border-top:1px solid var(--rule)}
+  .page-intro:has(+ .all-photos) {padding-block:24px 16px}
+  .all-photos {padding-top:16px}
+  .album {display:flex;flex-direction:column;gap:24px}
+  .album button{width:100%}
+  .album .print {aspect-ratio:1.45}
+  .album [data-photo="icdc-qualifiers"] .print {aspect-ratio:1.65}
+  .album [data-photo="seniors-2026"] .print,.album [data-photo="icdc-portrait-1"] .print {aspect-ratio:1}
+  .album [data-photo="awards-stage"] .print {aspect-ratio:2.7}
+  .album [data-photo="mini-springs-winners"] .print {aspect-ratio:1.78}
+  .album [data-photo="mini-springs-interviews"] .print {aspect-ratio:1.1}
+  .photo-line {margin-top:8px}
+  .viewer-details {padding:16px}
+  .advisor img {width:min(100%,280px)}
+  .roster dl div {font-size:15px}
+  .advisor .btn {max-width:100%;font-size:14px}
+  .meeting {margin-top:24px;gap:4px}
+  .chapter-story {padding-block:20px 36px}
+  .chapter-story img {aspect-ratio:2.65;object-fit:cover}
+  .join {gap:40px}
+  .month label {display:flex;justify-content:space-between;align-items:center;cursor:pointer;border-block:1px solid var(--line);padding:16px 0;font-weight:600}
+  .month input:focus-visible+label {outline:3px solid var(--pine)}
+  .month input:not(:checked)~iframe {display:none}
+  .month iframe {height:460px}
+  .prep-paths {margin-top:24px;gap:16px}
+  .prep-paths p {margin-top:8px}
+  .guide table {font-size:14px;table-layout:fixed}
+  .guide th,.guide td {padding:12px 6px}
+  .guide th:first-child {width:48%}
+  .guide caption {font-size:20px}
+  .guide li {grid-template-columns:24px auto;gap:12px}
+}
+@media(max-width:365px){
+  .cover-intro .flow {column-gap:12px}
+  .cover-intro .btn {padding-inline:12px}
+  .cover-intro .btn svg {display:none}
+  .cover-intro .underlink,.cover-intro .btn {font-size:13px}
+  .stats dt {font-size:12px}
+}

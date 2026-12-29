@@ -2,22 +2,8 @@
 
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import Link from "next/link";
-import {
-  AlertTriangle,
-  ArrowLeft,
-  ArrowRight,
-  BarChart3,
-  CheckCircle2,
-  Clock,
-  Flag,
-  History,
-  Info,
-  RotateCcw,
-  Sparkles,
-  Trash2,
-  XCircle,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, CheckCircle2, ChevronDown, Clock, History, RotateCcw, XCircle } from "lucide-react";
+import "./practice.css";
 import { CLUSTER_TRACKS, CHAPTER_LINKS } from "@/data/chapter";
 import { drawSet, getClusterQuestions, practiceQuestions, shuffle, type ExamLevel } from "@/data/questions";
 import type { PracticeQuestion } from "@/data/types";
@@ -107,6 +93,8 @@ function PracticeContent() {
   const searchParams = useSearchParams();
   const queryCluster = searchParams.get("cluster");
 
+  const [navOpen, setNavOpen] = useState(false);
+  const [showSubjects, setShowSubjects] = useState(!isValidCluster(queryCluster));
   const [selectedCluster, setSelectedCluster] = useState<ClusterSlug>(
     isValidCluster(queryCluster) ? queryCluster : "marketing"
   );
@@ -133,6 +121,9 @@ function PracticeContent() {
   useEffect(() => {
     if (isValidCluster(queryCluster)) {
       setSelectedCluster(queryCluster);
+      setShowSubjects(false);
+    } else {
+      setShowSubjects(true);
     }
   }, [queryCluster]);
 
@@ -205,6 +196,7 @@ function PracticeContent() {
         return next;
       });
     }
+    setReviewFilter(sessionQuestions.some(q => answers[q.id] !== q.correctIndex) ? "missed" : "all");
     setStage("summary");
   }, [practiceMode, sessionQuestions, answers]);
 
@@ -289,6 +281,7 @@ function PracticeContent() {
     if (stage !== "active" || !currentQuestion) return;
 
     const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.target instanceof Element && e.target.closest(".navbar")) return;
       if (
         e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.repeat ||
         e.target instanceof HTMLInputElement ||
@@ -417,915 +410,252 @@ function PracticeContent() {
   const lowTimeWarning =
     practiceMode === "exam" && remainingExamSeconds <= 300;
 
-  return (
-    <div>
-      <PageHeader
-        eyebrow={`Practice bank · ${practiceQuestions.length.toLocaleString("en-US")} Questions`}
-        title="Practice Tests"
-        description="Pick a cluster and a set length. Study mode explains each answer as you go. Exam mode gives you 60 minutes and saves feedback for the end."
-      />
+const study = practiceMode === "instant";
+  const setupOnly = stage === "setup";
+  const currentAnswer = currentQuestion && answers[currentQuestion.id];
+  const last = currentIndex === sessionQuestions.length - 1;
+  const mistakes = sessionQuestions.filter(q => answers[q.id] !== undefined && answers[q.id] !== q.correctIndex);
+  const weakest = summaryStats.breakdown.find(row => row.correct < row.attempted);
+  const untouched = summaryStats.breakdown.filter(row => !row.attempted);
+  const questionCount = (n: number) => n === 1 ? "1 question" : `${n} questions`;
+  const modeText = study ? "Study" : "Exam · 60 min";
 
-      <section className="bg-stone-50 py-10 sm:py-14">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-            <Link
-              href="/compete"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-pine-900 hover:text-gold-600 transition-colors"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" />
-              Back to Compete
-            </Link>
+  useEffect(() => {
+    if (stage !== "active") return;
+    const media = window.matchMedia("(min-width: 960px)");
+    const update = () => setNavOpen(media.matches);
+    update();
+    media.addEventListener("change",update);
+    return () => media.removeEventListener("change",update);
+  },[stage]);
 
-            <div className="inline-flex flex-wrap items-center gap-3 rounded-sm border border-ink-900/15 bg-white px-3 py-1.5 text-[11px] text-ink-700">
-              <span className="inline-flex items-center gap-1.5">
-                <Info className="h-3.5 w-3.5 text-gold-600 shrink-0" />
-                <span>
-                  These are unofficial practice questions.
-                </span>
-              </span>
-              <a
-                href={CHAPTER_LINKS.decaCompete}
-                target="_blank"
-                rel="noreferrer"
-                className="font-bold text-pine-900 underline underline-offset-2 hover:text-gold-600"
-              >
-                Official DECA events and samples ↗
-              </a>
-            </div>
+  if (setupOnly) return <div ref={panel} tabIndex={-1} className="setup">
+    <PageHeader back title="Practice tests"
+      action={<p className="meta">{practiceQuestions.length.toLocaleString("en-US")} unofficial questions · <a className="inline-link" href={CHAPTER_LINKS.decaCompete} target="_blank" rel="noreferrer">Official samples <ArrowUpRight /></a></p>}/>
+    <div className="wrap setup-grid" role="region" aria-label="Practice settings">
+      <div>
+        <div className="setting subject-setting">
+          <div className="between">
+            <h2>Subject</h2>
+            {isValidCluster(queryCluster) && <button type="button" className="text-link" aria-controls="subject-options" aria-expanded={showSubjects} onClick={() => setShowSubjects(!showSubjects)}>
+              {showSubjects ? "Close" : "Change subject"}<ChevronDown />
+            </button>}
           </div>
-
-          {/* ===================== STAGE 1: SETUP ===================== */}
-          {stage === "setup" && (
-            <div ref={panel} tabIndex={-1} aria-label="Practice settings" className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-              <div className="lg:col-span-8 space-y-6">
-                <div className="border border-ink-900/15 bg-white p-6">
-                  <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-600">
-                    Step 01 · Choose One Cluster
-                  </p>
-                  <h2 className="mt-1 text-xl font-bold text-ink-900">
-                    Choose the cluster for your event.
-                  </h2>
-
-                  <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    {CLUSTER_TRACKS.map((track) => {
-                      const isSelected = track.slug === selectedCluster;
-                      const count = getClusterQuestions(track.slug).length;
-                      const clusterMistakes =
-                        (mistakesStore[track.slug as ClusterSlug] ?? []).length;
-                      return (
-                        <button
-                          key={track.slug}
-                          aria-pressed={isSelected}
-                          type="button"
-                          onClick={() =>
-                            setSelectedCluster(track.slug as ClusterSlug)
-                          }
-                          className={`flex flex-col border p-4 text-left transition-colors sm:last:odd:col-span-2 ${
-                            isSelected
-                              ? "border-pine-900 bg-pine-900 text-white"
-                              : "border-ink-900/15 bg-stone-50 text-ink-900 hover:border-pine-900"
-                          }`}
-                        >
-                          <div className="flex w-full flex-wrap items-center justify-between gap-2">
-                            <span
-                              className={`font-mono-label text-xs font-semibold ${
-                                isSelected ? "text-gold-400" : "text-gold-600"
-                              }`}
-                            >
-                              {track.num}
-                            </span>
-                            <div className="flex items-center gap-2">
-                              {clusterMistakes > 0 && (
-                                <span
-                                  className={`rounded-sm px-1.5 py-0.5 font-mono-label text-[10px] font-bold ${
-                                    isSelected
-                                      ? "bg-gold-500 text-pine-950"
-                                      : "bg-red-50 text-red-700"
-                                  }`}
-                                >
-                                  {clusterMistakes} saved misses
-                                </span>
-                              )}
-                              <span
-                                className={`font-mono-label text-[11px] ${
-                                  isSelected
-                                    ? "text-stone-200/85"
-                                    : "text-ink-500"
-                                }`}
-                              >
-                                {count} Qs
-                              </span>
-                            </div>
-                          </div>
-                          <p className="mt-2 text-base font-bold">
-                            {track.name}
-                          </p>
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  <div className="border border-ink-900/15 bg-white p-5">
-                    <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-                      Step 02 · Difficulty
-                    </p>
-                    <div className="mt-3 flex flex-wrap gap-1.5">
-                      {(
-                        [
-                          { id: "all", label: "All" },
-                          { id: "easy", label: "Easy" },
-                          { id: "medium", label: "Medium" },
-                          { id: "hard", label: "Hard" },
-                        ] as const
-                      ).map((level) => {
-                        const active = difficultyFilter === level.id;
-                        return (
-                          <button
-                            key={level.id}
-                            aria-pressed={active}
-                            type="button"
-                            onClick={() => setDifficultyFilter(level.id)}
-                            className={`rounded-sm border px-3 py-2 text-xs font-semibold transition-colors ${
-                              active
-                                ? "border-pine-900 bg-pine-900 text-white"
-                                : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
-                            }`}
-                          >
-                            {level.label}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-
-                  <div className="border border-ink-900/15 bg-white p-5">
-                    <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-                      Step 03 · Length
-                    </p>
-                    <div className="mt-3 flex flex-wrap gap-1.5">
-                      {(
-                        [
-                          { id: 10, label: "10 Qs" },
-                          { id: 25, label: "25 Qs" },
-                          { id: 100, label: "100 Qs" },
-                          { id: "all", label: `All (${availablePool.length})` },
-                        ] as const
-                      ).map((opt) => {
-                        const active = lengthChoice === opt.id;
-                        return (
-                          <button
-                            key={String(opt.id)}
-                            aria-pressed={active}
-                            type="button"
-                            onClick={() => setLengthChoice(opt.id)}
-                            className={`rounded-sm border px-2.5 py-2 text-xs font-semibold transition-colors ${
-                              active
-                                ? "border-pine-900 bg-pine-900 text-white"
-                                : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
-                            }`}
-                          >
-                            {opt.label}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-
-                  <div className="border border-ink-900/15 bg-white p-5">
-                    <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-                      Step 04 · Exam level
-                    </p>
-                    <div className="mt-3 grid grid-cols-2 gap-1.5">
-                      {(["district", "state"] as const).map((level) => (
-                        <button
-                          key={level}
-                          type="button"
-                          disabled={lengthChoice === "all"}
-                          aria-pressed={examLevel === level && lengthChoice !== "all"}
-                          onClick={() => setExamLevel(level)}
-                          className={`rounded-sm border px-3 py-2 text-xs font-semibold disabled:opacity-50 ${
-                            examLevel === level && lengthChoice !== "all"
-                              ? "border-pine-900 bg-pine-900 text-white"
-                              : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
-                          }`}
-                        >
-                          {level === "district" ? "District" : "State"}
-                        </button>
-                      ))}
-                    </div>
-                    <p className="mt-2 text-xs leading-relaxed text-ink-700">
-                      {lengthChoice === "all"
-                        ? "Full bank includes every matching question."
-                        : "Select 100 Qs and All difficulties to match the full exam’s topic mix."}
-                    </p>
-                  </div>
-
-                  <div className="border border-ink-900/15 bg-white p-5">
-                    <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-                      Step 05 · Mode
-                    </p>
-                    <div className="mt-3 grid grid-cols-2 gap-1.5">
-                      <button
-                        type="button"
-                        aria-pressed={practiceMode === "instant"}
-                        onClick={() => setPracticeMode("instant")}
-                        className={`rounded-sm border px-2.5 py-2 text-xs font-semibold transition-colors ${
-                          practiceMode === "instant"
-                            ? "border-pine-900 bg-pine-900 text-white"
-                            : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
-                        }`}
-                      >
-                        Study
-                        <span className="block text-[10px] font-normal opacity-80">
-                          Instant check
-                        </span>
-                      </button>
-                      <button
-                        type="button"
-                        aria-pressed={practiceMode === "exam"}
-                        onClick={() => setPracticeMode("exam")}
-                        className={`rounded-sm border px-2.5 py-2 text-xs font-semibold transition-colors ${
-                          practiceMode === "exam"
-                            ? "border-pine-900 bg-pine-900 text-white"
-                            : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
-                        }`}
-                      >
-                        Exam · 60 min
-                        <span className="block text-[10px] font-normal opacity-80">
-                          Feedback at the end
-                        </span>
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Ready Summary Panel */}
-              <div className="lg:col-span-4 space-y-4">
-                <div className="border border-pine-900 bg-pine-900 p-6 text-white sticky top-24">
-                  <span className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-400">
-                    Session Preview
-                  </span>
-                  <h3 className="mt-2 font-display text-3xl font-extrabold uppercase tracking-tight">
-                    {activeClusterMeta.name}
-                  </h3>
-                  <p className="mt-2 text-sm text-stone-100/80">
-                    {targetSessionCount} questions pulled from{" "}
-                    {availablePool.length} matching ·{" "}
-                    {practiceMode === "instant"
-                      ? "Feedback after each answer"
-                      : "60 minutes for this set"}
-                  </p>
-
-                  <button
-                    type="button"
-                    disabled={availablePool.length === 0}
-                    onClick={() => startSession()}
-                    className="mt-6 flex w-full items-center justify-center gap-2 rounded-sm bg-gold-500 px-5 py-3 text-sm font-bold text-pine-950 transition-colors hover:bg-gold-400 disabled:opacity-50"
-                  >
-                    Start {activeClusterMeta.shortName} ({targetSessionCount} Qs)
-                    <ArrowRight className="h-4 w-4" />
-                  </button>
-
-                  {savedMistakesForCluster.length > 0 && (
-                    <div className="mt-4 border-t border-white/15 pt-4 space-y-2.5">
-                      <div className="flex items-center justify-between text-xs">
-                        <span className="inline-flex items-center gap-1.5 font-semibold text-gold-400">
-                          <History className="h-3.5 w-3.5" />
-                          Past mistakes on this device ({savedMistakesForCluster.length})
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => { if (window.confirm("Clear saved mistakes for this cluster?")) clearClusterMistakes(); }}
-                          className="inline-flex items-center gap-1 text-[11px] text-stone-200/70 hover:text-white"
-                        >
-                          <Trash2 className="h-3 w-3" />
-                          Clear
-                        </button>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          startSession(
-                            savedMistakesForCluster,
-                            `${activeClusterMeta.shortName} · Past Mistakes`
-                          )
-                        }
-                        className="flex w-full items-center justify-center gap-2 rounded-sm border border-gold-400/60 bg-pine-950 px-4 py-2.5 text-xs font-bold text-gold-400 transition-colors hover:bg-pine-800"
-                      >
-                        Retry past mistakes ({savedMistakesForCluster.length})
-                        <ArrowRight className="h-3.5 w-3.5" />
-                      </button>
-                    </div>
-                  )}
-
-                  <details className="mt-5 border-t border-white/15 pt-4">
-                    <summary className="cursor-pointer font-mono-label text-[11px] uppercase tracking-wider text-stone-200/75 mb-2.5">
-                      Topics ({categoriesInPool.length})
-                    </summary>
-                    <div className="flex flex-wrap gap-1.5">
-                      {categoriesInPool.map((area) => (
-                        <span
-                          key={area}
-                          className="rounded-sm bg-pine-950/90 border border-white/15 px-2.5 py-1 text-[11px] text-stone-100"
-                        >
-                          {area}
-                        </span>
-                      ))}
-                    </div>
-                  </details>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* ===================== STAGE 2: ACTIVE QUESTION UI ===================== */}
-          {stage === "active" && currentQuestion && (
-            <div ref={panel} tabIndex={-1} aria-label="Practice question" className="grid grid-cols-1 gap-6 lg:grid-cols-12 items-start">
-              {/* Main Focused Question Card */}
-              <div className="lg:col-span-8 space-y-4">
-                {lowTimeWarning && (
-                  <div className="flex items-center gap-2 border border-amber-500 bg-amber-50 px-4 py-2.5 text-xs font-semibold text-amber-950">
-                    <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0" />
-                    <span>
-                      Five minutes or less remaining.
-                    </span>
-                  </div>
-                )}
-
-                <div className="border border-ink-900/15 bg-white">
-                  {/* Card Top Bar */}
-                  <div className="flex flex-wrap items-center justify-between gap-3 bg-pine-900 px-5 py-3.5 text-white">
-                    {practiceMode === "instant" ? (
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="rounded-sm bg-gold-500 px-2 py-0.5 font-mono-label text-[11px] font-bold uppercase tracking-wider text-pine-950">
-                          {currentQuestion.category}
-                        </span>
-                        <span className="rounded-sm border border-white/20 px-2 py-0.5 font-mono-label text-[11px] uppercase text-stone-100">
-                          {currentQuestion.difficulty}
-                        </span>
-                      </div>
-                    ) : (
-                      <span className="text-sm font-semibold">Exam</span>
-                    )}
-                    <span className="font-mono-label text-xs font-semibold text-stone-200">
-                      {practiceMode === "exam" && <span className="lg:hidden">{formatSeconds(remainingExamSeconds)} left · </span>}
-                      Question {String(currentIndex + 1).padStart(2, "0")} /{" "}
-                      {String(sessionQuestions.length).padStart(2, "0")}
-                    </span>
-                  </div>
-
-                  {/* Stem & Options */}
-                  <div className="p-6 sm:p-8">
-                    <h2 className="text-lg sm:text-xl font-bold leading-snug text-ink-900">
-                      {currentQuestion.prompt}
-                    </h2>
-
-                    <div className="mt-6 space-y-3">
-                      {currentQuestion.choices.map((choice, idx) => {
-                        const selectedIdx = answers[currentQuestion.id];
-                        const isPicked = selectedIdx === idx;
-                        const isCorrectChoice =
-                          idx === currentQuestion.correctIndex;
-                        const hasAnswered = selectedIdx !== undefined;
-                        const showImmediateGrade =
-                          practiceMode === "instant" && hasAnswered;
-
-                        let cardClasses =
-                          "border-ink-900/15 bg-stone-50/70 text-ink-900 hover:border-pine-900 hover:bg-white";
-                        let badgeClasses =
-                          "border-ink-900/20 bg-white text-ink-900";
-
-                        if (showImmediateGrade) {
-                          if (isCorrectChoice) {
-                            cardClasses =
-                              "border-pine-700 bg-pine-50 text-pine-950";
-                            badgeClasses =
-                              "border-pine-700 bg-pine-700 text-white";
-                          } else if (isPicked) {
-                            cardClasses =
-                              "border-red-600 bg-red-50 text-red-950";
-                            badgeClasses =
-                              "border-red-600 bg-red-600 text-white";
-                          } else {
-                            cardClasses =
-                              "border-stone-200 bg-white text-ink-700";
-                            badgeClasses =
-                              "border-stone-200 bg-stone-100 text-ink-500";
-                          }
-                        } else if (isPicked) {
-                          cardClasses =
-                            "border-pine-900 bg-pine-900 text-white";
-                          badgeClasses =
-                            "border-gold-500 bg-gold-500 text-pine-950";
-                        }
-
-                        return (
-                          <button
-                            key={choice}
-                            aria-pressed={isPicked}
-                            type="button"
-                            disabled={practiceMode === "instant" && hasAnswered}
-                            onClick={() => selectAnswer(currentQuestion, idx)}
-                            className={`group flex w-full items-center justify-between gap-4 border p-4 text-left transition-colors ${cardClasses}`}
-                          >
-                            <div className="flex min-w-0 items-start gap-3.5">
-                              <span
-                                className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-sm border font-mono-label text-xs font-bold transition-colors ${badgeClasses}`}
-                              >
-                                {OPTION_LETTERS[idx]}
-                              </span>
-                              <span className="min-w-0 [overflow-wrap:anywhere] text-sm sm:text-base font-medium leading-snug pt-0.5">
-                                {choice}
-                              </span>
-                            </div>
-
-                            {showImmediateGrade && isCorrectChoice && (
-                              <CheckCircle2 className="h-5 w-5 shrink-0 text-pine-700" />
-                            )}
-                            {showImmediateGrade &&
-                              isPicked &&
-                              !isCorrectChoice && (
-                                <XCircle className="h-5 w-5 shrink-0 text-red-600" />
-                              )}
-                          </button>
-                        );
-                      })}
-                    </div>
-
-                    {practiceMode === "instant" &&
-                      answers[currentQuestion.id] !== undefined && (
-                        <div role="status" className="mt-6 border-l-4 border-gold-500 bg-stone-100 p-4">
-                          <p className="font-mono-label text-[11px] font-bold uppercase tracking-wider text-pine-900">
-                            {answers[currentQuestion.id] === currentQuestion.correctIndex ? "Correct" : "Incorrect"} · Answer {OPTION_LETTERS[currentQuestion.correctIndex]}
-                          </p>
-                          <p className="mt-1 text-sm leading-relaxed text-ink-900">
-                            {currentQuestion.explanation}
-                          </p>
-                        </div>
-                      )}
-                  </div>
-
-                  {/* Card Footer Navigation */}
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-t border-stone-200 bg-stone-50 px-5 py-4">
-                    <button
-                      type="button"
-                      disabled={currentIndex === 0}
-                      onClick={() =>
-                        setCurrentIndex((prev) => Math.max(0, prev - 1))
-                      }
-                      className="inline-flex items-center gap-1.5 rounded-sm border border-ink-900/20 bg-white px-4 py-2 text-xs font-bold text-ink-900 hover:border-pine-900 disabled:opacity-40"
-                    >
-                      <ArrowLeft className="h-3.5 w-3.5" />
-                      Previous
-                    </button>
-
-                    <div className="flex flex-wrap items-center gap-2.5">
-                      <button
-                        type="button"
-                        onClick={requestFinish}
-                        className="inline-flex items-center gap-1.5 rounded-sm border border-pine-900/25 bg-white px-4 py-2 text-xs font-bold text-pine-900 hover:border-pine-900 hover:bg-pine-50"
-                      >
-                        <Flag className="h-3.5 w-3.5 text-gold-600" />
-                        Done Practicing
-                      </button>
-
-                      {currentIndex < sessionQuestions.length - 1 ? (
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setCurrentIndex((prev) =>
-                              Math.min(sessionQuestions.length - 1, prev + 1)
-                            )
-                          }
-                          className="inline-flex items-center gap-1.5 rounded-sm bg-pine-900 px-4 py-2 text-xs font-bold text-white hover:bg-pine-800"
-                        >
-                          Next Question
-                          <ArrowRight className="h-3.5 w-3.5" />
-                        </button>
-                      ) : (
-                        <button
-                          type="button"
-                          onClick={requestFinish}
-                          className="inline-flex items-center gap-1.5 rounded-sm bg-gold-500 px-4 py-2 text-xs font-bold text-pine-950 hover:bg-gold-400"
-                        >
-                          Finish &amp; See Breakdown
-                          <BarChart3 className="h-3.5 w-3.5" />
-                        </button>
-                      )}
-                    </div>
-                  </div>
-                </div>
-
-                <p className="text-[11px] text-ink-500 px-1">
-                  Keyboard shortcuts: press{" "}
-                  <kbd className="font-mono-label">A</kbd>–
-                  <kbd className="font-mono-label">D</kbd> to answer and{" "}
-                  <kbd className="font-mono-label">←</kbd>{" "}
-                  <kbd className="font-mono-label">→</kbd> to move between
-                  questions.
-                </p>
-              </div>
-
-              {/* Right Sidebar Session Navigator */}
-              <div className="lg:col-span-4 space-y-4">
-                <div className="border border-ink-900/15 bg-white p-5 space-y-5">
-                  <div className="flex items-center justify-between border-b border-stone-200 pb-3">
-                    <div>
-                      <span className="font-mono-label text-[11px] font-semibold uppercase tracking-wider text-gold-600">
-                        Active Cluster
-                      </span>
-                      <p className="text-sm font-bold text-ink-900">
-                        {sessionTitle}
-                      </p>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        if (!answeredCount || window.confirm("Leave this set and discard your score?")) setStage("setup");
-                      }}
-                      className="text-xs font-semibold text-pine-900 underline underline-offset-4 hover:text-gold-600"
-                    >
-                      Switch
-                    </button>
-                  </div>
-
-                  <div>
-                    <div className="flex items-center justify-between text-xs font-semibold text-ink-700 mb-2">
-                      <span>
-                        {answeredCount} of {sessionQuestions.length} answered
-                      </span>
-                      <span
-                        className={`inline-flex items-center gap-1 font-mono-label ${
-                          lowTimeWarning
-                            ? "font-bold text-amber-700"
-                            : "text-ink-500"
-                        }`}
-                      >
-                        <Clock className="h-3.5 w-3.5" />
-                        {practiceMode === "exam"
-                          ? `${formatSeconds(remainingExamSeconds)} left`
-                          : formatSeconds(elapsedSeconds)}
-                      </span>
-                    </div>
-                    <div className="h-2 w-full overflow-hidden bg-stone-200">
-                      <div
-                        className="h-full bg-gold-500 transition-all duration-300"
-                        style={{
-                          width: `${
-                            (answeredCount / sessionQuestions.length) * 100
-                          }%`,
-                        }}
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <p className="font-mono-label text-[11px] font-semibold uppercase tracking-wider text-ink-500 mb-2.5">
-                      Question Navigator
-                    </p>
-                    <div className="grid grid-cols-5 gap-2 max-h-60 overflow-y-auto pr-1">
-                      {sessionQuestions.map((q, idx) => {
-                        const isCurrent = idx === currentIndex;
-                        const picked = answers[q.id];
-                        const isAnswered = picked !== undefined;
-                        const isCorrect = picked === q.correctIndex;
-
-                        let tileStyle =
-                          "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900";
-                        if (practiceMode === "instant" && isAnswered) {
-                          tileStyle = isCorrect
-                            ? "border-pine-700 bg-pine-700 text-white"
-                            : "border-red-600 bg-red-600 text-white";
-                        } else if (isAnswered) {
-                          tileStyle =
-                            "border-pine-900 bg-pine-900 text-white";
-                        }
-
-                        return (
-                          <button
-                            key={q.id}
-                            aria-current={isCurrent ? "step" : undefined}
-                            aria-label={`Question ${idx + 1}, ${!isAnswered ? "unanswered" : practiceMode === "exam" ? "answered" : isCorrect ? "correct" : "incorrect"}`}
-                            type="button"
-                            onClick={() => setCurrentIndex(idx)}
-                            className={`h-9 border font-mono-label text-xs font-bold transition-all ${tileStyle} ${
-                              isCurrent
-                                ? "ring-2 ring-gold-500 ring-offset-1"
-                                : ""
-                            }`}
-                          >
-                            {idx + 1}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={requestFinish}
-                    className="flex w-full items-center justify-center gap-2 rounded-sm bg-gold-500 px-4 py-3 text-sm font-bold text-pine-950 hover:bg-gold-400 transition-colors"
-                  >
-                    <BarChart3 className="h-4 w-4" />
-                    Done Practicing
-                  </button>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* ===================== STAGE 3: SUMMARY & BREAKDOWN ===================== */}
-          {stage === "summary" && (
-            <div ref={panel} tabIndex={-1} aria-label="Results" className="space-y-8">
-              {/* Top Score Hero Card */}
-              <div className="border border-pine-900 bg-pine-900 p-6 sm:p-8 text-white">
-                <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-                  <div>
-                    <span className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-400">
-                      Session Breakdown · {sessionTitle}
-                    </span>
-                    <div className="mt-2 flex items-baseline gap-4">
-                      <span className="font-display text-6xl sm:text-7xl font-extrabold text-gold-500">
-                        {summaryStats.accuracyOverall}%
-                      </span>
-                      <span className="text-base sm:text-lg text-stone-100/90">
-                        {summaryStats.correct} / {summaryStats.total} correct
-                      </span>
-                    </div>
-                    <p className="mt-2 text-xs sm:text-sm text-stone-200/80">
-                      Attempted {summaryStats.attempted} of {summaryStats.total}{" "}
-                      questions ({summaryStats.accuracyAttempted}% accuracy on
-                      answered) · Time: {formatSeconds(elapsedSeconds)}
-                    </p>
-                  </div>
-
-                  <div className="flex flex-wrap gap-3">
-                    {summaryStats.breakdown[0] &&
-                      summaryStats.breakdown[0].correct <
-                        summaryStats.breakdown[0].attempted && (
-                        <button
-                          type="button"
-                          onClick={() =>
-                            startSession(
-                              sessionQuestions.filter(
-                                (q) =>
-                                  q.category === summaryStats.breakdown[0].area
-                              ),
-                              `${activeClusterMeta.shortName} · ${summaryStats.breakdown[0].area}`
-                            )
-                          }
-                          className="inline-flex items-center gap-2 rounded-sm bg-gold-500 px-4 py-2.5 text-xs font-bold text-pine-950 hover:bg-gold-400 transition-colors"
-                        >
-                          <Sparkles className="h-3.5 w-3.5" />
-                          Practice this topic ({summaryStats.breakdown[0].area})
-                        </button>
-                      )}
-                    {summaryStats.attempted > summaryStats.correct && (
-                      <button
-                        type="button"
-                        onClick={() =>
-                          startSession(
-                            sessionQuestions.filter(
-                              (q) =>
-                                answers[q.id] !== undefined &&
-                                answers[q.id] !== q.correctIndex
-                            ),
-                            `${activeClusterMeta.shortName} · Session Misses`
-                          )
-                        }
-                        className="inline-flex items-center gap-1.5 rounded-sm border border-gold-400/60 bg-pine-950 px-4 py-2.5 text-xs font-bold text-gold-400 hover:bg-pine-800 transition-colors"
-                      >
-                        <History className="h-3.5 w-3.5" />
-                        Retry Missed (
-                        {summaryStats.attempted - summaryStats.correct})
-                      </button>
-                    )}
-                    <button
-                      type="button"
-                      onClick={() => startSession()}
-                      className="inline-flex items-center gap-1.5 rounded-sm border border-white/25 px-4 py-2.5 text-xs font-bold text-white hover:border-gold-400 transition-colors"
-                    >
-                      <RotateCcw className="h-3.5 w-3.5" />
-                      New {activeClusterMeta.shortName} Set
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setStage("setup")}
-                      className="inline-flex items-center gap-1.5 rounded-sm border border-white/25 px-4 py-2.5 text-xs font-bold text-white hover:border-gold-400 transition-colors"
-                    >
-                      Switch Cluster
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-              {/* Breakdown by Question Type (DECA Instructional Area) */}
-              <div className="border border-ink-900/15 bg-white p-6 sm:p-8">
-                <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between border-b border-stone-200 pb-4">
-                  <div>
-                    <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.16em] text-gold-600">
-                      Study priorities
-                    </p>
-                    <h2 className="mt-1 font-display text-3xl font-extrabold uppercase tracking-tight text-ink-900">
-                      Results by topic
-                    </h2>
-                  </div>
-                  <p className="text-xs text-ink-500">
-                    Your overall score includes skipped questions. Topic scores use only the questions you answered. Incorrect answers go into Past Mistakes.
-                  </p>
-                </div>
-
-                <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
-                  {summaryStats.breakdown.map((row) => {
-                    const pct =
-                      row.attempted > 0
-                        ? Math.round((row.correct / row.attempted) * 100)
-                        : 0;
-                    const isUntouched = row.attempted === 0;
-
-                    let barColor = "bg-pine-700";
-                    let statusLabel = "Strong";
-                    let statusStyle = "bg-pine-50 text-pine-900";
-
-                    if (isUntouched) {
-                      barColor = "bg-stone-300";
-                      statusLabel = "Skipped";
-                      statusStyle = "bg-stone-100 text-ink-500";
-                    } else if (pct < 50) {
-                      barColor = "bg-red-600";
-                      statusLabel = "Needs Work";
-                      statusStyle = "bg-red-50 text-red-800";
-                    } else if (pct < 80) {
-                      barColor = "bg-gold-500";
-                      statusLabel = "Review";
-                      statusStyle = "bg-amber-50 text-amber-900";
-                    }
-
-                    return (
-                      <div
-                        key={row.area}
-                        className="border border-ink-900/15 bg-stone-50/70 p-4 space-y-2.5"
-                      >
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-sm font-bold text-ink-900">
-                            {row.area}
-                          </span>
-                          <span
-                            className={`rounded-sm px-2 py-0.5 font-mono-label text-[10px] font-bold uppercase ${statusStyle}`}
-                          >
-                            {statusLabel}
-                          </span>
-                        </div>
-
-                        <div className="h-2.5 w-full overflow-hidden bg-stone-200">
-                          <div
-                            className={`h-full ${barColor} transition-all`}
-                            style={{ width: `${pct}%` }}
-                          />
-                        </div>
-
-                        <div className="flex items-center justify-between font-mono-label text-xs text-ink-700">
-                          <span>
-                            {row.correct} correct · {row.attempted} answered · {row.total - row.attempted} skipped
-                          </span>
-                          <span className="font-bold text-ink-900">{isUntouched ? "—" : `${pct}%`}</span>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-
-              {/* Detailed Question-by-Question Review */}
-              <div className="space-y-4">
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h2 className="font-display text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-ink-900">
-                    Review your answers
-                  </h2>
-
-                  <div className="flex flex-wrap gap-2">
-                    {(
-                      [
-                        { id: "all", label: `All (${sessionQuestions.length})` },
-                        {
-                          id: "missed",
-                          label: `Missed / Unanswered (${
-                            sessionQuestions.length - summaryStats.correct
-                          })`,
-                        },
-                        {
-                          id: "correct",
-                          label: `Correct (${summaryStats.correct})`,
-                        },
-                      ] as const
-                    ).map((tab) => (
-                      <button
-                        key={tab.id}
-                        aria-pressed={reviewFilter === tab.id}
-                        type="button"
-                        onClick={() => setReviewFilter(tab.id)}
-                        className={`rounded-sm border px-3 py-2 text-xs font-semibold transition-colors ${
-                          reviewFilter === tab.id
-                            ? "border-pine-900 bg-pine-900 text-white"
-                            : "border-ink-900/15 bg-white text-ink-700 hover:border-pine-900"
-                        }`}
-                      >
-                        {tab.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-
-                {filteredReviewQuestions.map((q) => {
-                  const picked = answers[q.id];
-                  const isCorrect = picked === q.correctIndex;
-                  const wasSkipped = picked === undefined;
-
-                  return (
-                    <div
-                      key={q.id}
-                      className="border border-ink-900/15 bg-white p-5 sm:p-6 space-y-3"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <div className="flex items-center gap-2">
-                          <span className="font-mono-label text-xs font-bold uppercase text-gold-600">
-                            {q.category}
-                          </span>
-                          <span className="text-ink-500">·</span>
-                          <span className="font-mono-label text-xs capitalize text-ink-500">
-                            {q.difficulty}
-                          </span>
-                        </div>
-                        <span
-                          className={`inline-flex items-center gap-1 rounded-sm px-2.5 py-0.5 font-mono-label text-[11px] font-bold uppercase ${
-                            isCorrect
-                              ? "bg-pine-50 text-pine-900"
-                              : wasSkipped
-                                ? "bg-stone-100 text-ink-700"
-                                : "bg-red-50 text-red-800"
-                          }`}
-                        >
-                          {isCorrect
-                            ? "Correct"
-                            : wasSkipped
-                              ? "Unanswered"
-                              : "Incorrect"}
-                        </span>
-                      </div>
-
-                      <p className="text-sm sm:text-base font-bold text-ink-900">
-                        {sessionQuestions.indexOf(q) + 1}. {q.prompt}
-                      </p>
-
-                      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 text-xs">
-                        <div className="border border-stone-200 bg-stone-50 p-3">
-                          <span className="font-mono-label uppercase text-[10px] text-ink-500 block">
-                            Your Choice
-                          </span>
-                          <span
-                            className={`mt-0.5 block font-semibold ${
-                              isCorrect
-                                ? "text-pine-900"
-                                : wasSkipped
-                                  ? "text-ink-500"
-                                  : "text-red-700"
-                            }`}
-                          >
-                            {wasSkipped
-                              ? "Not answered"
-                              : `${OPTION_LETTERS[picked]}. ${q.choices[picked]}`}
-                          </span>
-                        </div>
-
-                        <div className="border border-pine-200 bg-pine-50/70 p-3">
-                          <span className="font-mono-label uppercase text-[10px] text-pine-700 block">
-                            Correct Answer
-                          </span>
-                          <span className="mt-0.5 block font-semibold text-pine-950">
-                            {OPTION_LETTERS[q.correctIndex]}.{" "}
-                            {q.choices[q.correctIndex]}
-                          </span>
-                        </div>
-                      </div>
-
-                      <p className="text-xs leading-relaxed text-ink-700 border-t border-stone-200 pt-2.5">
-                        <span className="font-bold text-pine-900">Why: </span>
-                        {q.explanation}
-                      </p>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          )}
+          <div className="choose-subject" id="subject-options">
+            {CLUSTER_TRACKS.filter(track => showSubjects || track.slug === selectedCluster).map(track => {
+              const active = selectedCluster === track.slug;
+              const saved = mistakesStore[track.slug as ClusterSlug]?.length ?? 0;
+              return <button type="button" key={track.slug} data-slug={track.slug} aria-pressed={active} onClick={() => {
+                setSelectedCluster(track.slug as ClusterSlug);
+                if (isValidCluster(queryCluster)) setShowSubjects(!showSubjects);
+              }}>
+                <span className="selection">{active && <Check />}</span>
+                <span>{track.name}{saved > 0 && <small> · {saved} saved</small>}</span>
+                <span className="meta">{getClusterQuestions(track.slug).length}</span>
+              </button>;
+            })}
+          </div>
         </div>
-      </section>
+        <div className="setting">
+          <h2>Difficulty</h2>
+          <div className="choices">
+            {(["all","easy","medium","hard"] as const).map(value =>
+              <button type="button" key={value} aria-pressed={difficultyFilter === value} onClick={() => setDifficultyFilter(value)}>
+                {value[0].toUpperCase() + value.slice(1)}
+              </button>)}
+          </div>
+        </div>
+        <div className="setting">
+          <h2>Questions</h2>
+          <div className="choices">
+            {([10,25,100,"all"] as const).map(value =>
+              <button type="button" key={value} aria-pressed={lengthChoice === value} onClick={() => setLengthChoice(value)}>
+                {value === "all" ? `All (${availablePool.length})` : value}
+              </button>)}
+          </div>
+          {lengthChoice !== "all" && targetSessionCount < lengthChoice && <p className="meta">Only {targetSessionCount} questions match this difficulty.</p>}
+        </div>
+        <div className="setting">
+          <h2>Exam level</h2>
+          <div className="choices">
+            {(["district","state"] as const).map(level =>
+              <button type="button" key={level} disabled={lengthChoice === "all"} aria-pressed={examLevel === level && lengthChoice !== "all"} onClick={() => setExamLevel(level)}>
+                {level === "district" ? "District" : "State"}
+              </button>)}
+          </div>
+          <p className="meta">{lengthChoice === "all" ? "The full bank includes every matching question across both levels." :
+            lengthChoice === 100 && difficultyFilter === "all" ? "This set matches the full exam’s topic mix." :
+            "For the full topic mix, choose All difficulties and 100 questions."}</p>
+        </div>
+        <div className="setting">
+          <h2>Mode</h2>
+          <div className="choices">
+            <button type="button" aria-pressed={study} onClick={() => setPracticeMode("instant")}>Study</button>
+            <button type="button" aria-pressed={!study} onClick={() => setPracticeMode("exam")}>Exam · 60 min</button>
+          </div>
+          <p className="meta">{study ? "See the explanation after each answer." : "Change answers until you submit. Feedback appears at the end."}</p>
+        </div>
+      </div>
+      <aside className="session-column">
+        <div className="launch dark">
+          <div aria-live="polite">
+            <span className="launch-heading">Your set</span>
+            <h2>{activeClusterMeta.shortName}</h2>
+            <p>{questionCount(targetSessionCount)} · {modeText}</p>
+          </div>
+          <button className="btn gold" disabled={!targetSessionCount} onClick={() => startSession()}>
+            {study ? "Start practice" : "Start exam"} <ArrowRight />
+          </button>
+        </div>
+        {savedMistakesForCluster.length > 0 && <div className="saved between">
+          <button className="text-link" onClick={() => startSession(savedMistakesForCluster, activeClusterMeta.shortName + " · Past mistakes")}>
+            <History />Retry past mistakes ({savedMistakesForCluster.length})
+          </button>
+          <button className="text-link" onClick={() => {if (window.confirm("Clear saved mistakes for this subject?")) clearClusterMistakes()}}>Clear</button>
+        </div>}
+        <details className="topics">
+          <summary>Topics in this bank ({categoriesInPool.length})</summary>
+          <ul>{categoriesInPool.map(area => <li key={area}>{area}</li>)}</ul>
+        </details>
+      </aside>
     </div>
-  );
+  </div>;
+
+  if (stage === "active" && currentQuestion) return <div className="wrap session" role="region" ref={panel} tabIndex={-1} aria-label="Practice question">
+    <div className="session-top between">
+      <h1>{sessionTitle}</h1>
+      <div className="flow">
+        <span className={lowTimeWarning ? "timer warning" : "timer"}><Clock />{study ? formatSeconds(elapsedSeconds) : formatSeconds(remainingExamSeconds) + " left"}</span>
+        <button type="button" className="text-link" onClick={() => {
+          if (!answeredCount || window.confirm("Leave this set and discard your score?")) setStage("setup");
+        }}>Switch subject</button>
+      </div>
+    </div>
+    {lowTimeWarning && <p role="alert" className="warning">Five minutes or less remaining.</p>}
+    <div className="session-grid">
+      <div>
+        <div className="between question-meta">
+          <strong>Question {currentIndex+1} of {sessionQuestions.length}</strong>
+          <span>{study ? currentQuestion.category + " · " + currentQuestion.difficulty : "Exam"}</span>
+        </div>
+        <h2 className="question">{currentQuestion.prompt}</h2>
+        <div className="options">
+          {currentQuestion.choices.map((choice,idx) => {
+            const picked = currentAnswer === idx;
+            const graded = study && currentAnswer !== undefined;
+            const right = graded && idx === currentQuestion.correctIndex;
+            const wrong = graded && !right && picked;
+            return <button type="button" key={choice} className={`option ${right ? "right" : wrong ? "wrong" : picked ? "chosen" : ""}`}
+              aria-pressed={picked} disabled={graded} onClick={() => selectAnswer(currentQuestion,idx)}>
+              <span className="letter">{OPTION_LETTERS[idx]}</span>
+              <span>{choice}</span>
+              {right && <CheckCircle2 aria-label="Correct answer"/>}
+              {wrong && <XCircle aria-label="Incorrect answer"/>}
+            </button>;
+          })}
+        </div>
+        {study && currentAnswer !== undefined && <div role="status" className="reason">
+          <strong>{currentAnswer === currentQuestion.correctIndex ? "Correct" : "Incorrect"} · Answer {OPTION_LETTERS[currentQuestion.correctIndex]}</strong>
+          <p>{currentQuestion.explanation}</p>
+        </div>}
+        <div className="question-nav">
+          <button type="button" className="btn secondary" disabled={currentIndex === 0} onClick={() => setCurrentIndex(currentIndex - 1)}><ArrowLeft /> Previous</button>
+          {!last && <button type="button" className="btn next" onClick={() => setCurrentIndex(currentIndex + 1)}>Next question <ArrowRight /></button>}
+          <button type="button" className={last ? "btn" : "text-link finish"} onClick={requestFinish}>Finish set</button>
+        </div>
+        <p className="shortcuts meta"><kbd>A</kbd> – <kbd>D</kbd> to answer · <kbd>←</kbd> <kbd>→</kbd> to navigate</p>
+      </div>
+      <aside className="navigator">
+        <button type="button" aria-expanded={navOpen} aria-controls="question-map" className="between" onClick={() => setNavOpen(!navOpen)}>
+          Questions · {answeredCount} of {sessionQuestions.length} answered <ChevronDown />
+        </button>
+        <div className="track"><span style={{transform:`scaleX(${answeredCount/sessionQuestions.length})`}}/></div>
+        <div hidden={!navOpen} id="question-map">
+          <div className="tiles">
+            {sessionQuestions.map((q,idx) => {
+              const pick = answers[q.id];
+              const status = pick === undefined ? "unanswered" : !study ? "answered" : pick === q.correctIndex ? "correct" : "incorrect";
+              return <button key={q.id} type="button" aria-current={idx === currentIndex ? "step" : undefined}
+                aria-label={`Question ${idx+1}, ${status}`} className={status} onClick={() => {
+                  setCurrentIndex(idx);
+                  if (window.matchMedia("(max-width: 959px)").matches) {
+                    setNavOpen(false);
+                    panel.current?.focus();
+                    panel.current?.scrollIntoView({block:"start"});
+                  }
+                }}>{idx + 1}</button>;
+            })}
+          </div>
+        </div>
+      </aside>
+    </div>
+    <a className="text-link session-samples" href={CHAPTER_LINKS.decaCompete} target="_blank" rel="noreferrer">Official samples <ArrowUpRight /></a>
+  </div>;
+
+  const {total, correct, attempted, accuracyOverall, accuracyAttempted, breakdown} = summaryStats;
+  const topicScore = (row: typeof breakdown[number]) =>
+    <div key={row.area} className="topic-score">
+      <span>{row.area}</span>
+      <span>{row.attempted ? row.correct + " of " + row.attempted : "Skipped"}{row.attempted > 0 && row.total > row.attempted && <small> · {row.total - row.attempted} skipped</small>}</span>
+    </div>;
+
+  return <div ref={panel} tabIndex={-1} className="wrap results">
+    <div className="result-header">
+      <div>
+        <p className="kicker">{sessionTitle} · {formatSeconds(elapsedSeconds)}</p>
+        <h1>{accuracyOverall}% <span>{correct} / {total} correct</span></h1>
+        <p>{correct} correct · {attempted - correct} incorrect · {total-attempted} skipped</p>
+        <p className="meta">Attempted {attempted} of {total} questions{attempted ? ` · ${accuracyAttempted}% accuracy on answered questions` : ""}</p>
+      </div>
+      <div className="result-actions">
+        {!!mistakes.length && <button className="btn gold" onClick={() => startSession(mistakes,activeClusterMeta.shortName + " · Missed questions")}>
+          Retry missed ({mistakes.length}) <ArrowRight />
+        </button>}
+        {weakest && <button className="text-link" onClick={() => startSession(sessionQuestions.filter(q => q.category === weakest.area),activeClusterMeta.shortName+" · "+weakest.area)}>Practice this topic · {weakest.area}</button>}
+        <div className="flow">
+          <button className={mistakes.length ? "text-link" : "btn"} onClick={() => startSession()}><RotateCcw />New set</button>
+          <button className="text-link" onClick={() => setStage("setup")}>Switch subject</button>
+        </div>
+      </div>
+    </div>
+    <div className="result-grid">
+      <div className="breakdown">
+        <h2>Results by topic</h2>
+        <p className="meta">Your overall score includes skips. Topic scores count answered questions only.</p>
+        {breakdown.filter(row => row.attempted).map(topicScore)}
+        {untouched.length > 0 && <details className="topics">
+          <summary>Skipped topics ({untouched.length})</summary>
+          {untouched.map(topicScore)}
+        </details>}
+      </div>
+      <div>
+        <h2>Review your answers</h2>
+        <div className="choices filters">
+          {([["all",`All (${total})`],["missed",`Missed / skipped (${total-correct})`],["correct",`Correct (${correct})`]] as const).map(([value,label]) =>
+            <button key={value} type="button" aria-pressed={value === reviewFilter} onClick={() => setReviewFilter(value)}>{label}</button>)}
+        </div>
+        {!filteredReviewQuestions.length && <p>No questions in this group.</p>}
+        {filteredReviewQuestions.map((q,idx) => {
+          const pick = answers[q.id];
+          const right = pick === q.correctIndex;
+          const missed = pick !== undefined && !right;
+          return <details className="review" key={reviewFilter + q.id} open={idx === 0}>
+            <summary>
+              <span className="meta">{sessionQuestions.indexOf(q)+1}. {q.category} · {q.difficulty}</span>
+              <span className={missed ? "wrong-text" : right ? "right-text" : "meta"}>{right ? "Correct" : missed ? "Incorrect" : "Skipped"}</span>
+              <ChevronDown />
+              <span className="prompt">{q.prompt}</span>
+            </summary>
+            {missed && <p className="wrong-text">Your answer · {OPTION_LETTERS[pick]}. {q.choices[pick]}</p>}
+            <p className="right-text"><CheckCircle2 /> <span>Correct answer · {OPTION_LETTERS[q.correctIndex]}. {q.choices[q.correctIndex]}</span></p>
+            <p>{q.explanation}</p>
+          </details>;
+        })}
+      </div>
+    </div>
+  </div>;
 }
+
 
 export default function PracticePage() {
   return (

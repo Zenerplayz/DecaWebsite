@@ -21,6 +21,7 @@ async function inspect(name) {
   const scan = new AxeBuilder({page});
   if (name === "/calendar") {
     const iframe = page.locator("iframe[title='Sycamore DECA Google Calendar']");
+    if (await iframe.isHidden()) await page.locator("label[for=show-month]").click();
     const src = await iframe.getAttribute("src");
     assert.equal(new URL(src).hostname, "calendar.google.com");
     assert(await page.locator("main a").evaluateAll((links, url)=>links.some(link=>link.href===url), src));
@@ -85,11 +86,11 @@ try {
   }
   for (const path of links) assert.equal((await context.request.get(path)).status(), 200, path);
   console.log("Internal links", links.size);
-  await button(/^Start Finance/).waitFor();
+  await button(/^Start practice/).waitFor();
   await page.evaluate(() => localStorage.setItem("sycamore-deca-mistakes-v1", '{"marketing":3}'));
   await page.goto("/compete/practice?cluster=invalid");
-  await click(/^10 Qs/i);
-  await click(/^Start Marketing/);
+  await click(/^10$/i);
+  await click(/^Start practice/);
   const bank = JSON.parse(readFileSync("src/data/questions/marketing.ts","utf8").match(/=\s*(\[[\s\S]*\]);?\s*$/)[1]);
   const prompt = page.locator('[aria-label="Practice question"] h2');
   async function answer(correct) {
@@ -102,31 +103,32 @@ try {
   await answer(false);
   await inspect("Study");
   await page.keyboard.press("ArrowRight");
-  await button("Question 2, unanswered").waitFor();
+  await page.getByText("Question 2 of 10",{exact:true}).waitFor();
   await answer(true);
-  await click(/Done Practicing/i);
+  await click(/Finish set/i);
   await page.getByText("1 / 10 correct").waitFor();
   await inspect("Results");
-  await click(/Switch Cluster/i);
+  await click(/Switch subject/i);
   await page.reload();
   await click(/Retry past mistakes/i);
   await answer(true);
-  await click(/Done Practicing/i);
-  await click(/Switch Cluster/i);
+  await click(/Finish set/i);
+  await click(/Switch subject/i);
   await page.reload();
-  await button(/^Start Marketing/).waitFor();
+  await button(/^Start practice/).waitFor();
   assert.equal(await button(/Retry past mistakes/i).count(),0);
   await page.clock.install();
-  await click(/^100 Qs/i);
+  await click(/^100$/i);
   await click(/Exam · 60 min/i);
-  await click(/^Start Marketing/);
+  await click(/^Start exam/);
   await prompt.waitFor();
+  await click(/^Questions ·/);
   await page.keyboard.press("Control+a");
   await button("Question 1, unanswered").waitFor();
   await page.keyboard.press("a");
   await button("Question 1, answered").waitFor();
   page.once("dialog", dialog => dialog.dismiss());
-  await click(/Done Practicing/i);
+  await click(/Finish set/i);
   await prompt.waitFor();
   await page.clock.fastForward(3601000);
   await page.getByText(/Attempted 1 of 100/i).waitFor();
