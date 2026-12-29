@@ -7,19 +7,10 @@ import type { ChapterPhoto } from "@/data/chapter";
 
 interface PhotoShowcaseProps {
   photos: ChapterPhoto[];
-  enableFilter?: boolean;
+  featuredLayout?: boolean;
 }
 
-const CATEGORIES: Array<"All" | ChapterPhoto["category"]> = [
-  "All",
-  "Competition",
-  "Chapter Life",
-  "Travel & Speakers",
-  "Leadership",
-];
-
-export function PhotoShowcase({ photos, enableFilter = false }: PhotoShowcaseProps) {
-  const [selectedCategory, setSelectedCategory] = useState<"All" | ChapterPhoto["category"]>("All");
+export function PhotoShowcase({ photos, featuredLayout = false }: PhotoShowcaseProps) {
   const [activePhoto, setActivePhoto] = useState<ChapterPhoto | null>(null);
 
   const preview = useRef<HTMLDialogElement>(null);
@@ -28,40 +19,12 @@ export function PhotoShowcase({ photos, enableFilter = false }: PhotoShowcasePro
     if (activePhoto) preview.current?.showModal();
   }, [activePhoto]);
 
-  const visiblePhotos =
-    selectedCategory === "All"
-      ? photos
-      : photos.filter((p) => p.category === selectedCategory);
-
   return (
     <>
-      {enableFilter && (
-        <div className="mb-6 flex flex-wrap items-center gap-2">
-          {CATEGORIES.map((category) => {
-            const isSelected = selectedCategory === category;
-            return (
-              <button
-                key={category}
-                type="button"
-                aria-pressed={isSelected}
-                onClick={() => setSelectedCategory(category)}
-                className={`rounded-sm border px-3.5 py-2.5 text-xs font-semibold transition-colors ${
-                  isSelected
-                    ? "border-pine-900 bg-pine-900 text-white"
-                    : "border-ink-900/15 bg-white text-ink-700 hover:border-pine-900"
-                }`}
-              >
-                {category}
-              </button>
-            );
-          })}
-        </div>
-      )}
-
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {visiblePhotos.map((photo, index) => {
-          const isWideHeroFeature = !enableFilter && index === 0;
-          const isTopRowCompanion = !enableFilter && index === 1;
+        {photos.map((photo, index) => {
+          const isWideHeroFeature = featuredLayout && index === 0;
+          const isTopRowCompanion = featuredLayout && index === 1;
           return (
             <button
               key={photo.id}
@@ -86,7 +49,7 @@ export function PhotoShowcase({ photos, enableFilter = false }: PhotoShowcasePro
                   sizes={isWideHeroFeature
                     ? "(min-width: 1152px) 720px, (min-width: 1024px) 64vw, 100vw"
                     : "(min-width: 1152px) 352px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
-                  loading={enableFilter && index < 3 ? "eager" : "lazy"}
+                  loading={!featuredLayout && index < 3 ? "eager" : "lazy"}
                   decoding="async"
                   src={photo.src}
                   alt={photo.alt}

@@ -10,7 +10,6 @@ export default function SocialsPage() {
       <PageHeader
         eyebrow="@sycamore.deca"
         title="Chapter Photo Gallery"
-        description="From practice in Room 1243 to the awards stage in Atlanta, here’s what our chapter has been up to."
       />
 
       <section className="bg-stone-50 py-14 sm:py-16">
@@ -43,7 +42,7 @@ export default function SocialsPage() {
             </a>
           </div>
 
-          <PhotoShowcase photos={CHAPTER_PHOTOS} enableFilter />
+          <PhotoShowcase photos={CHAPTER_PHOTOS} />
         </div>
       </section>
     </div>

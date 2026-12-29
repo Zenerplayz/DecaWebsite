@@ -4,7 +4,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3101,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A bookkeeper records a cash sale by entering an amount in the debit column of the Cash account. What effect does a debit entry have on an asset account?",
     "choices": [
@@ -19,7 +19,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3102,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which equation represents the fundamental accounting relationship that must always balance?",
     "choices": [
@@ -34,7 +34,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3103,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "When a business buys office supplies on account, both Supplies and Accounts Payable are affected. Recording both sides of this event reflects which accounting concept?",
     "choices": [
@@ -49,7 +49,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3104,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A delivery company spread the $40,000 cost of a new truck over the eight years it expects to use the truck, rather than expensing it all at once. This practice is called:",
     "choices": [
@@ -64,7 +64,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3105,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A graphic design firm completes a project for a client who agrees to pay the invoice within 30 days. How should the firm classify the amount the client owes?",
     "choices": [
@@ -77,24 +77,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Because the firm has earned the revenue by completing the work and expects payment within 30 days, the amount owed is recorded as accounts receivable, a current asset. Accounts payable and unearned revenue represent obligations, whereas prepaid expenses are advance payments made by the firm."
   },
   {
-    "id": 3106,
-    "clusterId": "finance",
-    "category": "Accounting",
-    "difficulty": "hard",
-    "prompt": "Under the accrual basis of accounting, when should a company record revenue?",
-    "choices": [
-      "Only after the customer’s account has been audited",
-      "When the revenue is earned, even if cash has not yet been received",
-      "At the end of the fiscal year, regardless of activity",
-      "Only when the revenue is received in cash"
-    ],
-    "correctIndex": 1,
-    "explanation": "Accrual accounting recognizes revenue when it is earned and expenses when they are incurred, regardless of when cash changes hands."
-  },
-  {
     "id": 3107,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which type of account normally carries a credit balance?",
     "choices": [
@@ -109,7 +94,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3108,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "hard",
     "prompt": "At the end of the month, an accountant lists every ledger account with its balance to verify that total debits equal total credits. This report is called a:",
     "choices": [
@@ -124,7 +109,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3109,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A business pays $3,600 in December for an insurance policy covering the next 12 months. At the end of December, how should the $3,600 be classified?",
     "choices": [
@@ -139,7 +124,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3110,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "An accountant records the cost of goods sold in the same period as the related sales revenue rather than in the period the inventory was purchased. This follows the:",
     "choices": [
@@ -154,7 +139,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3111,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Under the 50/30/20 budgeting guideline, what portion of after-tax income should go toward savings and debt repayment?",
     "choices": [
@@ -167,24 +152,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "The 50/30/20 rule allocates about 50 percent of after-tax income to needs, 30 percent to wants, and 20 percent to savings and debt repayment."
   },
   {
-    "id": 3112,
-    "clusterId": "finance",
-    "category": "Personal Finance",
-    "difficulty": "easy",
-    "prompt": "Most financial advisors recommend that an emergency fund contain enough money to cover approximately how long of living expenses?",
-    "choices": [
-      "Two years",
-      "One week",
-      "One month of gross salary only",
-      "Three to six months"
-    ],
-    "correctIndex": 3,
-    "explanation": "An emergency fund should typically hold three to six months of essential living expenses to cover job loss or unexpected costs without going into debt."
-  },
-  {
     "id": 3113,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Maria owns household items worth $18,000, a car worth $12,000, and has $9,000 in savings. She owes $21,000 in student loans and $3,000 on a credit card. What is Maria’s net worth?",
     "choices": [
@@ -199,7 +169,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3114,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Jordan sets up an automatic transfer that moves $100 from checking to savings every payday before any bills are paid. This strategy is best described as:",
     "choices": [
@@ -214,7 +184,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3115,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which of the following is an example of a fixed expense in a personal budget?",
     "choices": [
@@ -229,7 +199,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3116,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "How does compound interest differ from simple interest on a savings deposit?",
     "choices": [
@@ -244,7 +214,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3117,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Economics",
     "difficulty": "easy",
     "prompt": "If the overall price level rises while Taylor’s income stays the same, the most direct effect on Taylor’s finances is that:",
     "choices": [
@@ -259,7 +229,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3118,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "Alex turns down a full-time job paying $38,000 a year to attend college full time. The $38,000 in forgone wages best illustrates which economic concept?",
     "choices": [
@@ -274,7 +244,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3119,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Priya needs cash quickly and wants to sell whichever of her holdings is the most liquid. Which asset should she choose?",
     "choices": [
@@ -289,7 +259,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3120,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "After paying taxes and covering necessities such as housing, food, and transportation, Carmen has money left over each month for hobbies and travel. This leftover amount is called:",
     "choices": [
@@ -304,7 +274,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3121,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Devon is deciding whether his deposits at a commercial bank are safe. Under FDIC insurance, how much of his money is protected per depositor, per insured bank, per ownership category?",
     "choices": [
@@ -319,7 +289,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3122,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which type of account is specifically designed for frequent day-to-day transactions such as writing checks and using a debit card?",
     "choices": [
@@ -334,7 +304,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3123,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "When comparing two auto loans, the dealer points to each loan’s APR. APR stands for:",
     "choices": [
@@ -349,7 +319,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3124,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Nia wants to raise her credit score. Which factor generally carries the greatest weight in calculating the score?",
     "choices": [
@@ -364,7 +334,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3125,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A bank agrees to lend Rosa money to buy a delivery van, with the agreement that the bank can repossess the van if she defaults. The van serves as:",
     "choices": [
@@ -379,7 +349,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3126,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Compared with a secured loan, an unsecured loan such as most credit card debt usually has:",
     "choices": [
@@ -394,7 +364,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3127,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Marcus has a credit card with a $10,000 limit and currently carries a $2,800 balance. Why might a financial advisor tell him his situation is acceptable but warn against charging much more?",
     "choices": [
@@ -407,24 +377,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Credit utilization — the share of available credit being used — strongly affects credit scores. Staying below about 30 percent of the limit is generally advised."
   },
   {
-    "id": 3128,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "medium",
-    "prompt": "Lena pays only the minimum payment on her credit card each month. What is the most likely long-term consequence of this habit?",
-    "choices": [
-      "Her creditor is required to forgive the remaining balance after one year",
-      "Her credit score automatically improves regardless of her balance",
-      "She avoids all interest charges on the remaining balance",
-      "She will pay significantly more interest and take much longer to pay off the debt"
-    ],
-    "correctIndex": 3,
-    "explanation": "Minimum payments mostly cover interest and fees, so the principal shrinks slowly, extending repayment and increasing total interest paid."
-  },
-  {
     "id": 3129,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Omar pays his entire credit card statement balance by the due date listed on his bill each month. As a result, he typically:",
     "choices": [
@@ -439,7 +394,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3130,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Two savings accounts pay the same nominal annual rate. Account A credits simple interest while Account B credits interest compounded annually. After several years without withdrawals, which statement is true?",
     "choices": [
@@ -454,7 +409,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3131,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "When Isabelle buys shares of common stock in a technology company, what has she purchased?",
     "choices": [
@@ -467,24 +422,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "A share of common stock represents an ownership stake in a corporation, giving the holder a claim on part of the company’s assets and profits."
   },
   {
-    "id": 3132,
-    "clusterId": "finance",
-    "category": "Investments",
-    "difficulty": "easy",
-    "prompt": "A corporate bond is best described as:",
-    "choices": [
-      "A pooled fund managed by an investment company",
-      "A share of ownership in the issuing corporation",
-      "A short-term savings account at a commercial bank",
-      "A loan to the issuer that pays interest and repays principal at maturity"
-    ],
-    "correctIndex": 3,
-    "explanation": "When investors buy bonds, they lend money to the issuer — a corporation or government — which pays periodic interest and returns the principal at maturity."
-  },
-  {
     "id": 3133,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A first-time investor with only $500 wants exposure to hundreds of different companies at once. Which investment best fits this goal?",
     "choices": [
@@ -499,7 +439,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3134,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which statement best describes the general relationship between investment risk and potential return?",
     "choices": [
@@ -514,7 +454,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3135,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "Instead of putting all of his money into airline stocks, Theo divides his portfolio among airlines, health care, software, and utilities. The primary benefit of this diversification strategy is that it:",
     "choices": [
@@ -529,7 +469,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3136,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A news anchor reports that the stock market has experienced a prolonged period of falling prices and widespread investor pessimism. This condition is known as a:",
     "choices": [
@@ -544,7 +484,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3137,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "At the end of a profitable year, a corporation’s board votes to send each shareholder $0.75 for every share owned. This payment is called a:",
     "choices": [
@@ -559,7 +499,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3138,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Maya begins investing $200 a month at age 22, while Devon invests the same amount monthly but waits until age 32. Assuming identical average returns, why will Maya’s account likely be far larger at age 62?",
     "choices": [
@@ -574,7 +514,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3139,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which of the following investments is generally the LEAST liquid?",
     "choices": [
@@ -589,7 +529,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3140,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Sofia holds a bond paying 4 percent interest. Market interest rates then rise, so newly issued comparable bonds pay 6 percent. What is the most likely effect on the resale value of Sofia’s bond?",
     "choices": [
@@ -604,7 +544,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3141,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which financial statement shows a company’s assets, liabilities, and owner’s equity at a specific point in time?",
     "choices": [
@@ -619,7 +559,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3142,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A manager wants to see whether the business earned a profit during the past quarter. Which financial statement should she review?",
     "choices": [
@@ -634,7 +574,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3143,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which financial statement explains how a company’s cash position changed during the year, grouped into operating, investing, and financing activities?",
     "choices": [
@@ -649,7 +589,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3144,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "During its first year, a bakery earned $85,000 in revenue and incurred $61,000 in expenses. What was the bakery’s net income?",
     "choices": [
@@ -664,7 +604,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3145,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A retailer reported sales of $120,000 and cost of goods sold of $74,000 for the year. Its gross profit was:",
     "choices": [
@@ -679,7 +619,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3146,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "On a company’s balance sheet, total assets are $250,000 and total liabilities are $95,000. What is the owner’s equity?",
     "choices": [
@@ -694,7 +634,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3147,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A firm has current assets of $60,000 and current liabilities of $40,000, giving a current ratio of 1.5. What does this ratio indicate?",
     "choices": [
@@ -709,7 +649,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3148,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Where does accumulated depreciation appear in a company’s financial statements?",
     "choices": [
@@ -827,21 +767,6 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Scarcity exists because human wants exceed the resources available to satisfy them, forcing individuals and societies to make choices."
   },
   {
-    "id": 3156,
-    "clusterId": "finance",
-    "category": "Economics",
-    "difficulty": "easy",
-    "prompt": "Inflation is best defined as:",
-    "choices": [
-      "An increase in the value of currency relative to other currencies",
-      "A rise in the stock market averages",
-      "A decline in the unemployment rate",
-      "A sustained increase in the general level of prices over time"
-    ],
-    "correctIndex": 3,
-    "explanation": "Inflation refers to a persistent rise in the overall price level, which reduces the purchasing power of money."
-  },
-  {
     "id": 3157,
     "clusterId": "finance",
     "category": "Economics",
@@ -889,7 +814,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3161,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Which accounting record provides objective written evidence that a business transaction occurred and supports the initial journal entry?",
     "choices": [
@@ -904,22 +829,22 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3162,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
-    "prompt": "In double-entry accounting, what must always be true about every recorded transaction?",
+    "prompt": "A bookkeeper records a $900 cash purchase of supplies. The debit to Supplies is $900, but the credit to Cash is $90. How will the trial balance differ?",
     "choices": [
-      "Total debits must equal total credits",
-      "Cash must be affected in every entry",
-      "Every account involved must increase",
-      "Revenue must exceed expenses"
+      "Credits will exceed debits by $990",
+      "Debits will exceed credits by $990",
+      "Credits will exceed debits by $810",
+      "Debits will exceed credits by $810"
     ],
-    "correctIndex": 0,
-    "explanation": "Double-entry accounting requires that for every transaction, total debits equal total credits, keeping the accounting equation in balance."
+    "correctIndex": 3,
+    "explanation": "The credit is $810 short. The full debit remains on the books, so the debit column is larger by that amount."
   },
   {
     "id": 3163,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Transferring information from the general journal to the individual accounts in the general ledger is called:",
     "choices": [
@@ -934,22 +859,22 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3164,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
-    "prompt": "What is the purpose of a chart of accounts?",
+    "prompt": "A new clerk knows a transaction belongs in Delivery Expense. Where should the clerk look up the account number before posting it?",
     "choices": [
-      "To record daily transactions in chronological order",
-      "To calculate depreciation on fixed assets",
-      "To list all accounts used by a business with their assigned numbers",
-      "To prove debits equal credits at period end"
+      "Bank reconciliation",
+      "Cash receipts journal",
+      "Chart of accounts",
+      "Schedule of receivables"
     ],
     "correctIndex": 2,
-    "explanation": "A chart of accounts is an organized listing of every account a business uses — assets, liabilities, equity, revenue, and expenses — usually with numbering for easy identification."
+    "explanation": "The chart of accounts lists account titles and their assigned numbers. A journal records individual transactions."
   },
   {
     "id": 3165,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A sole proprietor withdraws $500 in cash from the business for personal use. Which account should be debited to record this transaction?",
     "choices": [
@@ -964,7 +889,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3166,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "When a business collects advance payment from a customer before delivering goods or services, how is the resulting unearned revenue classified?",
     "choices": [
@@ -979,7 +904,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3167,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company pays its employees every Friday for the week worked. The fiscal month ends on Wednesday, but wages through Wednesday have not yet been paid or recorded. What adjusting entry is required?",
     "choices": [
@@ -994,7 +919,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3168,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "medium",
     "prompt": "Which sequence correctly orders the steps of the accounting cycle?",
     "choices": [
@@ -1009,7 +934,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3169,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A machine costs $24,000, has an estimated salvage value of $4,000, and a useful life of five years. Using straight-line depreciation, what is the annual depreciation expense?",
     "choices": [
@@ -1024,7 +949,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3170,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "medium",
     "prompt": "During bank reconciliation, which item is added to the bank statement balance?",
     "choices": [
@@ -1039,7 +964,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3171,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company uses FIFO inventory costing. It buys 10 units at $5 each, then 10 units at $7 each, and sells 12 units. What is cost of goods sold?",
     "choices": [
@@ -1054,7 +979,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3172,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A shop buys 10 units for $5 each, then 10 more for $7 each. It sells 12 units. What is the cost of goods sold under LIFO?",
     "choices": [
@@ -1069,7 +994,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3173,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "At the end of the accounting period, revenues and expenses are transferred to which temporary account before closing to capital?",
     "choices": [
@@ -1084,7 +1009,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3174,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "During the closing process at the end of an accounting period, which account retains its balance and carries forward into the next period?",
     "choices": [
@@ -1099,7 +1024,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3175,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A customer pays $1,200 in advance for a six-month service contract. One month of service has now been provided. What adjustment recognizes the earned portion?",
     "choices": [
@@ -1114,7 +1039,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3176,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "hard",
     "prompt": "An accountant finds the trial balance is out of balance by exactly $270. The difference is evenly divisible by 9. This most strongly suggests which type of error?",
     "choices": [
@@ -1129,7 +1054,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3177,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Under the allowance method, writing off a specific customer’s uncollectible account has what effect?",
     "choices": [
@@ -1144,7 +1069,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3178,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "An invoice lists credit terms of \"2/10, n/30.\" Under these purchase terms, the buyer may:",
     "choices": [
@@ -1159,7 +1084,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3179,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Goods are shipped FOB shipping point. Who legally pays the transportation costs, and when does the buyer record the inventory purchase?",
     "choices": [
@@ -1174,7 +1099,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3180,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Equipment purchased for $18,000 has accumulated depreciation of $11,000. If it is sold for $9,000 cash, what is the result?",
     "choices": [
@@ -1189,7 +1114,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3181,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Which internal control principle is violated when one employee both handles cash receipts and records them in the ledger?",
     "choices": [
@@ -1204,7 +1129,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3182,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A note payable of $10,000 is signed at 6 percent annual interest for 90 days. How much interest accrues? (Use a 360-day year.)",
     "choices": [
@@ -1219,7 +1144,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3183,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "hard",
     "prompt": "At year-end, a physical count shows $41,000 in merchandise inventory while perpetual inventory records show $43,500. How should the $2,500 difference be recorded?",
     "choices": [
@@ -1234,7 +1159,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3184,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which of the following would appear as a current liability on a classified balance sheet?",
     "choices": [
@@ -1247,24 +1172,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Current liabilities are obligations due within one year, including the current portion of long-term debt. Long-dated mortgages and land are noncurrent items, and accumulated depreciation is a contra asset."
   },
   {
-    "id": 3185,
-    "clusterId": "finance",
-    "category": "Accounting",
-    "difficulty": "hard",
-    "prompt": "A retailer sells extended warranties that cover repairs during the year after sale. Under accrual accounting and the matching principle, when should warranty repair costs be expensed?",
-    "choices": [
-      "When customers pay for the warranties in cash",
-      "Evenly over the store’s fiscal years regardless of sales",
-      "Only when each repair actually occurs",
-      "In the period the products are sold, using a reasonable estimate"
-    ],
-    "correctIndex": 3,
-    "explanation": "The matching principle requires estimated warranty expense to be recognized in the same period as the related sales, even though actual repairs happen later."
-  },
-  {
     "id": 3186,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company records a $900 utility bill received in December, to be paid in January. Under accrual accounting, this entry is an example of recording a(n):",
     "choices": [
@@ -1279,7 +1189,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3187,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "In a T-account for Accounts Receivable, on which side are collections from customers recorded?",
     "choices": [
@@ -1294,7 +1204,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3188,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "medium",
     "prompt": "Which statement accurately compares cash-basis accounting and accrual-basis accounting?",
     "choices": [
@@ -1309,7 +1219,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3189,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A firm’s net credit sales are $500,000 and average accounts receivable are $50,000. What is its accounts receivable turnover, and roughly what does it imply?",
     "choices": [
@@ -1324,7 +1234,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3190,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Paying this month’s rent in cash has what effect on the expanded accounting equation?",
     "choices": [
@@ -1339,7 +1249,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3191,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "A well-written financial goal should be specific, measurable, achievable, relevant, and time-bound. These criteria form which planning framework?",
     "choices": [
@@ -1354,7 +1264,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3192,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "On Elena’s paycheck, gross pay is $2,400 but her direct deposit is only $1,860. The difference is best explained by:",
     "choices": [
@@ -1369,7 +1279,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3193,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "FICA taxes withheld from most U.S. paychecks primarily fund which programs?",
     "choices": [
@@ -1384,7 +1294,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3194,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A taxpayer in the 22 percent marginal bracket can choose between a $1,000 tax credit or a $1,000 above-the-line deduction. Which saves more tax, and by how much?",
     "choices": [
@@ -1399,7 +1309,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3195,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A tax system in which higher income levels are taxed at progressively higher rates is called:",
     "choices": [
@@ -1412,24 +1322,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Progressive taxation applies increasing rates as income rises, so higher earners pay a larger share of income in tax — the structure of the U.S. federal income tax."
   },
   {
-    "id": 3196,
-    "clusterId": "finance",
-    "category": "Personal Finance",
-    "difficulty": "medium",
-    "prompt": "Why do many workers contribute to a 401(k) at least up to their employer’s full match?",
-    "choices": [
-      "Unmatched contributions are penalized by the IRS",
-      "Matched funds avoid all future taxation permanently",
-      "The match is essentially free compensation that immediately boosts retirement savings",
-      "Matching contributions are exempt from required minimum distributions"
-    ],
-    "correctIndex": 2,
-    "explanation": "An employer match adds money you would otherwise never receive — an instant return on your contribution. Taxes are merely deferred, not eliminated."
-  },
-  {
     "id": 3197,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "How does a Roth retirement account differ from a traditional IRA?",
     "choices": [
@@ -1444,7 +1339,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3198,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Jordan pays $1,200 per year for renters insurance with a $500 deductible. A fire destroys $6,500 of personal property. How much will the insurer pay?",
     "choices": [
@@ -1459,7 +1354,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3199,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Risk Management",
     "difficulty": "easy",
     "prompt": "Which type of auto insurance pays for damage you cause to another person’s vehicle or property?",
     "choices": [
@@ -1474,7 +1369,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3200,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "Term life insurance differs from whole life insurance primarily because term life:",
     "choices": [
@@ -1489,7 +1384,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3201,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "$2,000 is deposited in an account paying 5 percent simple interest. What will the balance be after 3 years?",
     "choices": [
@@ -1504,7 +1399,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3202,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A health insurance plan has a $1,500 deductible and 20 percent coinsurance after that. Maya incurs $5,500 in covered medical bills. How much does she pay out of pocket (before premiums)?",
     "choices": [
@@ -1517,24 +1412,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Maya pays the first $1,500 deductible, then 20 percent of the remaining $4,000 = $800, for a total of $2,300."
   },
   {
-    "id": 3203,
-    "clusterId": "finance",
-    "category": "Personal Finance",
-    "difficulty": "easy",
-    "prompt": "Which action best protects against identity theft?",
-    "choices": [
-      "Answering calls from your “bank” to verify account numbers",
-      "Reviewing bank and credit card statements regularly and using strong unique passwords",
-      "Sharing account passwords with close friends for safekeeping",
-      "Carrying your Social Security card in your wallet daily"
-    ],
-    "correctIndex": 1,
-    "explanation": "Monitoring statements catches fraud early, and strong unique passwords limit account access. Carrying sensitive documents, sharing passwords, and disclosing information to callers all increase risk."
-  },
-  {
     "id": 3204,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A friend asks you to co-sign a $15,000 loan. What is the most important financial consequence you should understand before agreeing?",
     "choices": [
@@ -1549,7 +1429,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3205,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Compared with purchasing a home, what is a primary advantage of renting?",
     "choices": [
@@ -1564,7 +1444,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3206,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Using the Rule of 72, approximately how many years will it take an investment earning 8 percent annually to double in value?",
     "choices": [
@@ -1579,7 +1459,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3207,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Which personal finance document summarizes an individual's assets and liabilities at a specific point in time?",
     "choices": [
@@ -1594,7 +1474,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3208,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Sam already paid $40 for a nonrefundable concert ticket, but he no longer wants to attend. Using sound economic reasoning, how should he make his decision?",
     "choices": [
@@ -1609,7 +1489,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3209,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "Which three national credit bureaus compile consumer credit reports in the United States?",
     "choices": [
@@ -1624,7 +1504,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3210,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A payday lender offers $400 for two weeks with a $60 fee. Expressed as an annualized rate, this borrowing cost is closest to:",
     "choices": [
@@ -1639,7 +1519,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3211,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Why does a certificate of deposit (CD) typically pay a higher interest rate than a standard savings account?",
     "choices": [
@@ -1654,7 +1534,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3212,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "When a customer writes a check for more money than the available checking account balance, what is the most likely outcome?",
     "choices": [
@@ -1669,7 +1549,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3213,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Compared with traditional commercial banks, credit unions are distinctive because they:",
     "choices": [
@@ -1684,7 +1564,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3214,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Which payment method guarantees the recipient that the bank itself has already set aside the funds?",
     "choices": [
@@ -1699,7 +1579,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3215,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "How does an installment loan differ from a revolving credit account?",
     "choices": [
@@ -1714,7 +1594,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3216,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "With a fixed-rate mortgage, what happens to the borrower’s monthly principal-and-interest payment if market interest rates rise sharply after closing?",
     "choices": [
@@ -1729,7 +1609,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3217,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A lender evaluates a mortgage application using the debt-to-income ratio. A household earns $6,500 gross monthly and owes $1,950 in monthly debt payments. What is its DTI ratio?",
     "choices": [
@@ -1744,7 +1624,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3218,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Refinancing a home loan makes financial sense primarily when:",
     "choices": [
@@ -1757,54 +1637,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Refinancing replaces the old loan with a new one; it lowers costs only when the new rate or terms beat the old ones by enough to cover closing costs."
   },
   {
-    "id": 3219,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "easy",
-    "prompt": "Under U.S. law, consumers are entitled to a free credit report from each of the three bureaus how often?",
-    "choices": [
-      "Only after being denied credit",
-      "At least once per year from each bureau",
-      "Every time a credit card is swiped",
-      "Once every ten years"
-    ],
-    "correctIndex": 1,
-    "explanation": "AnnualCreditReport.com provides a free report from each bureau yearly (and more often after adverse actions), though scores themselves may cost extra."
-  },
-  {
-    "id": 3220,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "medium",
-    "prompt": "Chapter 7 bankruptcy differs from Chapter 13 bankruptcy mainly because Chapter 7:",
-    "choices": [
-      "Erases student loan debt automatically",
-      "Requires a court-approved repayment plan lasting three to five years",
-      "Involves liquidating nonexempt assets to discharge most debts quickly",
-      "Is available only to corporations"
-    ],
-    "correctIndex": 2,
-    "explanation": "Chapter 7 liquidates qualifying assets to wipe out many debts, while Chapter 13 lets wage earners keep property and repay debts under a multi-year plan."
-  },
-  {
-    "id": 3221,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "medium",
-    "prompt": "A subsidized student loan is more favorable than an unsubsidized loan because while the borrower is enrolled at least half-time:",
-    "choices": [
-      "Interest accrues but is charged at half the normal rate",
-      "The loan converts into a scholarship automatically",
-      "The principal balance is forgiven upon graduation",
-      "No payments are due AND the government pays the accruing interest"
-    ],
-    "correctIndex": 3,
-    "explanation": "Subsidized loans pause both payments and interest during school; unsubsidized loans accrue interest from day one, increasing the balance before repayment begins."
-  },
-  {
     "id": 3222,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Trevor has a FICO credit score of 580 when applying for an auto loan. Based on standard credit-scoring ranges, how will lenders most likely classify his application?",
     "choices": [
@@ -1819,7 +1654,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3223,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Endorsing the back of a check with “For deposit only” plus your account number creates which kind of endorsement?",
     "choices": [
@@ -1834,7 +1669,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3224,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Taking a cash advance on a credit card is usually expensive because issuers typically:",
     "choices": [
@@ -1847,24 +1682,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Cash advances carry upfront fees and start accruing interest immediately — there is no grace period, making them among the priciest ways to obtain cash."
   },
   {
-    "id": 3225,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "hard",
-    "prompt": "A retail credit card advertises \"0% promotional financing for 12 months, then 22.99% variable APR.\" What major risk faces a cardholder who leaves part of the balance unpaid after month 12?",
-    "choices": [
-      "The promotional rate extends automatically through the second year",
-      "Unpaid balances convert automatically into a fixed-rate installment plan",
-      "Minimum monthly payments freeze at the initial promotional amount",
-      "Deferred interest may apply retroactively to the original purchase"
-    ],
-    "correctIndex": 3,
-    "explanation": "With deferred-interest promotional financing common on retail store cards, failing to pay the balance in full by the deadline can trigger retroactive interest back to the original purchase date at the high standard APR. Cardholders must pay off the entire promotional balance on time to avoid backdated charges."
-  },
-  {
     "id": 3226,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "A debit card purchase differs from a credit card purchase because a debit card:",
     "choices": [
@@ -1879,7 +1699,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3227,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Adding a teenager as an authorized user on a parent’s long-standing, well-paid credit card will most likely:",
     "choices": [
@@ -1892,24 +1712,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Authorized users inherit the account’s payment history on their credit reports, a common way to establish credit — without legal responsibility for the debt."
   },
   {
-    "id": 3228,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "hard",
-    "prompt": "A collection account appears on Devon’s credit report in error. What is the proper first step to fix it?",
-    "choices": [
-      "Pay the collection agency immediately to make the entry vanish",
-      "Wait seven years for the error to age off automatically",
-      "File a dispute with the credit bureau reporting the inaccurate information",
-      "Open several new credit accounts to dilute the error’s impact"
-    ],
-    "correctIndex": 2,
-    "explanation": "The Fair Credit Reporting Act entitles consumers to dispute inaccuracies; bureaus must investigate, typically within 30 days, and remove unverifiable information."
-  },
-  {
     "id": 3229,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "Why do banks sometimes require a cosigner on a young adult’s first car loan?",
     "choices": [
@@ -1922,54 +1727,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "A cosigner with strong credit guarantees repayment, offsetting the primary borrower’s lack of history and enabling approval or better pricing."
   },
   {
-    "id": 3230,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "easy",
-    "prompt": "A stop-payment order submitted to your bank instructs it to:",
-    "choices": [
-      "Refuse to honor a specific check you previously wrote",
-      "Automatically invest idle balances into savings",
-      "Cancel recurring deposits from your employer",
-      "Freeze all activity on your account indefinitely"
-    ],
-    "correctIndex": 0,
-    "explanation": "A stop-payment order blocks one identified check or preauthorized debit; banks charge a small fee and the order typically lasts six months to a year unless renewed."
-  },
-  {
-    "id": 3231,
-    "clusterId": "finance",
-    "category": "Investments",
-    "difficulty": "easy",
-    "prompt": "An exchange-traded fund (ETF) differs from a traditional mutual fund mainly because an ETF:",
-    "choices": [
-      "Guarantees returns that beat the market index",
-      "Trades on an exchange throughout the day like a stock",
-      "Can hold only government bonds",
-      "Requires a minimum investment of $100,000"
-    ],
-    "correctIndex": 1,
-    "explanation": "ETF shares trade intraday at market prices, while mutual funds transact once daily at net asset value after markets close."
-  },
-  {
-    "id": 3232,
-    "clusterId": "finance",
-    "category": "Investments",
-    "difficulty": "easy",
-    "prompt": "An index fund seeks to:",
-    "choices": [
-      "Insure investors against all losses in a downturn",
-      "Beat the market through active stock picking by managers",
-      "Match the performance of a specific market benchmark, such as the S&P 500",
-      "Invest exclusively in foreign currencies"
-    ],
-    "correctIndex": 2,
-    "explanation": "Index funds passively replicate a benchmark’s holdings, delivering market returns with very low fees instead of trying to outperform."
-  },
-  {
     "id": 3233,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Fund A charges a 0.05 percent annual expense ratio; Fund B holds similar assets but charges 1.10 percent. Over decades of investing, the most likely outcome is that:",
     "choices": [
@@ -1984,7 +1744,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3234,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Dana invests $300 into the same mutual fund every month regardless of whether prices rise or fall. This disciplined approach is called:",
     "choices": [
@@ -1999,7 +1759,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3235,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A stock trades at $50 per share and earned $2.50 per share over the past year. Its price-to-earnings (P/E) ratio is:",
     "choices": [
@@ -2014,7 +1774,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3236,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company sells shares to the public for the very first time through a regulated offering. This event is known as a(n):",
     "choices": [
@@ -2029,7 +1789,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3237,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Nathan bought stock at $40 per share and sold it a year later at $52, collecting $1 in dividends along the way. What was his total return per share?",
     "choices": [
@@ -2044,7 +1804,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3238,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Municipal bonds are especially attractive to investors in high income tax brackets because their interest income is generally:",
     "choices": [
@@ -2057,24 +1817,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Interest paid on municipal bonds issued by state and local governments is generally exempt from federal income tax, and often state tax for in-state residents. This tax-exempt feature gives high-bracket investors a stronger after-tax return than comparable taxable bonds."
   },
   {
-    "id": 3239,
-    "clusterId": "finance",
-    "category": "Investments",
-    "difficulty": "medium",
-    "prompt": "Which investment carries the LEAST default risk?",
-    "choices": [
-      "Corporate junk bonds rated below investment grade",
-      "U.S. Treasury bills",
-      "High-yield corporate bond funds",
-      "Stock of a startup technology firm"
-    ],
-    "correctIndex": 1,
-    "explanation": "Treasury bills are backed by the full faith and credit of the U.S. government, making them the benchmark for minimal default risk."
-  },
-  {
     "id": 3240,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Moody’s, S&P Global, and Fitch are best known as organizations that:",
     "choices": [
@@ -2089,7 +1834,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3241,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A corporate bond rated BB by Standard & Poor's, falling below investment grade, is classified as a",
     "choices": [
@@ -2104,7 +1849,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3242,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A stock’s beta is 1.6. If the overall market rises 10 percent, this stock would historically be expected to:",
     "choices": [
@@ -2119,7 +1864,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3243,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A portfolio drifted to 85 percent stocks after a strong bull run versus a 60 percent target. Selling stocks to restore 60 percent is called:",
     "choices": [
@@ -2134,7 +1879,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3244,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "A young investor with decades until retirement should generally hold a MORE aggressive portfolio than a retiree because:",
     "choices": [
@@ -2149,7 +1894,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3245,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Under U.S. federal tax law, profits realized from selling a capital asset held for more than one year are generally taxed at",
     "choices": [
@@ -2164,7 +1909,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3246,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Before investing in a mutual fund, investors can review its objectives, fees, risks, and past performance in which document?",
     "choices": [
@@ -2179,7 +1924,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3247,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Placing an order to buy a stock only if it reaches $45 or less submits what type of order?",
     "choices": [
@@ -2194,7 +1939,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3248,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Risk Management",
     "difficulty": "hard",
     "prompt": "An investor sells borrowed shares of stock hoping to repurchase them at a lower price. If the stock's price surges unexpectedly, the investor faces",
     "choices": [
@@ -2209,7 +1954,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3249,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Buying securities partly with money borrowed from a brokerage is called buying on:",
     "choices": [
@@ -2224,7 +1969,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3250,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Inflation runs at 4 percent while a CD pays 3 percent annually. What is the investor’s approximate REAL return?",
     "choices": [
@@ -2239,7 +1984,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3251,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company earns $200,000 in net income on $2,000,000 of sales. Its net profit margin is:",
     "choices": [
@@ -2254,7 +1999,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3252,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A firm has net income of $80,000 and total assets of $400,000. Its return on assets (ROA) is:",
     "choices": [
@@ -2269,7 +2014,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3253,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Return on equity (ROE) is calculated as net income divided by:",
     "choices": [
@@ -2284,7 +2029,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3254,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A company has total liabilities of $300,000 and owner’s equity of $150,000. Its debt-to-equity ratio is:",
     "choices": [
@@ -2299,7 +2044,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3255,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "When evaluating a company's immediate liquidity, the quick ratio refines the current ratio by excluding which balance sheet item from its numerator?",
     "choices": [
@@ -2314,7 +2059,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3256,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company reports cost of goods sold of $480,000 and average inventory of $120,000. Its inventory turnover is:",
     "choices": [
@@ -2329,22 +2074,22 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3257,
     "clusterId": "finance",
-    "category": "Financial Statements",
-    "difficulty": "easy",
-    "prompt": "Working capital is defined as:",
+    "category": "Financial Analysis",
+    "difficulty": "medium",
+    "prompt": "A wholesaler has $45,000 in cash, $12,000 in inventory, $8,000 in equipment and $39,000 in current liabilities. It has no other assets. What is its working capital?",
     "choices": [
-      "Long-term debt minus equity",
-      "Revenue minus all expenses for the year",
-      "Total assets minus intangible assets",
-      "Current assets minus current liabilities"
+      "$6,000",
+      "$57,000",
+      "$26,000",
+      "$18,000"
     ],
     "correctIndex": 3,
-    "explanation": "Working capital measures short-term financial cushion: current assets minus current liabilities. Positive amounts suggest the firm can cover near-term obligations."
+    "explanation": "Cash and inventory total $57,000 in current assets. Subtract $39,000 in current liabilities. Equipment is a long-term asset."
   },
   {
     "id": 3258,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial-Information Management",
     "difficulty": "medium",
     "prompt": "A financial analyst expresses every line item on a company's income statement as a percentage of net sales. This technique is an example of",
     "choices": [
@@ -2359,7 +2104,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3259,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial-Information Management",
     "difficulty": "medium",
     "prompt": "Comparing this year’s sales to last year’s sales to spot growth trends is called:",
     "choices": [
@@ -2374,7 +2119,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3260,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Paying a cash dividend to shareholders affects the balance sheet by:",
     "choices": [
@@ -2389,7 +2134,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3261,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "For a corporation with both common and preferred stock outstanding, basic earnings per share (EPS) is calculated as",
     "choices": [
@@ -2404,7 +2149,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3262,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A company reports positive net income of $50,000 but its cash balance fell sharply during the year. The most plausible explanation is that:",
     "choices": [
@@ -2419,7 +2164,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3263,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "On a classified balance sheet, which pair correctly matches account to classification?",
     "choices": [
@@ -2434,7 +2179,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3264,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which item appears on the income statement but NOT on the balance sheet?",
     "choices": [
@@ -2460,21 +2205,6 @@ export const financeQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Mutual assent—demonstrated by a valid offer and an unequivocal acceptance—establishes the genuine meeting of the minds required to form a binding contract. Consideration, capacity, and legality are separate essential elements of enforceability."
-  },
-  {
-    "id": 3266,
-    "clusterId": "finance",
-    "category": "Business Law",
-    "difficulty": "medium",
-    "prompt": "A car dealer advertises a price, Tanya accepts, but the dealer then refuses to sell, claiming the ad was “just an invitation.” In general, a clear advertisement of specific terms may constitute:",
-    "choices": [
-      "An offer that acceptance can turn into a binding contract",
-      "An illegal bait-and-switch in every circumstance",
-      "A counteroffer requiring new negotiation",
-      "A revocation, ending any deal automatically"
-    ],
-    "correctIndex": 0,
-    "explanation": "Courts sometimes treat definite advertisements as offers; if accepted on exact terms, a binding contract can form, exposing the dealer to breach claims."
   },
   {
     "id": 3267,
@@ -2702,21 +2432,6 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Stagflation combines stagnation (weak growth, high joblessness) with inflation, posing a policy dilemma since fighting one worsens the other."
   },
   {
-    "id": 3282,
-    "clusterId": "finance",
-    "category": "Economics",
-    "difficulty": "easy",
-    "prompt": "The unemployment rate measures the percentage of the labor force that is:",
-    "choices": [
-      "Actively seeking work but without a job",
-      "Working in government positions",
-      "Not working at all, including retirees and young children",
-      "Employed part-time against their wishes only"
-    ],
-    "correctIndex": 0,
-    "explanation": "Only people in the labor force who are actively looking for work count as unemployed; retirees, students not seeking work, and discouraged dropouts are excluded."
-  },
-  {
     "id": 3283,
     "clusterId": "finance",
     "category": "Economics",
@@ -2809,7 +2524,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3289,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company prepays $12,000 for one year of rent on July 1. At December 31, what adjusting entry is needed?",
     "choices": [
@@ -2824,7 +2539,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3290,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Under the percentage of sales method, a firm estimates 2 percent of $400,000 in credit sales will be uncollectible. The adjusting entry debits:",
     "choices": [
@@ -2839,7 +2554,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3291,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A retailer’s merchandise inventory at cost is $90,000; its net sales are $150,000 and estimated gross profit rate is 40 percent. Using the gross profit method, estimated cost of goods sold is:",
     "choices": [
@@ -2854,22 +2569,22 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3292,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
-    "prompt": "Which account normally carries a DEBIT balance?",
+    "prompt": "A retailer records a cash sale and the related inventory cost. In addition to Cash, which account does the retailer debit under a perpetual inventory system?",
     "choices": [
-      "Sales Revenue",
-      "Owner’s Capital",
-      "Cost of Goods Sold",
-      "Unearned Service Revenue"
+      "Accounts receivable",
+      "Merchandise inventory",
+      "Cost of goods sold",
+      "Sales revenue"
     ],
     "correctIndex": 2,
-    "explanation": "Expenses like Cost of Goods Sold carry debit balances. Revenue, capital, and unearned revenue accounts normally carry credits."
+    "explanation": "The retailer debits the cost of goods sold and credits inventory as the goods leave the store. The cash entry records the selling price."
   },
   {
     "id": 3293,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "Disability insurance primarily protects against which financial risk?",
     "choices": [
@@ -2884,7 +2599,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3294,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A car loan of $20,000 at 6 percent APR for 5 years has a monthly payment near $387. Roughly how much total interest will be paid over the loan’s life?",
     "choices": [
@@ -2899,7 +2614,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3295,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which expense is typically the LARGEST category in most household budgets?",
     "choices": [
@@ -2914,7 +2629,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3296,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An adjustable-rate mortgage (ARM) with “5/1” terms means:",
     "choices": [
@@ -2929,7 +2644,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3297,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A savings account advertises a 2 percent nominal annual interest rate (APR), compounded monthly. Which statement accurately describes the account's effective annual yield (APY)?",
     "choices": [
@@ -2944,7 +2659,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3298,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Mobile check deposit through a banking app works by:",
     "choices": [
@@ -2959,7 +2674,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3299,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An investor purchases a newly issued 5 percent coupon bond at par value and plans to hold it until maturity. If market interest rates subsequently rise to 7 percent, the investor will",
     "choices": [
@@ -2974,7 +2689,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3300,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "In personal and corporate investing, a capital gain is best defined as the",
     "choices": [
@@ -2989,7 +2704,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3301,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company’s gross profit is $90,000 on net sales of $300,000. Its gross margin percentage is:",
     "choices": [
@@ -3004,7 +2719,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3302,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Two companies report identical net income. Company A’s income includes a large one-time gain on land sales; Company B’s comes entirely from operations. Which analytical conclusion is most defensible?",
     "choices": [
@@ -3019,7 +2734,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3303,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "The statement of owner’s equity primarily explains changes in a business’s:",
     "choices": [
@@ -3034,7 +2749,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3304,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A firm’s current ratio is 3.0 while its quick ratio is only 0.8. What does this gap most likely indicate?",
     "choices": [
@@ -3049,7 +2764,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3305,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which activity section of the statement of cash flows would include the purchase of a new delivery truck?",
     "choices": [
@@ -3064,7 +2779,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3306,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An investor wants predictable, regular income from her portfolio. Which investment best matches this objective?",
     "choices": [
@@ -3079,7 +2794,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3307,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "An investor holds bonds maturing in 1, 3, 5, 7, and 10 years, reinvesting each as it matures into the longest rung. This strategy is called:",
     "choices": [
@@ -3094,7 +2809,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3308,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Why might an investor choose preferred stock over common stock?",
     "choices": [
@@ -3107,39 +2822,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Preferred stock behaves like a hybrid: fixed dividends paid before common dividends, but typically without voting rights and with limited growth upside."
   },
   {
-    "id": 3309,
-    "clusterId": "finance",
-    "category": "Investments",
-    "difficulty": "easy",
-    "prompt": "A stock dividend yield of 4 percent means:",
-    "choices": [
-      "Shareholders receive 4 additional shares yearly",
-      "The company keeps 4 percent of sales as profit",
-      "The stock rose 4 percent in market price this year",
-      "Annual dividends equal about 4 percent of the current share price"
-    ],
-    "correctIndex": 3,
-    "explanation": "Dividend yield = annual dividends per share ÷ price per share, expressing cash return relative to what you pay for the stock."
-  },
-  {
-    "id": 3310,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "medium",
-    "prompt": "A secured credit card requires the user to:",
-    "choices": [
-      "Provide a cash deposit that serves as collateral for the credit line",
-      "Have a FICO score above 780",
-      "Pay off the balance through payroll deduction only",
-      "Maintain a minimum stock portfolio at the issuing bank"
-    ],
-    "correctIndex": 0,
-    "explanation": "Secured cards hold a refundable deposit (often equal to the limit), letting people with poor or no credit build history with minimal issuer risk."
-  },
-  {
     "id": 3311,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Debt snowball and debt avalanche are structured payoff strategies. How do they primarily differ?",
     "choices": [
@@ -3154,7 +2839,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3312,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A money market deposit account differs from a money market MUTUAL FUND because the deposit account:",
     "choices": [
@@ -3169,7 +2854,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3313,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "Which insurance principle explains why spreading many policyholders’ premiums covers the rare large losses of a few?",
     "choices": [
@@ -3184,7 +2869,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3314,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "At age 30, Riley can invest a lump sum. Using the Rule of 72 at an 8 percent average return, roughly how many doublings occur by age 66?",
     "choices": [
@@ -3199,7 +2884,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3315,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "What does an employer-sponsored flexible spending account (FSA) allow participating employees to do?",
     "choices": [
@@ -3214,7 +2899,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3316,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A firm uses straight-line depreciation. Equipment costing $50,000 has a $5,000 salvage value and a 9-year life. What is its book value after 5 full years of use?",
     "choices": [
@@ -3229,7 +2914,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3317,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company borrows $20,000 from a bank, signing a one-year note. What is the immediate effect on the accounting equation?",
     "choices": [
@@ -3244,7 +2929,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3318,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A merchandiser’s beginning inventory is $40,000, purchases total $130,000, purchase returns are $10,000, freight-in is $5,000, and ending inventory is $35,000. What is cost of goods sold?",
     "choices": [
@@ -3259,7 +2944,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3319,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Which of these errors will cause a trial balance to be out of balance?",
     "choices": [
@@ -3317,24 +3002,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Individuals who want to work but have stopped actively searching for employment are classified as discouraged workers and excluded from the official labor force. Because they are not counted in the U-3 unemployment rate, discouraged workers can cause the measured unemployment rate to appear lower."
   },
   {
-    "id": 3323,
-    "clusterId": "finance",
-    "category": "Personal Finance",
-    "difficulty": "medium",
-    "prompt": "Which financial product best balances immediate liquidity, modest interest growth, and principal safety for a household emergency fund?",
-    "choices": [
-      "Deferred annuities with multiyear surrender fees",
-      "High-yield savings or money market accounts",
-      "Long-term, ten-year certificates of deposit",
-      "Aggressive equity mutual fund investments"
-    ],
-    "correctIndex": 1,
-    "explanation": "High-yield savings and money market accounts provide immediate liquidity without early-withdrawal penalties while earning modest interest and protecting principal through FDIC or SIPC coverage. Long-term CDs and deferred annuities restrict liquidity, and equity mutual funds expose emergency cash to market volatility."
-  },
-  {
     "id": 3324,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Card A charges 18% APR with no annual fee, while Card B charges 14% APR with a $95 annual fee. Which cardholder benefits most from choosing Card B?",
     "choices": [
@@ -3347,24 +3017,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Because the 4-percentage-point lower APR saves more than the $95 annual fee once average revolving balances exceed $2,375, a borrower carrying a large revolving balance saves money with Card B. Cardholders who pay in full monthly or spend very little avoid interest altogether and benefit more from Card A's zero annual fee."
   },
   {
-    "id": 3325,
-    "clusterId": "finance",
-    "category": "Investments",
-    "difficulty": "medium",
-    "prompt": "An employee’s company matches 401(k) contributions dollar-for-dollar up to 4% of salary. Which contribution strategy best captures this employer benefit?",
-    "choices": [
-      "Contribute 2% and place remaining savings in CDs",
-      "Contribute only to an IRA instead of workplace plans",
-      "Fund a taxable brokerage account before the 401(k)",
-      "Contribute at least 4% to capture the full match"
-    ],
-    "correctIndex": 3,
-    "explanation": "Contributing at least 4% captures the full employer match, which provides an immediate, guaranteed 100% return on those matched dollars. Funding CDs, taxable brokerage accounts, or unmatched accounts before capturing the full employer match leaves free compensation behind."
-  },
-  {
     "id": 3326,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Under U.S. GAAP, interest paid on a corporate bank loan is classified in which section of the statement of cash flows?",
     "choices": [
@@ -3379,7 +3034,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3327,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "On an income statement, how does a merchandising business calculate net sales?",
     "choices": [
@@ -3394,7 +3049,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3328,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which adjusting entry applies to a situation where services were performed but not yet billed or recorded?",
     "choices": [
@@ -3439,7 +3094,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3331,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "When building a personal monthly budget, which expense is classified as a want rather than a need?",
     "choices": [
@@ -3454,7 +3109,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3332,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Two friends each save $200 monthly. Ava saves in an account earning 6 percent APY; Ben keeps cash in a shoebox. After 10 years, the biggest driver of their wealth gap is:",
     "choices": [
@@ -3469,7 +3124,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3333,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "In commercial and personal banking, how is an Automated Clearing House (ACH) transfer best described?",
     "choices": [
@@ -3482,24 +3137,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "The Automated Clearing House (ACH) is an electronic network that processes batches of bank-to-bank transfers, such as direct deposit payroll and recurring bill payments. Unlike real-time wires or blockchain settlements, ACH transactions settle in scheduled batches between financial institutions."
   },
   {
-    "id": 3334,
-    "clusterId": "finance",
-    "category": "Investments",
-    "difficulty": "hard",
-    "prompt": "A retiree needs predictable income and capital preservation; a 25-year-old seeks maximum long-term growth. Which allocation pairing fits them respectively?",
-    "choices": [
-      "Retiree: bond-heavy with dividend stocks; young investor: equity-heavy index funds",
-      "Retiree: aggressive tech stock concentration; young investor: Treasury-only ladder",
-      "Both should hold 90 percent equities regardless of age",
-      "Both should hold only money market funds until markets stabilize"
-    ],
-    "correctIndex": 0,
-    "explanation": "Allocation should match time horizon and income needs: retirees prioritize stability and income; young investors can tolerate volatility for compounding growth."
-  },
-  {
     "id": 3335,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial-Information Management",
     "difficulty": "hard",
     "prompt": "Company X has net income of $120,000, interest expense of $30,000, and taxes of $40,000. Its times-interest-earned (interest coverage) ratio is:",
     "choices": [
@@ -3514,7 +3154,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3336,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A business’s bank statement shows $9,800 while its book balance is $9,700. Deposits in transit total $450, outstanding checks total $600, and the bank charged a $50 service fee not yet recorded by the company. What is the true adjusted cash balance?",
     "choices": [
@@ -3529,7 +3169,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3337,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which factor most directly determines how much interest a borrower pays over the life of a fixed-rate loan?",
     "choices": [
@@ -3544,7 +3184,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3338,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "A checking account pays 0.05 percent APY while inflation runs 3 percent annually. Keeping large idle balances there means:",
     "choices": [
@@ -3559,7 +3199,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3339,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "How is a publicly traded corporation’s market capitalization calculated?",
     "choices": [
@@ -3574,7 +3214,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3340,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Repayment of a long-term loan’s principal appears in which cash flow section?",
     "choices": [
@@ -3604,7 +3244,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3342,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "How does recording depreciation expense differ from recording most other operating expenses?",
     "choices": [
@@ -3617,24 +3257,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Depreciation is a noncash expense that systematically allocates the historical cost of a long-term tangible asset over its useful life. Unlike utilities or wages, recording depreciation reduces net income and asset book value without a current-period cash outflow."
   },
   {
-    "id": 3343,
-    "clusterId": "finance",
-    "category": "Business Law",
-    "difficulty": "medium",
-    "prompt": "Under usury laws, lenders may not:",
-    "choices": [
-      "Require collateral on loans above $10,000",
-      "Charge interest rates exceeding statutory maximums",
-      "Report borrower payment history to credit bureaus",
-      "Lend money to any business borrower"
-    ],
-    "correctIndex": 1,
-    "explanation": "Usury laws cap allowable interest rates by state; rates beyond the cap can make loans unenforceable or trigger penalties."
-  },
-  {
     "id": 3344,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which sequence reflects the commonly recommended priority order for personal financial goals?",
     "choices": [
@@ -3647,24 +3272,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Standard advice: starter savings first, then eliminate high-interest debt (guaranteed “return”), then complete the emergency fund, then long-term investing."
   },
   {
-    "id": 3345,
-    "clusterId": "finance",
-    "category": "Banking & Credit",
-    "difficulty": "hard",
-    "prompt": "Cardholders who carry balances should compare cards primarily using APR, while transactors who pay in full should prioritize:",
-    "choices": [
-      "Cash advance limits above all else",
-      "APR alone, since all other terms are irrelevant",
-      "The card’s artwork design and metal weight",
-      "Rewards, grace periods, and absence of annual fees"
-    ],
-    "correctIndex": 3,
-    "explanation": "Full-balance payers dodge interest entirely via grace periods, so rewards value and fee structure matter most; APR mainly matters to revolvers."
-  },
-  {
     "id": 3346,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Under which market condition is reinvestment risk greatest for a fixed-income bondholder?",
     "choices": [
@@ -3679,7 +3289,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3347,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial-Information Management",
     "difficulty": "easy",
     "prompt": "Which users rely MOST directly on audited financial statements to decide whether to extend trade credit?",
     "choices": [
@@ -3694,7 +3304,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3348,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "During a period of sustained price inflation, switching from FIFO to LIFO inventory accounting will most likely:",
     "choices": [
@@ -3739,7 +3349,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3351,
     "clusterId": "finance",
-    "category": "Personal Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which document directs how your assets pass at death and names an executor?",
     "choices": [
@@ -3754,7 +3364,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3352,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "When a customer links a savings account to a checking account for overdraft protection, how are checking shortfalls handled?",
     "choices": [
@@ -3769,7 +3379,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3353,
     "clusterId": "finance",
-    "category": "Investments",
+    "category": "Financial-Information Management",
     "difficulty": "hard",
     "prompt": "An index fund returned 10 percent while its benchmark returned 10.2 percent. The gap most plausibly reflects:",
     "choices": [
@@ -3784,7 +3394,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3354,
     "clusterId": "finance",
-    "category": "Financial Statements",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A retailer's inventory turnover falls from 6.0 to 3.5 while sales stay flat. What is management's primary financial concern?",
     "choices": [
@@ -3799,7 +3409,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3355,
     "clusterId": "finance",
-    "category": "Accounting",
+    "category": "Financial-Information Management",
     "difficulty": "medium",
     "prompt": "A $200 petty cash fund now contains $30 in cash and $170 in receipts for office expenses. Which debit should the bookkeeper record to replenish the fund?",
     "choices": [
@@ -3842,24 +3452,9 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "A judgment creditor may enforce collection through court-ordered remedies such as wage garnishment or a judgment lien on real property. Collection remains subject to statutory exemption limits and proper legal process rather than unilateral seizure."
   },
   {
-    "id": 3358,
-    "clusterId": "finance",
-    "category": "Personal Finance",
-    "difficulty": "hard",
-    "prompt": "Lea can buy a $25,000 car with cash or finance it at 3% APR while her investments earn 7% annually. Ignoring risk and taxes, which choice maximizes her net wealth?",
-    "choices": [
-      "Finance the car to keep funds earning 7%",
-      "Pay cash to avoid paying 3% loan interest",
-      "Split the purchase to cut borrowing costs evenly",
-      "Lease the vehicle to reduce monthly cash outlays"
-    ],
-    "correctIndex": 0,
-    "explanation": "Because Lea's investments earn 7% while the auto loan costs 3% APR, keeping her funds invested yields a net 4-percentage-point advantage. Paying cash saves the 3% interest expense but incurs a higher opportunity cost from foregone investment returns."
-  },
-  {
     "id": 3359,
     "clusterId": "finance",
-    "category": "Banking & Credit",
+    "category": "Financial-Information Management",
     "difficulty": "medium",
     "prompt": "Why do mortgage and auto lenders evaluate a borrower's debt-to-income (DTI) ratio alongside a credit score?",
     "choices": [
@@ -3890,31 +3485,31 @@ export const financeQuestions: PracticeQuestion[] = [
     "id": 3501,
     "clusterId": "finance",
     "category": "Emotional Intelligence",
-    "difficulty": "medium",
-    "prompt": "During quarterly budget allocations, a corporate treasury manager and a risk analyst disagree on how much liquidity reserve to hold for foreign exchange volatility. Rather than splitting the difference, both spend an afternoon analyzing cash-flow models to design a tiered hedging structure that satisfies both departments' targets. Which conflict resolution style are they demonstrating?",
+    "difficulty": "easy",
+    "prompt": "A new teller wants to learn a different way to balance a drawer. A coworker prefers the usual method. Since either works equally well, the coworker agrees to use the teller’s method. Which conflict style did the coworker use?",
     "choices": [
-      "Competing to defend analytical rigor",
-      "Accommodating to preserve team harmony",
-      "Compromising to reach a quick midpoint",
-      "Collaborating to achieve mutual goals"
+      "Accommodating",
+      "Avoiding",
+      "Competing",
+      "Compromising"
     ],
-    "correctIndex": 3,
-    "explanation": "Collaborating involves working jointly to examine underlying needs and craft an integrative solution that fully satisfies both parties' objectives, rather than splitting the difference (compromising) or yielding one's position (accommodating)."
+    "correctIndex": 0,
+    "explanation": "The coworker willingly yielded a preference. A compromise would require concessions from both people."
   },
   {
     "id": 3502,
     "clusterId": "finance",
     "category": "Emotional Intelligence",
     "difficulty": "hard",
-    "prompt": "Before entering fee negotiations with a prospective institutional pension client, an asset management director calculates the firm's minimum acceptable basis-point fee based on the profitability of deploying those analysts to other pending mandates. In negotiation strategy, what is the director establishing?",
+    "prompt": "Before meeting a client, a consultant decides to decline any offer below $850 because another project would pay that amount. What does the $850 represent in these negotiations?",
     "choices": [
-      "A reservation point grounded in an alternative",
-      "An opening anchor designed to frame the talks",
-      "A concession schedule tied to tiered services",
-      "A distributive ceiling based on market norms"
+      "Target price",
+      "Opening offer",
+      "Concession interval",
+      "Reservation point"
     ],
-    "correctIndex": 0,
-    "explanation": "Calculating the walk-away threshold based on the value of the next best alternative (BATNA—deploying analysts to other pending mandates) establishes the firm's reservation point before negotiations begin."
+    "correctIndex": 3,
+    "explanation": "The reservation point is the least favorable deal the consultant will accept. The other project provides the basis for setting that limit."
   },
   {
     "id": 3503,
@@ -4052,21 +3647,6 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "The Chartered Financial Analyst (CFA) designation centers on investment analysis, equity valuation, and institutional portfolio management, whereas CPA focuses on public accounting/auditing, CFP on personal wealth planning, and CMA on internal corporate accounting."
   },
   {
-    "id": 3512,
-    "clusterId": "finance",
-    "category": "Professional Development",
-    "difficulty": "hard",
-    "prompt": "A graduate plans to work as an investment adviser representative. Which exam specifically tests the laws and practices of investment advising?",
-    "choices": [
-      "Series 6",
-      "Series 24",
-      "Series 65",
-      "Series 7"
-    ],
-    "correctIndex": 2,
-    "explanation": "Series 65 is the Uniform Investment Adviser Law Examination. Passing it can satisfy an exam requirement for state registration. The state still has to approve the registration."
-  },
-  {
     "id": 3513,
     "clusterId": "finance",
     "category": "Professional Development",
@@ -4116,90 +3696,90 @@ export const financeQuestions: PracticeQuestion[] = [
     "clusterId": "finance",
     "category": "Professional Development",
     "difficulty": "medium",
-    "prompt": "While completing annual performance reviews, a bank branch manager gives a teller top ratings across communication, compliance, and cross-selling solely because the teller consistently arrives early and keeps a neat workstation. Which evaluation bias is affecting the review?",
+    "prompt": "A supervisor gives a teller excellent marks for accuracy and sales based entirely on the teller’s punctuality. Which rating error occurred?",
     "choices": [
-      "Recency bias toward late-year events",
-      "Central tendency avoiding extremes",
-      "Halo effect from one positive trait",
-      "Contrast bias comparing staff peers"
+      "Halo effect",
+      "Central tendency",
+      "Recency bias",
+      "Contrast effect"
     ],
-    "correctIndex": 2,
-    "explanation": "The halo effect occurs when a single positive characteristic (punctuality and neatness) improperly skews an evaluator's ratings across unrelated performance competencies such as communication and compliance."
+    "correctIndex": 0,
+    "explanation": "The supervisor let one favorable trait influence ratings for unrelated skills. Recency bias would give excessive weight to the latest events."
   },
   {
     "id": 3517,
     "clusterId": "finance",
     "category": "Professional Development",
     "difficulty": "medium",
-    "prompt": "At 9:00 a.m., a corporate financial analyst faces four tasks: fixing a minor formatting glitch in an internal archive, reviewing next quarter's capital-expenditure model due in two weeks, answering an unscheduled sales call, and verifying a wire transfer due at 10:00 a.m. Using the Eisenhower Matrix, which task belongs in the 'Important, Not Urgent' quadrant?",
+    "prompt": "An analyst has several tasks at 9 a.m. Which one is important but does not require immediate attention?",
     "choices": [
-      "Answering the unscheduled inbound sales inquiry",
-      "Verifying the wire transfer due at 10:00 a.m.",
-      "Fixing the minor formatting glitch in the archive",
-      "Reviewing next quarter's capital-expenditure model"
+      "Correct a past meeting’s seating chart",
+      "Verify a large transfer due in fifteen minutes",
+      "Review a major expansion proposal due next week",
+      "Respond to a routine call forwarded by mistake"
     ],
-    "correctIndex": 3,
-    "explanation": "Quadrant II (Important, Not Urgent) holds high-impact strategic work with a future deadline—reviewing next quarter's capital-expenditure model. The 10:00 a.m. wire is Urgent and Important (Q1), the unscheduled call is Urgent but Not Important (Q3), and the archive formatting glitch is Neither Urgent nor Important (Q4)."
+    "correctIndex": 2,
+    "explanation": "The expansion decision has significant consequences and time for planned work. The transfer has both high stakes and a near deadline."
   },
   {
     "id": 3518,
     "clusterId": "finance",
-    "category": "Professional Development",
-    "difficulty": "hard",
-    "prompt": "A financial advisor leaves a national brokerage firm to join an independent registered investment advisor. Before her departure date, she considers exporting a spreadsheet of client Social Security numbers and account balances onto a personal drive to speed up onboarding. Under standard privacy regulations and employment ethics, why is this prohibited?",
+    "category": "Information Management",
+    "difficulty": "easy",
+    "prompt": "A departing advisor copies confidential client records to a personal drive to use at another firm. Which obligation is most directly at issue?",
     "choices": [
-      "It violates data-privacy laws and firm confidentiality",
-      "It voids existing FDIC deposit coverage on cash balances",
-      "It forces clients to file duplicate annual tax returns",
-      "It requires immediate FINRA arbitration prior to resigning"
+      "Protecting client information",
+      "Documenting investment performance",
+      "Reconciling account balances",
+      "Maintaining accurate valuations"
     ],
     "correctIndex": 0,
-    "explanation": "Nonpublic personal information such as Social Security numbers and account balances is strictly protected under federal financial privacy rules (e.g., Gramm-Leach-Bliley Act / SEC Regulation S-P) and employment confidentiality obligations, prohibiting unauthorized copying or removal."
+    "explanation": "Client records belong in authorized systems. A change of employer does not give the advisor permission to transfer private information."
   },
   {
     "id": 3519,
     "clusterId": "finance",
     "category": "Professional Development",
-    "difficulty": "medium",
-    "prompt": "Mid-career insurance underwriters often join industry associations and complete annual continuing-education coursework on emerging cyber-risk modeling. What is the primary professional development benefit of maintaining these activities?",
+    "difficulty": "easy",
+    "prompt": "A professional association changes its reporting standards. Which activity would best help an analyst apply the changes to current assignments?",
     "choices": [
-      "Guaranteeing automatic promotion to senior executive roles",
-      "Preserving technical relevance as industry standards evolve",
-      "Transferring underwriting liability to external trade groups",
-      "Eliminating the need for periodic state licensing renewals"
+      "Update the list of references on a résumé",
+      "Compare job openings at competing firms",
+      "Attend a workshop on the revised standards",
+      "Read a profile of the association’s new chair"
     ],
-    "correctIndex": 1,
-    "explanation": "Continuing education and active participation in professional associations help finance and insurance practitioners stay current with emerging risk models, tools, and regulations, maintaining long-term professional competence."
+    "correctIndex": 2,
+    "explanation": "A workshop on the revisions can show how to apply them in practice. The other activities serve different career goals."
   },
   {
     "id": 3520,
     "clusterId": "finance",
     "category": "Professional Development",
-    "difficulty": "hard",
-    "prompt": "During a talent-review cycle, a managing director actively recommends a high-performing treasury analyst for a visible cross-border debt-issuance team and vouches for her readiness in executive meetings. Unlike traditional mentoring, what career-development role is the director performing?",
+    "difficulty": "medium",
+    "prompt": "A director recommends an analyst for a high-profile assignment and speaks on the analyst’s behalf at a staffing meeting. What role is the director playing?",
     "choices": [
-      "Performance auditing tied to compliance goals",
-      "Career coaching focused on technical skill gaps",
-      "Sponsorship leveraging senior-level advocacy",
-      "Peer networking aimed at lateral job transfers"
+      "Sponsor",
+      "Mediator",
+      "Instructor",
+      "Recruiter"
     ],
-    "correctIndex": 2,
-    "explanation": "Unlike mentoring or coaching, which focus on private advice and skill development, sponsorship involves a senior leader actively using organizational influence and credibility to advocate for a protégé's advancement and high-visibility opportunities."
+    "correctIndex": 0,
+    "explanation": "A sponsor uses influence to advocate for another person’s advancement. Giving advice privately would be a mentoring activity."
   },
   {
     "id": 3521,
     "clusterId": "finance",
     "category": "Customer Relations",
     "difficulty": "medium",
-    "prompt": "A regional credit union implements a customer relationship management (CRM) system to unify data from its teller counters, mortgage division, and mobile app. What is the primary strategic benefit of integrating these client touchpoints?",
+    "prompt": "A member reports an error through a credit union’s app and then calls a branch. Which result best demonstrates that the credit union has integrated its service channels?",
     "choices": [
-      "Guaranteeing higher net interest margins on auto loans",
-      "Automating underwriting decisions for commercial lines",
-      "Eliminating the need for branch-level compliance audits",
-      "Delivering consistent service across all banking channels"
+      "The branch offers the same lobby hours each day",
+      "The app displays the branch’s telephone number",
+      "The teller gives the member a new reference number",
+      "The teller sees the open case and continues it"
     ],
     "correctIndex": 3,
-    "explanation": "Integrating customer relationship management (CRM) data across branches, lending divisions, and digital platforms gives staff a unified view of each client so they can deliver consistent, personalized service across every channel. CRM integration does not eliminate compliance audits, guarantee loan margins, or automatically underwrite commercial credit."
+    "explanation": "Shared case details let the teller continue the existing request without making the member repeat the problem."
   },
   {
     "id": 3522,
@@ -4262,36 +3842,6 @@ export const financeQuestions: PracticeQuestion[] = [
     "explanation": "Internal colleagues are internal customers whose ability to serve external clients depends on timely, accurate support from finance and operations teams. Treating internal stakeholders with high responsiveness improves workflow accuracy and ultimately strengthens external client service."
   },
   {
-    "id": 3526,
-    "clusterId": "finance",
-    "category": "Customer Relations",
-    "difficulty": "hard",
-    "prompt": "A mid-sized brokerage tracks net promoter score (NPS), average handle time (AHT), and client retention rate. Which limitation should management recognize when relying heavily on AHT to evaluate client service representatives?",
-    "choices": [
-      "Focusing on speed can discourage thorough resolution of complex issues",
-      "Tracking AHT prevents the firm from calculating annual client retention",
-      "Lower AHT always produces higher cross-selling revenue per household",
-      "Higher AHT automatically proves representatives lack product knowledge"
-    ],
-    "correctIndex": 0,
-    "explanation": "Overemphasizing average handle time (AHT) incentivizes representatives to rush calls, which can leave complex financial inquiries unresolved, create repeat calls, and reduce client satisfaction and retention."
-  },
-  {
-    "id": 3527,
-    "clusterId": "finance",
-    "category": "Customer Relations",
-    "difficulty": "medium",
-    "prompt": "After resolving a small-business owner's merchant-processing billing error, a banking relationship manager notices the client frequently carries idle cash in a non-interest-bearing checking account. When is it most appropriate to introduce a commercial sweep account?",
-    "choices": [
-      "Before investigating the error so the client focuses on potential earnings",
-      "After confirming the billing issue is resolved to the client's satisfaction",
-      "Only after receiving a completed survey thirty business days after the call",
-      "Immediately during the complaint call to distract from the billing mistake"
-    ],
-    "correctIndex": 1,
-    "explanation": "Suggestive or consultative selling is ethical and effective only after the client's primary problem has been resolved and trust is restored. Pitching a new product before or instead of fixing an error undermines credibility, while waiting a rigid 30 business days delays helpful cash-management advice unnecessarily."
-  },
-  {
     "id": 3528,
     "clusterId": "finance",
     "category": "Customer Relations",
@@ -4325,16 +3875,16 @@ export const financeQuestions: PracticeQuestion[] = [
     "id": 3530,
     "clusterId": "finance",
     "category": "Communications",
-    "difficulty": "hard",
-    "prompt": "A corporate treasurer must present a complex interest-rate swap proposal to a board of directors whose members primarily have marketing and operations backgrounds. Which approach best ensures effective communication?",
+    "difficulty": "medium",
+    "prompt": "A treasurer wants to show directors how a proposed agreement could make monthly payments more predictable. Which visual would best support that point?",
     "choices": [
-      "Connecting swap mechanics to predictable cash flows through clear visuals",
-      "Focusing exclusively on historical LIBOR transition timelines in detail",
-      "Distributing raw derivatives pricing models prior to the board meeting",
-      "Using technical treasury terminology to demonstrate financial expertise"
+      "A table listing dates of the original loan negotiations",
+      "A chart comparing annual revenue across divisions",
+      "A diagram of reporting relationships in the treasury office",
+      "A chart comparing payments with and without the agreement"
     ],
-    "correctIndex": 0,
-    "explanation": "Effective financial communication adapts technical content to the audience's background. Translating swap mechanics into clear business outcomes—such as predictable cash flows—supported by visual aids makes the proposal accessible to non-finance directors."
+    "correctIndex": 3,
+    "explanation": "A side-by-side comparison shows how payments change over time under each alternative. Annual revenue does not show monthly payment variability."
   },
   {
     "id": 3531,
@@ -4444,7 +3994,7 @@ export const financeQuestions: PracticeQuestion[] = [
   {
     "id": 3538,
     "clusterId": "finance",
-    "category": "Risk Management",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "To prevent unauthorized wire disbursements, a corporate treasury department requires one employee to initiate payments and a second officer to verify and release them. Which internal control principle does this policy enforce?",
     "choices": [
@@ -4515,5 +4065,575 @@ export const financeQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 0,
     "explanation": "Off-site real-time data replication and regular failover testing are core components of business continuity and disaster recovery planning, ensuring critical banking operations can continue or resume rapidly after a disruption."
+  },
+  {
+    "id": 3601,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "medium",
+    "prompt": "An analyst sorts a spreadsheet of customer accounts by balance. Afterward, several names appear beside the wrong balances. What most likely happened?",
+    "choices": [
+      "The analyst applied a filter to the account list",
+      "The analyst sorted just the balance column",
+      "The analyst sorted balances in descending order",
+      "The analyst froze the row of column headings"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sorting one column independently breaks the connection between fields in each row. Sorting the entire table preserves those connections."
+  },
+  {
+    "id": 3602,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "easy",
+    "prompt": "A credit union wants each member to appear only once in a report, even if the member has several accounts. Which field should identify duplicate members?",
+    "choices": [
+      "Account number",
+      "Member number",
+      "Postal code",
+      "Last name"
+    ],
+    "correctIndex": 1,
+    "explanation": "One member number links all accounts held by that member. Account numbers differ, and names and postal codes may be shared."
+  },
+  {
+    "id": 3603,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "hard",
+    "prompt": "An analyst combines a table containing one row per loan with a table containing one row per payment. Total original loan balances triple. What should the analyst check first?",
+    "choices": [
+      "Whether the report displays amounts in whole dollars",
+      "Whether the payment dates appear in chronological order",
+      "Whether the loan numbers include leading zeros",
+      "Whether each payment repeats the original loan balance"
+    ],
+    "correctIndex": 3,
+    "explanation": "A loan with three payments can appear three times after the join. Total the balances once per loan before combining the results."
+  },
+  {
+    "id": 3604,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "medium",
+    "prompt": "An analyst copies the formula =B4*$F$2 down one row. B4 contains sales and F2 contains the commission rate. Which formula appears in the next row?",
+    "choices": [
+      "=B4*$F$2",
+      "=B4*$F$3",
+      "=B5*$F$2",
+      "=B5*$F$3"
+    ],
+    "correctIndex": 2,
+    "explanation": "The relative reference shifts to B5. The dollar signs lock both the column and row of the rate in F2."
+  },
+  {
+    "id": 3605,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "medium",
+    "prompt": "A manager needs a report listing only invoices more than 30 days overdue with an unpaid balance. Which condition should the report use?",
+    "choices": [
+      "Days overdue ≥ 30 OR balance = 0",
+      "Days overdue > 30 AND balance > 0",
+      "Days overdue ≥ 30 AND balance ≥ 0",
+      "Days overdue > 30 OR balance > 0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both tests must be true. An OR condition also includes unpaid invoices that have just come due, and exactly 30 days fails the first test."
+  },
+  {
+    "id": 3606,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "easy",
+    "prompt": "One branch enters dates as day/month/year and another uses month/day/year. What would best prevent ambiguous entries when the branches share records?",
+    "choices": [
+      "Arrange all entries by the month of receipt",
+      "Increase the width of the date column",
+      "Use a date picker with a common storage format",
+      "Require a supervisor to initial each entry"
+    ],
+    "correctIndex": 2,
+    "explanation": "A shared input standard removes ambiguity at the source. Sorting cannot reliably repair a date the system has already misread."
+  },
+  {
+    "id": 3607,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "medium",
+    "prompt": "A controller wants to see who changed a vendor’s mailing address and when. Which record should the controller request?",
+    "choices": [
+      "The vendor file’s audit trail",
+      "The current vendor directory",
+      "The monthly disbursement total",
+      "The purchase order register"
+    ],
+    "correctIndex": 0,
+    "explanation": "An audit trail links each edit to a user and a time. The directory shows the current value but may omit earlier versions."
+  },
+  {
+    "id": 3608,
+    "clusterId": "finance",
+    "category": "Entrepreneurship",
+    "difficulty": "medium",
+    "prompt": "A bookkeeper thinks local contractors would pay for help tracking unpaid invoices. Which result offers the strongest evidence of demand before the bookkeeper leases office space?",
+    "choices": [
+      "Eight contractors agree to a follow-up call",
+      "Ten contractors describe late payments",
+      "Twelve contractors request a price list",
+      "Five contractors pay for a month-long trial"
+    ],
+    "correctIndex": 3,
+    "explanation": "A paid trial tests willingness to buy at an actual price. Complaints and inquiries establish interest without establishing sales."
+  },
+  {
+    "id": 3609,
+    "clusterId": "finance",
+    "category": "Entrepreneurship",
+    "difficulty": "easy",
+    "prompt": "A credit analyst leaves a bank to start a service that verifies invoices for small suppliers. Which risk does the analyst now bear as the owner?",
+    "choices": [
+      "Revenue may fall short of operating costs",
+      "A supervisor may revise sales quotas",
+      "The bank may change its promotion criteria",
+      "A department head may rotate assignments"
+    ],
+    "correctIndex": 0,
+    "explanation": "An owner bears the venture’s operating shortfall. The other decisions belong to the analyst’s former employer."
+  },
+  {
+    "id": 3610,
+    "clusterId": "finance",
+    "category": "Human Resources Management",
+    "difficulty": "medium",
+    "prompt": "A bank needs employees who can resolve account discrepancies. Which selection method would provide the most direct evidence of that ability?",
+    "choices": [
+      "A reconciliation exercise with fictional records",
+      "A reference check confirming dates of employment",
+      "An interview about long-term career goals",
+      "A questionnaire on preferred work schedules"
+    ],
+    "correctIndex": 0,
+    "explanation": "A work sample asks applicants to perform the task the bank needs. A reference confirming dates establishes experience but does not show how accurately someone works."
+  },
+  {
+    "id": 3611,
+    "clusterId": "finance",
+    "category": "Human Resources Management",
+    "difficulty": "easy",
+    "prompt": "A credit union assigns a veteran teller to demonstrate closing procedures and observe a new teller performing them. Which training method is this?",
+    "choices": [
+      "On-the-job instruction",
+      "A case discussion",
+      "Job rotation",
+      "Classroom orientation"
+    ],
+    "correctIndex": 0,
+    "explanation": "The new employee practices an actual duty with coaching at the workstation. Rotation would involve moving among different assignments."
+  },
+  {
+    "id": 3612,
+    "clusterId": "finance",
+    "category": "Marketing",
+    "difficulty": "easy",
+    "prompt": "A bank learns that food truck operators need to deposit receipts after branch hours. It adds a night deposit service. Which approach guided the decision?",
+    "choices": [
+      "Marketing concept",
+      "Cost leadership",
+      "Production orientation",
+      "Selling orientation"
+    ],
+    "correctIndex": 0,
+    "explanation": "The bank began with a customer need and adapted the service to meet it. A selling orientation would focus on persuading customers to use an existing service."
+  },
+  {
+    "id": 3613,
+    "clusterId": "finance",
+    "category": "Marketing",
+    "difficulty": "medium",
+    "prompt": "A payroll firm designs one service for restaurants with tipped employees and another for manufacturers with shift premiums. How has it divided its business market?",
+    "choices": [
+      "By purchase frequency",
+      "By company size",
+      "By industry",
+      "By geographic region"
+    ],
+    "correctIndex": 2,
+    "explanation": "The firms differ by line of business. The example gives no information about their location, size or purchasing schedule."
+  },
+  {
+    "id": 3614,
+    "clusterId": "finance",
+    "category": "Strategic Management",
+    "difficulty": "medium",
+    "prompt": "A lender wants to expand into a county where it has no branches. In a SWOT analysis, how should it classify a competing bank’s decision to close its only local branch?",
+    "choices": [
+      "Opportunity",
+      "Weakness",
+      "Strength",
+      "Threat"
+    ],
+    "correctIndex": 0,
+    "explanation": "The closure is an external change that may make entry easier. A strength would be a resource or capability the lender already controls."
+  },
+  {
+    "id": 3615,
+    "clusterId": "finance",
+    "category": "Strategic Management",
+    "difficulty": "hard",
+    "prompt": "A credit union plans to retain more members. Which measure would best show whether that strategy worked over the year?",
+    "choices": [
+      "Average number of accounts opened each month",
+      "Number of applications approved during the year",
+      "Share of January members still active in December",
+      "Percentage increase in total account balances"
+    ],
+    "correctIndex": 2,
+    "explanation": "Track the same starting group through the year. New members can raise overall balances and account counts even while existing members leave."
+  },
+  {
+    "id": 3616,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "medium",
+    "prompt": "An auditor’s sibling manages purchasing at a client company. Before accepting an assignment to review that department, what should the auditor do?",
+    "choices": [
+      "Review a larger sample of purchase orders",
+      "Disclose the relationship to the engagement leader",
+      "Limit the review to high-value purchases",
+      "Ask the sibling to select a second reviewer"
+    ],
+    "correctIndex": 1,
+    "explanation": "The relationship may impair independence. The engagement leader needs to evaluate the conflict before assigning the work. A larger sample leaves the conflict in place."
+  },
+  {
+    "id": 3617,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "easy",
+    "prompt": "A student wants to learn how a commercial loan officer spends a typical workday. Which request is most appropriate for an informational interview?",
+    "choices": [
+      "Could you recommend me for your next open position?",
+      "Would you send me a copy of your most recent loan application?",
+      "Could you walk me through a recent day using a fictional client?",
+      "Would you review my application for a student loan?"
+    ],
+    "correctIndex": 2,
+    "explanation": "An informational interview explores the work itself. A fictional example lets the officer explain the role while protecting client details."
+  },
+  {
+    "id": 3618,
+    "clusterId": "finance",
+    "category": "Financial-Information Management",
+    "difficulty": "hard",
+    "prompt": "A firm reports sales of $400,000 before a $20,000 return. A report shows commissions of $19,000 as 4.75% of sales. The policy pays 5% of net sales. What explains the apparent discrepancy?",
+    "choices": [
+      "The payroll system omitted the return",
+      "The report divides gross sales by commissions",
+      "The firm paid commission on the return twice",
+      "The report divides commission by gross sales"
+    ],
+    "correctIndex": 3,
+    "explanation": "Net sales are $380,000, and 5% is $19,000. The report uses $400,000 as its denominator, making the same payment look like 4.75%."
+  },
+  {
+    "id": 3619,
+    "clusterId": "finance",
+    "category": "Financial Analysis",
+    "difficulty": "hard",
+    "prompt": "A firm sells $75,000 on account in March and $90,000 in April. It collects 40% in the sale month and the rest the following month. What are April collections from these sales?",
+    "choices": [
+      "$84,000",
+      "$66,000",
+      "$90,000",
+      "$81,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "April collections include $45,000 from March and $36,000 from April. Reversing the collection percentages would give $84,000."
+  },
+  {
+    "id": 3620,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "medium",
+    "prompt": "An applicant wants to show that a change to billing procedures improved collections. Which résumé entry provides the strongest evidence?",
+    "choices": [
+      "“Assisted managers in planning changes to collection procedures”",
+      "“Revised the process for sending customers overdue payment reminders”",
+      "“Worked with the billing team to review outstanding customer accounts”",
+      "“Reduced average collection time from 41 to 32 days by revising reminders”"
+    ],
+    "correctIndex": 3,
+    "explanation": "The first entry connects a specific action to a measurable result. The other entries describe work performed without showing what changed."
+  },
+  {
+    "id": 3621,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "easy",
+    "prompt": "Which finance employee would most likely compare actual departmental expenses with approved spending plans and investigate variances?",
+    "choices": [
+      "Payroll clerk",
+      "Loan originator",
+      "Claims adjuster",
+      "Budget analyst"
+    ],
+    "correctIndex": 3,
+    "explanation": "A budget analyst monitors spending against a plan. A payroll clerk handles compensation records, which represent only one category of spending."
+  },
+  {
+    "id": 3622,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "medium",
+    "prompt": "A junior analyst wants to learn why her forecasts consistently overstate sales. Which request is most likely to produce useful feedback?",
+    "choices": [
+      "“Could we review the assumptions behind my last two estimates?”",
+      "“Would you tell me whether the report looked professional?”",
+      "“Would you send me a blank copy of the standard template?”",
+      "“Could I see the schedule for next quarter’s reporting cycle?”"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reviewing the assumptions targets the source of the forecasting error. Formatting and scheduling address different concerns."
+  },
+  {
+    "id": 3623,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "hard",
+    "prompt": "A controller asks a clerk to approve an adjustment that exceeds the clerk’s written spending authority. Who should authorize the entry?",
+    "choices": [
+      "A coworker who has used the account before",
+      "An employee with the required approval limit",
+      "The vendor who supplied the invoice",
+      "The clerk who originally recorded the purchase"
+    ],
+    "correctIndex": 1,
+    "explanation": "Approval authority comes from the organization’s assigned limits. Familiarity with the transaction alone does not grant authorization."
+  },
+  {
+    "id": 3624,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "medium",
+    "prompt": "An analyst discovers that a report already sent to management overstated revenue. Which response best protects the reliability of the decision process?",
+    "choices": [
+      "Update the spreadsheet used for the next forecast",
+      "Include the adjustment in next quarter’s comparison",
+      "Issue a corrected report and identify the affected figures",
+      "Revise the archived report for future reference"
+    ],
+    "correctIndex": 2,
+    "explanation": "Current recipients need the correction before acting on the inaccurate figures. Updating future documents alone leaves them with the original error."
+  },
+  {
+    "id": 3625,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "easy",
+    "prompt": "A student wants to observe a claims adjuster at work for one day before choosing a career path. What should the student request?",
+    "choices": [
+      "A performance review",
+      "A mock interview",
+      "Job shadowing",
+      "A job rotation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Job shadowing involves observing someone doing the job. Rotation usually involves performing several assignments as an employee."
+  },
+  {
+    "id": 3626,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "medium",
+    "prompt": "A bookkeeper knows how to prepare statements but needs practice presenting findings to clients. Which development activity best targets that gap?",
+    "choices": [
+      "Reconcile a larger set of accounts under a tighter deadline",
+      "Present a sample report and ask a colleague to critique the delivery",
+      "Prepare a second statement using different software",
+      "Review changes in the company’s account numbering system"
+    ],
+    "correctIndex": 1,
+    "explanation": "Practice with feedback targets the presentation skill. More accounting exercises would mainly strengthen technical preparation."
+  },
+  {
+    "id": 3627,
+    "clusterId": "finance",
+    "category": "Professional Development",
+    "difficulty": "hard",
+    "prompt": "When comparing two offers, an applicant values a predictable schedule because of evening classes. Which question best reveals whether a position meets that priority?",
+    "choices": [
+      "“What percentage of this department works full time?”",
+      "“How many paid holidays does the company observe each year?”",
+      "“How long is the usual training period for new employees?”",
+      "“How often did people on this team work past 5 p.m. last quarter?”"
+    ],
+    "correctIndex": 3,
+    "explanation": "The team’s recent schedule provides direct evidence about evening commitments. Full-time status alone does not establish when work ends."
+  },
+  {
+    "id": 3628,
+    "clusterId": "finance",
+    "category": "Communications",
+    "difficulty": "easy",
+    "prompt": "A customer requests confirmation of a payment made yesterday. Which opening sentence gives the customer the requested information most directly?",
+    "choices": [
+      "“Thank you for contacting our billing office.”",
+      "“We received your $240 payment on Tuesday.”",
+      "“Your account has a monthly billing cycle.”",
+      "“Our office accepts several forms of payment.”"
+    ],
+    "correctIndex": 1,
+    "explanation": "A direct reply puts the amount and receipt date first. A courteous greeting alone leaves the customer’s question unanswered."
+  },
+  {
+    "id": 3629,
+    "clusterId": "finance",
+    "category": "Communications",
+    "difficulty": "medium",
+    "prompt": "A branch supervisor explains a new procedure to four tellers. Which action best checks whether the explanation was clear?",
+    "choices": [
+      "Ask each teller to demonstrate the procedure",
+      "Ask everyone whether the room was quiet enough",
+      "Give everyone a printed copy of the procedure",
+      "Have each teller sign an attendance sheet"
+    ],
+    "correctIndex": 0,
+    "explanation": "A demonstration shows what each employee understood and exposes missed steps. Attendance establishes only that the employee was present."
+  },
+  {
+    "id": 3630,
+    "clusterId": "finance",
+    "category": "Customer Relations",
+    "difficulty": "easy",
+    "prompt": "A customer says a payment posted twice. After confirming the duplicate, what information will most help the customer plan upcoming payments?",
+    "choices": [
+      "When the correction will affect the available balance",
+      "Which department produced the monthly statement",
+      "How frequently the bank updates its website",
+      "When the branch last changed its operating hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "The customer needs to know when the funds will be available. The department name does not resolve that uncertainty."
+  },
+  {
+    "id": 3631,
+    "clusterId": "finance",
+    "category": "Customer Relations",
+    "difficulty": "hard",
+    "prompt": "A branch rewards employees for short calls. Call time falls, but more customers call back about the same issue. Which measure should the manager add to assess service quality?",
+    "choices": [
+      "Average time spent on hold",
+      "Average length of each call",
+      "Calls handled per hour",
+      "First-contact resolution rate"
+    ],
+    "correctIndex": 3,
+    "explanation": "First-contact resolution measures whether the original interaction solved the problem. The other measures emphasize speed or volume."
+  },
+  {
+    "id": 3632,
+    "clusterId": "finance",
+    "category": "Emotional Intelligence",
+    "difficulty": "medium",
+    "prompt": "An analyst realizes she tends to interrupt colleagues when a deadline approaches. Which emotional intelligence skill is she using when she identifies this pattern?",
+    "choices": [
+      "Conflict mediation",
+      "Persuasion",
+      "Empathy",
+      "Self-awareness"
+    ],
+    "correctIndex": 3,
+    "explanation": "Recognizing a connection between personal stress and behavior is self-awareness. Acting to change it would involve self-management."
+  },
+  {
+    "id": 3633,
+    "clusterId": "finance",
+    "category": "Emotional Intelligence",
+    "difficulty": "medium",
+    "prompt": "A coworker criticizes an analyst’s estimate in front of a client. The analyst feels defensive, pauses, and asks which assumption needs review. Which skill does the pause demonstrate?",
+    "choices": [
+      "Consensus building",
+      "Networking",
+      "Delegation",
+      "Self-regulation"
+    ],
+    "correctIndex": 3,
+    "explanation": "The pause helps the analyst manage an emotional reaction and choose a constructive response."
+  },
+  {
+    "id": 3634,
+    "clusterId": "finance",
+    "category": "Emotional Intelligence",
+    "difficulty": "hard",
+    "prompt": "A lender’s team quickly agrees with the manager’s forecast. One employee privately admits that she withheld contradictory data to avoid upsetting the group. Which practice would reduce this risk?",
+    "choices": [
+      "Have the manager announce a preferred estimate earlier",
+      "Shorten the meeting once a majority agrees",
+      "Ask the longest-serving employee to speak for the team",
+      "Collect independent estimates before discussing the manager’s figure"
+    ],
+    "correctIndex": 3,
+    "explanation": "Independent estimates make disagreement visible before pressure to conform develops. An early authoritative estimate can reinforce groupthink."
+  },
+  {
+    "id": 3635,
+    "clusterId": "finance",
+    "category": "Operations",
+    "difficulty": "medium",
+    "prompt": "A branch normally receives 90 visitors in the noon hour. Each teller can serve 20 visitors per hour. What is the fewest tellers needed to provide enough hourly capacity?",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "9"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dividing 90 by 20 gives 4.5. Four tellers can serve only 80 visitors, so five are needed."
+  },
+  {
+    "id": 3636,
+    "clusterId": "finance",
+    "category": "Operations",
+    "difficulty": "hard",
+    "prompt": "A processing team reduced the time per application from 15 minutes to 12 minutes. With the same staff and no idle time, by what percentage did hourly capacity increase?",
+    "choices": [
+      "3%",
+      "25%",
+      "12%",
+      "20%"
+    ],
+    "correctIndex": 1,
+    "explanation": "An employee can now complete five applications per hour instead of four. One more application divided by the original four is a 25% increase. Processing time fell by 20%."
+  },
+  {
+    "id": 3637,
+    "clusterId": "finance",
+    "category": "Financial-Information Management",
+    "difficulty": "medium",
+    "prompt": "A cash receipts journal totals $8,430, but the corresponding deposit slip shows $8,340. Which entry error is most consistent with the difference?",
+    "choices": [
+      "Transposing two adjacent digits",
+      "Recording a $45 receipt three extra times",
+      "Omitting a $900 customer payment",
+      "Entering an $80 check twice"
+    ],
+    "correctIndex": 0,
+    "explanation": "The difference is $90. Swapping the 4 and 3 in the hundreds and tens positions changes the total by precisely that amount."
+  },
+  {
+    "id": 3638,
+    "clusterId": "finance",
+    "category": "Information Management",
+    "difficulty": "hard",
+    "prompt": "A spreadsheet shows customer IDs such as 00129 as 129 after import. What should the analyst do to preserve the original identifiers on the next import?",
+    "choices": [
+      "Sort the file by ID before opening it",
+      "Set the ID field to text before importing",
+      "Remove duplicate rows from the source file",
+      "Round the field to the nearest whole number"
+    ],
+    "correctIndex": 1,
+    "explanation": "Text fields preserve leading zeros. Treating IDs as quantities changes how the software interprets them."
   }
 ];

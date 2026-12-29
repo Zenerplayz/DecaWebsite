@@ -1,7 +1,7 @@
 interface PageHeaderProps {
   eyebrow: string;
   title: string;
-  description: string;
+  description?: string;
 }
 
 export function PageHeader({ eyebrow, title, description }: PageHeaderProps) {
@@ -14,9 +14,11 @@ export function PageHeader({ eyebrow, title, description }: PageHeaderProps) {
         <h1 className="mt-2 font-display text-4xl sm:text-6xl font-extrabold uppercase tracking-tight text-white">
           {title}
         </h1>
-        <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed text-stone-100/85">
-          {description}
-        </p>
+        {description && (
+          <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed text-stone-100/85">
+            {description}
+          </p>
+        )}
       </div>
     </section>
   );

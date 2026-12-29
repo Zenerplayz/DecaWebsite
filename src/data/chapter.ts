@@ -15,7 +15,6 @@ export interface ClusterTrack {
   slug: string;
   name: string;
   shortName: string;
-  summary: string;
 }
 
 export interface Officer {
@@ -58,40 +57,30 @@ export const CLUSTER_TRACKS: ClusterTrack[] = [
     slug: "marketing",
     name: "Marketing",
     shortName: "Marketing",
-    summary:
-      "Choose a target audience, set a price or compare the results of two ads.",
   },
   {
     num: "02",
     slug: "finance",
     name: "Finance",
     shortName: "Finance",
-    summary:
-      "Read financial statements, compare costs and work out a budget.",
   },
   {
     num: "03",
     slug: "hospitality-tourism",
     name: "Hospitality and Tourism",
     shortName: "Hospitality",
-    summary:
-      "Handle a guest complaint, manage bookings or plan a restaurant shift.",
   },
   {
     num: "04",
     slug: "entrepreneurship",
     name: "Entrepreneurship",
     shortName: "Entrepreneurship",
-    summary:
-      "Test a business idea, estimate startup costs and find the break-even point.",
   },
   {
     num: "05",
     slug: "business-management",
     name: "Business Management and Administration",
     shortName: "Management",
-    summary:
-      "Work through staffing decisions, business ethics and supply chain problems.",
   },
 ];
 

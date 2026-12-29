@@ -55,8 +55,7 @@ export default async function HomePage() {
             </h1>
             <p className="mt-5 max-w-md text-base leading-relaxed text-stone-100/85">
               We’re Sycamore High School’s student-run business chapter.
-              We practice sales pitches, work through cases and compete
-              at district, state and international events.
+              We compete at the district, state, and international levels.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
@@ -154,9 +153,6 @@ export default async function HomePage() {
                   <h3 className="mt-2.5 text-lg font-bold tracking-tight text-ink-900 group-hover:text-pine-900">
                     {cluster.shortName}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-700">
-                    {cluster.summary}
-                  </p>
                 </div>
 
                 <div className="mt-6 flex items-center justify-between border-t border-stone-200 pt-3.5 text-xs font-semibold text-ink-700 group-hover:text-pine-900">
@@ -178,7 +174,6 @@ export default async function HomePage() {
               <span className="text-base font-bold text-ink-900">
                 {fifthCluster.name}
               </span>
-              <span className="text-sm text-ink-700">{fifthCluster.summary}</span>
             </div>
             <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-bold text-pine-900">
               Practice questions
@@ -346,7 +341,7 @@ export default async function HomePage() {
             </div>
           </div>
 
-          <PhotoShowcase photos={galleryPreviewPhotos} />
+          <PhotoShowcase photos={galleryPreviewPhotos} featuredLayout />
         </div>
       </section>
 

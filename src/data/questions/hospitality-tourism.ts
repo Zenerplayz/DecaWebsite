@@ -4,7 +4,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4101,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "A hotel guest calls the front desk to complain that their room was not cleaned on schedule. The FIRST step an employee should take when handling the complaint is to:",
     "choices": [
@@ -19,7 +19,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4102,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "Each time a guest interacts with an employee of a hospitality business and forms an impression of that business is commonly referred to as a:",
     "choices": [
@@ -34,7 +34,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4103,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "A guest arrives at a hotel several hours before published check-in time, and no clean rooms are available. What should the front desk associate do first?",
     "choices": [
@@ -49,7 +49,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4104,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which of the following best describes the concept of customer lifetime value?",
     "choices": [
@@ -64,7 +64,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4105,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "After resolving a guest's complaint about a cold meal, what is the most effective final step in the service recovery process?",
     "choices": [
@@ -79,7 +79,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4106,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "hard",
     "prompt": "A restaurant manager knows that the cost of attracting a new customer is significantly higher than the cost of keeping an existing one. This understanding should MOST directly influence the manager’s emphasis on:",
     "choices": [
@@ -94,7 +94,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4107,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "When a front desk agent suggests that a guest upgrade to a larger suite for an additional fee, the agent is practicing:",
     "choices": [
@@ -109,7 +109,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4108,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "A hotel employee greets every guest by name and remembers a returning guest’s preference for a high floor. This behavior primarily builds:",
     "choices": [
@@ -124,7 +124,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4109,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A hotel is fully booked, but a guest with a confirmed reservation arrives late at night and no rooms remain. The property decides to pay for the guest’s night at a nearby comparable hotel and transportation there. This practice is known as:",
     "choices": [
@@ -139,7 +139,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4110,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "An upset guest raises their voice at the front desk regarding a billing error. What is the associate's best response?",
     "choices": [
@@ -154,7 +154,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4111,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A hotel has 120 rooms available and sold 90 of them last night. The hotel’s occupancy rate was:",
     "choices": [
@@ -167,24 +167,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Occupancy rate equals rooms sold divided by rooms available, multiplied by 100. Here, 90 ÷ 120 = 75 percent."
   },
   {
-    "id": 4112,
-    "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
-    "difficulty": "medium",
-    "prompt": "Occupancy rate is BEST described as a measure of:",
-    "choices": [
-      "The number of guests staying in each sold room",
-      "Total revenue generated by food and beverage outlets",
-      "The average price charged per room sold",
-      "The percentage of available rooms that were sold during a period"
-    ],
-    "correctIndex": 3,
-    "explanation": "Occupancy rate expresses how full a lodging property is by comparing rooms sold to rooms available during a given period. It measures utilization, not price."
-  },
-  {
     "id": 4113,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Average daily rate (ADR) in the lodging industry refers to:",
     "choices": [
@@ -199,7 +184,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4114,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "RevPAR is considered a valuable performance metric for hotels because it combines information about:",
     "choices": [
@@ -214,7 +199,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4115,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "A hotel room with a broken air conditioner that cannot be rented until repairs are completed should be coded in the property management system as:",
     "choices": [
@@ -229,7 +214,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4116,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A hotel accepts reservations for more rooms than it actually has, expecting some cancellations and no-shows. The PRIMARY purpose of this practice is to:",
     "choices": [
@@ -244,7 +229,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4117,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "During check-in, the front desk agent’s MAIN responsibilities include verifying the guest’s identity and:",
     "choices": [
@@ -259,7 +244,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4118,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A housekeeping supervisor prioritizes cleaning rooms each morning. Which room status should generally be serviced FIRST to support same-day arrivals?",
     "choices": [
@@ -274,7 +259,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4119,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A guest who made a guaranteed reservation never arrives and never cancels. In lodging terminology, this is called a:",
     "choices": [
@@ -289,7 +274,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4120,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Selling",
     "difficulty": "hard",
     "prompt": "A resort sells a block of 40 rooms to a conference group at a negotiated rate. If individual demand surges for those dates, selling the group block helps the resort primarily by:",
     "choices": [
@@ -302,24 +287,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Group blocks lock in a predictable volume of room nights ahead of arrival, reducing the risk of unsold inventory even if transient demand fluctuates closer to the date."
   },
   {
-    "id": 4121,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "Which temperature range does the USDA call the danger zone for perishable food in its guidance for consumers?",
-    "choices": [
-      "40°F to 140°F",
-      "180°F to 250°F",
-      "0°F to 32°F",
-      "150°F to 212°F"
-    ],
-    "correctIndex": 0,
-    "explanation": "Bacteria can multiply quickly between 40°F and 140°F. The USDA advises consumers to keep cold food at or below 40°F and hot food at or above 140°F."
-  },
-  {
     "id": 4122,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "A kitchen worker places newly delivered milk behind existing cartons on the shelf so older stock is used first. This inventory practice is known as:",
     "choices": [
@@ -334,7 +304,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4123,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A server suggests that diners add shrimp to their pasta dishes or order dessert. This technique is called:",
     "choices": [
@@ -349,7 +319,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4124,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Using the same cutting board to chop raw chicken and then slice ready-to-eat vegetables without cleaning it creates the greatest risk of:",
     "choices": [
@@ -364,7 +334,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4125,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Quality Management",
     "difficulty": "hard",
     "prompt": "The HACCP food safety system is best described as a program that:",
     "choices": [
@@ -379,7 +349,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4126,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "In French table service, what distinguishes it from American-style plated service is that food is:",
     "choices": [
@@ -394,7 +364,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4127,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Before handling ready-to-eat food, a food handler who just touched raw meat must FIRST:",
     "choices": [
@@ -407,24 +377,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Hands must be washed thoroughly after touching raw meat before any other step. Gloves are not a substitute for handwashing, and sanitizer does not work properly on hands that have not been washed."
   },
   {
-    "id": 4128,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "medium",
-    "prompt": "A buffet line holds hot foods for service. To keep them safe, hot foods should be held at:",
-    "choices": [
-      "Between 40°F and 100°F",
-      "Room temperature",
-      "Any temperature as long as lids cover the pans",
-      "At or above 135°F"
-    ],
-    "correctIndex": 3,
-    "explanation": "Hot holding requires temperatures at or above 135°F to keep food out of the danger zone where bacteria multiply quickly."
-  },
-  {
     "id": 4129,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A restaurant receives a delivery of fresh produce. The receiving clerk’s MOST important action to protect food safety is to:",
     "choices": [
@@ -439,7 +394,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4130,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A day-by-day schedule showing flights, hotel confirmations, tours, and activities for a traveler is called an:",
     "choices": [
@@ -454,7 +409,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4131,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Tourism that emphasizes responsible travel to natural areas that conserves the environment and sustains local well-being is called:",
     "choices": [
@@ -469,7 +424,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4132,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Economics",
     "difficulty": "easy",
     "prompt": "A beach resort earns most of its revenue during summer months and struggles during winter. This pattern illustrates:",
     "choices": [
@@ -484,7 +439,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4133,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A destination markets discounted rates and indoor attractions during its slow winter season. The PRIMARY goal of this strategy is to:",
     "choices": [
@@ -499,7 +454,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4134,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Marketing",
     "difficulty": "easy",
     "prompt": "A travel package that bundles airfare, hotel, transfers, and some meals into one price is attractive to travelers mainly because it offers:",
     "choices": [
@@ -514,7 +469,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4135,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "Money spent by tourists that circulates through hotels, restaurants, suppliers, and employees within a destination community is often described as having:",
     "choices": [
@@ -527,39 +482,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Tourist spending passes through multiple layers of a local economy as businesses pay suppliers and wages, multiplying the original expenditure’s economic impact on the destination."
   },
   {
-    "id": 4136,
-    "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
-    "difficulty": "hard",
-    "prompt": "A tourism board segments its audience and targets adventure travelers aged 25–40 for a new hiking campaign. Segmenting by age and lifestyle is useful mainly because it allows the board to:",
-    "choices": [
-      "Advertise identically to every consumer",
-      "Guarantee bookings from the target segment",
-      "Avoid tracking campaign results",
-      "Tailor messages to the specific interests of likely visitors"
-    ],
-    "correctIndex": 3,
-    "explanation": "Market segmentation divides consumers into groups with shared characteristics so marketing messages, products, and channels can be tailored to what each segment values, improving response rates."
-  },
-  {
-    "id": 4137,
-    "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
-    "difficulty": "easy",
-    "prompt": "A family asks a travel professional to plan an international vacation. One of the professional’s FIRST responsibilities should be to:",
-    "choices": [
-      "Discuss the family’s budget, interests, and travel dates",
-      "Recommend only destinations the professional has visited personally",
-      "Book the least expensive hotel available online",
-      "Purchase nonrefundable airline tickets immediately"
-    ],
-    "correctIndex": 0,
-    "explanation": "Effective itinerary planning begins with understanding the client’s needs, preferences, budget, and timeline before recommending or booking any travel components."
-  },
-  {
     "id": 4138,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A city promotes its historic districts, museums, and local cuisine to attract visitors. This approach is known as:",
     "choices": [
@@ -574,7 +499,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4139,
     "clusterId": "hospitality-tourism",
-    "category": "Travel & Tourism",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A cruise line notices that guests increasingly book shore excursions through mobile apps rather than onboard desks. What is the cruise line's best strategic response?",
     "choices": [
@@ -589,7 +514,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4140,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "Before selecting a venue or theme for a corporate event, the event planner should FIRST:",
     "choices": [
@@ -604,7 +529,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4141,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A wedding planner estimates costs for venue, catering, décor, and entertainment, then compares the total against the client’s spending limit. The planner is developing the event’s:",
     "choices": [
@@ -619,7 +544,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4142,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "When evaluating potential venues for a conference of 300 attendees, the MOST important initial criterion is that the venue:",
     "choices": [
@@ -634,7 +559,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4143,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A caterer requires a final guaranteed attendance count 72 hours before a banquet. What does this guaranteed count determine?",
     "choices": [
@@ -649,7 +574,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4144,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Coordinating signage, audiovisual equipment, registration tables, and staffing schedules for a conference falls under which phase of event planning?",
     "choices": [
@@ -664,7 +589,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4145,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "After a charity gala concludes, the planning team surveys attendees and reviews financial statements. What is the primary purpose of this evaluation?",
     "choices": [
@@ -679,7 +604,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4146,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "An outdoor festival secures an indoor backup location and tents in case of rain. This preparation is an example of:",
     "choices": [
@@ -694,7 +619,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4147,
     "clusterId": "hospitality-tourism",
-    "category": "Event Planning",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "Two weeks before a trade show, a client reduces the event budget by 20 percent. What is the event coordinator's most professional first response?",
     "choices": [
@@ -709,7 +634,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4148,
     "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "In a HACCP plan, a critical control point is a step in the flow of food where:",
     "choices": [
@@ -722,24 +647,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "A critical control point is any stage in food production where a specific control can be applied to prevent, eliminate, or reduce a food safety hazard to acceptable levels, such as cooking to proper temperature."
   },
   {
-    "id": 4149,
-    "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
-    "difficulty": "easy",
-    "prompt": "A food handler diagnosed with a contagious foodborne illness reports for a scheduled shift. What action should the manager take?",
-    "choices": [
-      "Exclude the employee from the operation until cleared",
-      "Allow food preparation if the employee wears gloves",
-      "Restrict the employee to washing dishes and utensils",
-      "Assign the employee to dry storage inventory duties"
-    ],
-    "correctIndex": 0,
-    "explanation": "Managers must exclude food handlers diagnosed with contagious foodborne illnesses from the entire operation until cleared under health regulations. Restricting them to dishwashing, storage, or gloved prep still risks contaminating the facility."
-  },
-  {
     "id": 4150,
     "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Cleaning chemicals in a hotel laundry area should be stored:",
     "choices": [
@@ -754,7 +664,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4151,
     "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "When a fire alarm sounds at a hotel, what is an employee's first responsibility toward guests?",
     "choices": [
@@ -769,7 +679,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4152,
     "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A restaurant manager implements color-coded cutting boards, with green reserved for produce and red reserved for raw meat. The primary food safety purpose of this system is to:",
     "choices": [
@@ -784,7 +694,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4153,
     "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Wet floors, blocked exits, and frayed electrical cords in a hospitality workplace are examples of:",
     "choices": [
@@ -799,7 +709,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4154,
     "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Sanitizing a food-contact surface differs from cleaning it because sanitizing:",
     "choices": [
@@ -814,7 +724,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4155,
     "clusterId": "hospitality-tourism",
-    "category": "Safety & Sanitation",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A hotel’s security policy instructs front desk agents never to announce a guest’s room number aloud and to re-key locks promptly when keys are reported lost. These policies exist primarily to:",
     "choices": [
@@ -829,7 +739,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4156,
     "clusterId": "hospitality-tourism",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "A hotel introduces new hires to company policies, job duties, and property layout through a structured orientation program. What is the primary purpose of orientation?",
     "choices": [
@@ -844,7 +754,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4157,
     "clusterId": "hospitality-tourism",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "During a job interview for a front desk position, which question is legally permissible and job-related?",
     "choices": [
@@ -859,7 +769,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4158,
     "clusterId": "hospitality-tourism",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "hard",
     "prompt": "A resort calculates that replacing a departing experienced concierge costs thousands of dollars in recruiting, training, and lost productivity. This calculation is MOST useful for:",
     "choices": [
@@ -872,24 +782,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Quantifying turnover costs demonstrates the financial value of retention efforts such as better training, compensation, and engagement, supporting the business case for investing in current employees."
   },
   {
-    "id": 4159,
-    "clusterId": "hospitality-tourism",
-    "category": "Human Resources",
-    "difficulty": "medium",
-    "prompt": "A restaurant manager builds weekly schedules by forecasting customer volume for each shift and assigning enough staff to match expected demand. This approach primarily helps the operation:",
-    "choices": [
-      "Increase food waste during slow shifts",
-      "Eliminate the need for cross-training",
-      "Control labor costs while maintaining service quality",
-      "Guarantee overtime pay for all employees"
-    ],
-    "correctIndex": 2,
-    "explanation": "Forecast-based scheduling aligns staffing levels with projected business volume, avoiding both understaffing that harms service and overstaffing that inflates labor costs."
-  },
-  {
     "id": 4160,
     "clusterId": "hospitality-tourism",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A housekeeping employee reports that a coworker repeatedly directs offensive jokes at them. What is the supervisor's appropriate response?",
     "choices": [
@@ -904,7 +799,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4161,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "Which sequence best summarizes the steps in effective service recovery?",
     "choices": [
@@ -919,7 +814,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4162,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "A hotel program that rewards returning guests with points redeemable for free nights and upgrades is called a:",
     "choices": [
@@ -934,7 +829,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4163,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "When a guest mentions an anniversary during check-in, a front desk agent arranges a complimentary card and sparkling cider in the room. This action demonstrates:",
     "choices": [
@@ -949,7 +844,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4164,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "A restaurant server notices a child's beverage is empty and brings a refill without being asked. This behavior illustrates:",
     "choices": [
@@ -964,7 +859,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4165,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "A hotel posts responses to online reviews, thanking happy guests and offering solutions to unhappy ones. The PRIMARY benefit of responding publicly to negative reviews is that it:",
     "choices": [
@@ -979,7 +874,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4166,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "A guest satisfaction survey asks customers to rate their likelihood of recommending the hotel on a 0–10 scale. This question measures:",
     "choices": [
@@ -994,7 +889,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4167,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "When answering the phone at a hotel, the MOST professional greeting includes:",
     "choices": [
@@ -1009,7 +904,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4168,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Maintaining eye contact, smiling, and using open body language when serving guests primarily communicates:",
     "choices": [
@@ -1024,7 +919,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4169,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "An international guest appears confused by a front desk agent's rapid, idiomatic speech. What is the agent's best response?",
     "choices": [
@@ -1039,7 +934,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4170,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "Empowering frontline hospitality employees means granting them the authority to:",
     "choices": [
@@ -1054,7 +949,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4171,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "Which situation best illustrates an internal customer relationship within a hotel?",
     "choices": [
@@ -1069,7 +964,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4172,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "After checkout, a guest leaves a phone charger in a guestroom. Which hotel department typically logs and safeguards lost-and-found items?",
     "choices": [
@@ -1082,24 +977,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Housekeeping typically discovers, logs, and secures items left behind in guestrooms under the hotel's lost-and-found procedures. Revenue management, banquet sales, and engineering handle pricing, group events, and facility repairs rather than guest belongings."
   },
   {
-    "id": 4173,
-    "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
-    "difficulty": "hard",
-    "prompt": "A visibly intoxicated restaurant guest orders another alcoholic beverage. What action should the server take?",
-    "choices": [
-      "Politely refuse alcohol, offer alternatives, and notify management",
-      "Serve a diluted drink alongside complimentary food items",
-      "Ask the guest's table companions to regulate intake",
-      "Deliver the check immediately without answering the request"
-    ],
-    "correctIndex": 0,
-    "explanation": "Under responsible alcohol service standards, servers must politely refuse further alcohol to visibly intoxicated guests, offer food or nonalcoholic beverages, and notify management. Serving diluted drinks or relying on companions creates legal liability."
-  },
-  {
     "id": 4174,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A wheelchair user books a room and requests an accessible bathroom. The hotel’s legal and ethical obligation is to:",
     "choices": [
@@ -1114,7 +994,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4175,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "In the United States hospitality industry, a gratuity is BEST described as a",
     "choices": [
@@ -1127,24 +1007,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "In the U.S. hospitality industry, gratuities (tips) are voluntary payments guests give to recognize quality service. Unlike mandatory taxes or fixed administrative fees, tips typically go directly to service staff."
   },
   {
-    "id": 4176,
-    "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
-    "difficulty": "medium",
-    "prompt": "After apologizing to a guest whose steak is undercooked, what is the server's NEXT best action?",
-    "choices": [
-      "Explain the kitchen's standard grilling temperature guidelines",
-      "Leave the plate while consulting the floor manager",
-      "Offer a discount voucher for a future visit",
-      "Remove the entrée and arrange a prompt replacement"
-    ],
-    "correctIndex": 3,
-    "explanation": "Effective service recovery requires resolving the immediate problem quickly and graciously. Removing the undercooked entrée and promptly having it recooked or replaced restores guest satisfaction during the current dining experience."
-  },
-  {
     "id": 4177,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Marketing",
     "difficulty": "hard",
     "prompt": "A theme park adds interactive entertainment to ride queues to improve waiting times. This initiative primarily aims to enhance",
     "choices": [
@@ -1159,7 +1024,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4178,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "To uphold guest confidentiality standards, hospitality employees must",
     "choices": [
@@ -1174,7 +1039,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4179,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "An unverified caller claiming to be a guest's spouse requests the guest's room number. How should the front desk agent respond?",
     "choices": [
@@ -1189,7 +1054,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4180,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "Which scenario BEST illustrates cross-selling in a hotel operation?",
     "choices": [
@@ -1204,7 +1069,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4181,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A cruise line assigns crew members specific emergency roles and conducts routine drills. The PRIMARY purpose of this practice is to",
     "choices": [
@@ -1219,7 +1084,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4182,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "Which behavior best demonstrates professionalism in appearance for a hospitality employee?",
     "choices": [
@@ -1234,7 +1099,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4183,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A guest requests a late checkout on a sold-out day. What should the front desk agent do FIRST?",
     "choices": [
@@ -1249,7 +1114,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4184,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "A hotel's guest satisfaction scores are high in every category except check-in speed. Management's MOST logical first step is to",
     "choices": [
@@ -1264,7 +1129,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4185,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "Active listening during a guest interaction includes:",
     "choices": [
@@ -1279,7 +1144,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4186,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "What is the PRIMARY responsibility of a hotel concierge?",
     "choices": [
@@ -1292,24 +1157,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "A concierge serves as a specialized guest-services resource who assists travelers with local dining recommendations, event tickets, transportation, and personalized arrangements. Financial auditing, maintenance, and banquet supervision belong to other hotel departments."
   },
   {
-    "id": 4187,
-    "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
-    "difficulty": "medium",
-    "prompt": "When a dining guest reports a severe peanut allergy, the server's MOST critical action is to",
-    "choices": [
-      "seat the guest away from other dining tables",
-      "suggest dishes that appear free of visible nuts",
-      "notify the kitchen and verify safe ingredient options",
-      "provide a printed allergen chart without alerting staff"
-    ],
-    "correctIndex": 2,
-    "explanation": "To prevent life-threatening cross-contamination, servers must communicate severe food allergies directly to the kitchen and confirm safe menu choices with the chef. Visual inspection or relying solely on printed charts is insufficient."
-  },
-  {
     "id": 4188,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "hard",
     "prompt": "A hotel discovers a pattern: guests who experience a well-handled problem often become MORE loyal than guests who had no problem at all. This phenomenon is known as:",
     "choices": [
@@ -1324,7 +1174,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4189,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "When a guest compliments an employee for exceptional service, which response demonstrates the highest professionalism?",
     "choices": [
@@ -1339,7 +1189,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4190,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "A bellhop escorts arriving guests to their room, carries luggage, and explains room features. This service primarily enhances guest satisfaction by",
     "choices": [
@@ -1354,7 +1204,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4191,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "A resort receives repeated guest complaints about slow elevator service during peak hours. Management's BEST long-term response is to",
     "choices": [
@@ -1369,7 +1219,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4192,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Marketing",
     "difficulty": "medium",
     "prompt": "In hospitality marketing, guest service expectations are shaped PRIMARILY by",
     "choices": [
@@ -1384,7 +1234,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4193,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "When a booked hotel amenity becomes unexpectedly unavailable, the employee should",
     "choices": [
@@ -1399,7 +1249,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4194,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "During a busy breakfast rush, a restaurant host quotes realistic wait times primarily because accurate estimates",
     "choices": [
@@ -1414,7 +1264,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4195,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "A luxury hotel uses arrival alerts so staff can greet returning loyalty guests by name. The PRIMARY strategic purpose is to",
     "choices": [
@@ -1429,7 +1279,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4196,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Which employee action BEST demonstrates going 'above and beyond' in guest service?",
     "choices": [
@@ -1444,7 +1294,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4197,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "When a guest disputes a folio charge during checkout, what should the front desk agent do FIRST?",
     "choices": [
@@ -1459,7 +1309,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4198,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "In the SERVQUAL model of service quality, the 'tangibles' dimension refers to",
     "choices": [
@@ -1474,7 +1324,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4199,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "hard",
     "prompt": "A tour operator discovers that a vendor double-booked a popular excursion scheduled for tomorrow. What is the operator's BEST immediate action?",
     "choices": [
@@ -1489,7 +1339,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4200,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "Why is effective communication among hotel departments essential to guest satisfaction?",
     "choices": [
@@ -1504,7 +1354,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4201,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "A coffee shop regularly invites loyalty-program members to sample new menu items at no charge. This practice primarily supports:",
     "choices": [
@@ -1517,24 +1367,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Rewarding repeat patrons with exclusive previews strengthens emotional loyalty and encourages organic word-of-mouth promotion. Pricing strategies, supplier contracts, and inventory liquidation are unrelated to VIP tasting events."
   },
   {
-    "id": 4202,
-    "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
-    "difficulty": "hard",
-    "prompt": "A resort guest demands a full refund after rain cancels outdoor activities during their stay. What is the front desk manager's BEST response?",
-    "choices": [
-      "Escalate the dispute immediately to corporate guest-relations staff",
-      "Empathize, clarify policy limits, and offer a modest amenity",
-      "Decline any adjustment while citing the signed registration card",
-      "Issue a full refund immediately to protect review scores"
-    ],
-    "correctIndex": 1,
-    "explanation": "Effective service recovery for uncontrollable events combines genuine empathy with clear communication of property policy. Offering a modest goodwill gesture preserves the guest relationship without setting an unsustainable refund precedent."
-  },
-  {
     "id": 4203,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "Why should hospitality employees avoid promising outcomes they cannot personally guarantee?",
     "choices": [
@@ -1547,24 +1382,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Setting realistic expectations protects credibility during service encounters. When staff overpromise and fail to deliver, guest confidence drops and minor issues frequently escalate into formal complaints."
   },
   {
-    "id": 4204,
-    "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
-    "difficulty": "easy",
-    "prompt": "A 'walk-in' guest is one who:",
-    "choices": [
-      "Stays multiple nights",
-      "Leaves before checkout",
-      "Books through a third-party website",
-      "Arrives without a prior reservation"
-    ],
-    "correctIndex": 3,
-    "explanation": "Walk-ins arrive at the property seeking accommodation without a reservation. They represent incremental business but carry inventory risk since no commitment was made in advance."
-  },
-  {
     "id": 4205,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A hotel introduces a mobile app for check-in, room selection, and digital keys. What is the PRIMARY guest-service benefit of this technology?",
     "choices": [
@@ -1577,24 +1397,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Mobile self-service tools streamline arrival by letting guests choose rooms and bypass front-desk queues. They enhance convenience rather than altering deposit rules, dynamic pricing visibility, or automatic upgrades."
   },
   {
-    "id": 4206,
-    "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
-    "difficulty": "hard",
-    "prompt": "Guest-feedback data shows that business travelers prioritize fast Wi-Fi, while families prioritize pool access. Acting on this insight, the revenue manager should MOST likely:",
-    "choices": [
-      "promote identical amenity bundles to every prospective guest segment.",
-      "develop targeted packages highlighting each segment's top amenity priority.",
-      "apply a uniform rate increase across all room categories.",
-      "restrict pool hours to reduce utility and staffing expenses."
-    ],
-    "correctIndex": 1,
-    "explanation": "Market segmentation enables properties to tailor offers and messaging to what each target group values most. Differentiated packages drive higher perceived value and conversion than uniform pricing or generic promotions."
-  },
-  {
     "id": 4207,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "When an upset guest directs profanity at a front-desk associate, what is the MOST professional response?",
     "choices": [
@@ -1609,7 +1414,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4208,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "Responsiveness as a dimension of service quality refers to:",
     "choices": [
@@ -1624,7 +1429,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4209,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "A hotel records a guest's preference for a quiet room away from the elevator in their profile for future stays. This practice illustrates:",
     "choices": [
@@ -1639,7 +1444,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4210,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "A restaurant's online rating declines after multiple reviews cite discourteous service. Which combined action represents the owner's MOST effective response?",
     "choices": [
@@ -1654,7 +1459,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4211,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "In lodging operations, the term 'guest cycle' refers to the:",
     "choices": [
@@ -1669,7 +1474,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4212,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "Which action best shows respect for a guest’s time?",
     "choices": [
@@ -1684,7 +1489,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4213,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "While en route to the airport, a hotel shuttle driver learns a guest missed a critical flight connection due to highway traffic. The driver's BEST action is to:",
     "choices": [
@@ -1697,24 +1502,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Showing empathy and proactively alerting the front desk demonstrates strong guest advocacy during stressful travel disruptions. Promising airline fee waivers or deflecting responsibility damages guest goodwill."
   },
   {
-    "id": 4214,
-    "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
-    "difficulty": "hard",
-    "prompt": "A casino resort identifies its highest-spending patrons and assigns dedicated hosts to manage their reservations and customized requests. This strategy exemplifies:",
-    "choices": [
-      "operational cost-leadership market positioning",
-      "targeted customer relationship management",
-      "horizontal hospitality brand integration",
-      "undifferentiated mass-marketing brand strategy"
-    ],
-    "correctIndex": 1,
-    "explanation": "Customer relationship management (CRM) uses customer spending and preference data to deliver personalized service to high-value segments. Assigning dedicated hosts deepens loyalty and maximizes lifetime value among top patrons."
-  },
-  {
     "id": 4215,
     "clusterId": "hospitality-tourism",
-    "category": "Guest Services",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "How does customer satisfaction primarily differ from customer loyalty in hospitality?",
     "choices": [
@@ -1729,7 +1519,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4216,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A hotel has 200 rooms and sold 150 of them, generating $15,000 in room revenue. The hotel’s ADR was:",
     "choices": [
@@ -1744,7 +1534,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4217,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A 100-room hotel sells 80 rooms at an average rate of $120. Its RevPAR is:",
     "choices": [
@@ -1759,7 +1549,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4218,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A hotel’s rooms division typically includes which two major departments?",
     "choices": [
@@ -1774,7 +1564,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4219,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "In a full-service hotel's organizational structure, which manager oversees all restaurant, banquet, and room-service operations?",
     "choices": [
@@ -1789,7 +1579,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4220,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "In a hotel franchise agreement, the franchisee pays ongoing royalties primarily in exchange for:",
     "choices": [
@@ -1804,7 +1594,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4221,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "Under a hotel management contract, an operator runs a property for an owner in exchange for:",
     "choices": [
@@ -1819,7 +1609,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4222,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "What is the primary purpose of a hotel's daily night audit?",
     "choices": [
@@ -1834,7 +1624,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4223,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A guest who is currently staying and will remain at least one more night has a room status of:",
     "choices": [
@@ -1847,24 +1637,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Stayover describes an occupied room whose guest is not departing today and will continue occupying the room, requiring standard daily service rather than checkout processing."
   },
   {
-    "id": 4224,
-    "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
-    "difficulty": "easy",
-    "prompt": "A 'due out' room is one where:",
-    "choices": [
-      "Linens are due for replacement",
-      "The rate is due to increase",
-      "Maintenance is due",
-      "The guest is expected to check out today"
-    ],
-    "correctIndex": 3,
-    "explanation": "Due out means the occupant is scheduled to depart today. Housekeeping prioritizes these rooms for cleaning once vacated so they can be resold that evening."
-  },
-  {
     "id": 4225,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A checked-out guest returns later the same day requesting room access to retrieve a forgotten item. How should the front desk handle this situation?",
     "choices": [
@@ -1879,7 +1654,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4226,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Pricing",
     "difficulty": "hard",
     "prompt": "A hotel forecasts 95 percent occupancy for a citywide event and raises rates accordingly, then lowers them when demand drops. This pricing practice is known as:",
     "choices": [
@@ -1894,7 +1669,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4227,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "Which document lists every guest expected to arrive on a given day along with their reservation details?",
     "choices": [
@@ -1909,7 +1684,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4228,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "Which statement BEST describes a hotel's property management system (PMS)?",
     "choices": [
@@ -1922,24 +1697,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "A property management system (PMS) serves as the central software hub for front-office and administrative tasks, including reservations, room inventory, guest profiles, and folios. It integrates with external booking channels rather than replacing them."
   },
   {
-    "id": 4229,
-    "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
-    "difficulty": "easy",
-    "prompt": "Which lodging property type is designed for guests staying weeks or months and typically includes kitchenettes?",
-    "choices": [
-      "Extended-stay hotel",
-      "Boutique bed and breakfast",
-      "Convention center hotel",
-      "Casino resort"
-    ],
-    "correctIndex": 0,
-    "explanation": "Extended-stay properties target long-duration guests — relocating workers, project teams, families in transition — with kitchen facilities, workspace, and weekly rates."
-  },
-  {
     "id": 4230,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "How does a resort property primarily differ from a standard commercial hotel?",
     "choices": [
@@ -1954,7 +1714,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4231,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Housekeeping submits a daily room-status report to the front office primarily so front-desk staff know which rooms are:",
     "choices": [
@@ -1969,7 +1729,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4232,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A general manager reviews the daily report showing occupancy of 60 percent, ADR of $140, and RevPAR of $84. If occupancy rises to 80 percent at the same ADR, RevPAR becomes:",
     "choices": [
@@ -1984,7 +1744,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4233,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "In a large full-service hotel, the executive housekeeper's primary responsibilities MOST likely include:",
     "choices": [
@@ -1999,7 +1759,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4234,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "Which hotel department is primarily responsible for maintaining swimming pools, HVAC units, and electrical systems?",
     "choices": [
@@ -2014,7 +1774,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4235,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "A guest’s total bill for their stay, itemizing room charges, taxes, and incidental purchases, is called a:",
     "choices": [
@@ -2029,7 +1789,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4236,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A corporate client negotiates a fixed discounted rate for its employees’ stays throughout the year. This arrangement is called a:",
     "choices": [
@@ -2044,7 +1804,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4237,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "A hotel's forecast indicates low midweek occupancy next month. Which yield-management strategy should the revenue manager implement first?",
     "choices": [
@@ -2059,7 +1819,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4238,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Pricing",
     "difficulty": "easy",
     "prompt": "In the lodging industry, what does a hotel room's 'rack rate' represent?",
     "choices": [
@@ -2074,7 +1834,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4239,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "At check-in, a guest presents a credit card bearing a different name than the reservation. What should the front desk agent do?",
     "choices": [
@@ -2089,7 +1849,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4240,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "An independent hotel owner is considering converting the property into a franchise. What is the primary strategic advantage of franchising?",
     "choices": [
@@ -2104,7 +1864,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4241,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A guest room attendant cleans approximately 15 rooms per shift. Management tracking this number is measuring:",
     "choices": [
@@ -2119,7 +1879,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4242,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "In-room dining service delivered by hotel staff is commonly called:",
     "choices": [
@@ -2134,7 +1894,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4243,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A hotel sells substantial room inventory through wholesalers and online travel agencies (OTAs) at discounted rates. What is a major risk of over-relying on these channels?",
     "choices": [
@@ -2149,7 +1909,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4244,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "Which group of hotel employees does the front office manager directly supervise?",
     "choices": [
@@ -2164,7 +1924,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4245,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "A hotel compares its RevPAR against its competitive set (compset) average on a monthly benchmarking report. What does this comparison primarily measure?",
     "choices": [
@@ -2179,7 +1939,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4246,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A guest checks out but disputes a minibar charge they say they never made. After verifying records show the charge was posted correctly, the agent should:",
     "choices": [
@@ -2194,7 +1954,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4247,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "Which room type description matches a single room with one bed and space for one person?",
     "choices": [
@@ -2209,7 +1969,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4248,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Two guestrooms across the hall from each other are described as:",
     "choices": [
@@ -2224,7 +1984,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4249,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A 300-room hotel wants to increase RevPAR from $90 to $99 without changing occupancy. The required ADR increase, given current ADR of $150, is closest to:",
     "choices": [
@@ -2239,7 +1999,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4250,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "How is a bed and breakfast (B&B) primarily distinguished from a conventional full-service hotel?",
     "choices": [
@@ -2254,7 +2014,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4251,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A hotel's housekeeping department maintains a par level of three for bath towels. What does this inventory standard indicate?",
     "choices": [
@@ -2269,7 +2029,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4252,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Which financial metric does 'CPOR' (cost per occupied room) measure in lodging operations?",
     "choices": [
@@ -2284,7 +2044,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4253,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A municipality enacts stricter commercial water-efficiency regulations. How would a hotel's engineering department MOST appropriately respond?",
     "choices": [
@@ -2299,7 +2059,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4254,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "Which hotel team would a guest MOST likely contact to arrange a surprise birthday setup in a guestroom?",
     "choices": [
@@ -2314,7 +2074,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4255,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "During check-in, housekeeping notifies the front desk that the guest's assigned room is not yet clean. What should the front desk agent do?",
     "choices": [
@@ -2329,7 +2089,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4256,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "Which metric would BEST indicate whether a hotel is attracting its fair share of bookings compared with nearby competitors?",
     "choices": [
@@ -2344,7 +2104,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4257,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "An analyst reviews monthly metrics for two comparable hotels: Hotel A achieved 90% occupancy at an $80 ADR, while Hotel B achieved 60% occupancy at a $150 ADR. Which conclusion is accurate?",
     "choices": [
@@ -2359,7 +2119,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4258,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Selling",
     "difficulty": "easy",
     "prompt": "What is the primary responsibility of a hotel's sales department?",
     "choices": [
@@ -2374,7 +2134,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4259,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "A conference organizer needs 200 sleeping rooms plus meeting space for three days. The hotel employee who prepares the proposal and negotiates terms is the:",
     "choices": [
@@ -2387,24 +2147,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Sales managers handle group inquiries, prepare proposals covering rates, blocks, and meeting space, and negotiate contracts before handing off to event execution teams."
   },
   {
-    "id": 4260,
-    "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
-    "difficulty": "medium",
-    "prompt": "Why do hotels typically require a credit card guarantee or advance deposit when booking a reservation?",
-    "choices": [
-      "To increase the published rack rate automatically",
-      "To verify guest loyalty status before arrival",
-      "To eliminate third-party commission fees on bookings",
-      "To reduce losses from no-shows and cancellations"
-    ],
-    "correctIndex": 3,
-    "explanation": "Credit card guarantees and advance deposits protect room revenue by enabling the hotel to collect an agreed fee if a guest fails to arrive or cancels past the deadline. They do not waive OTA commissions or alter published rack rates."
-  },
-  {
     "id": 4261,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Pricing",
     "difficulty": "hard",
     "prompt": "A resort’s occupancy is 95 percent in July but 30 percent in January. The general manager wants steadier year-round revenue. The LEAST effective strategy would be:",
     "choices": [
@@ -2419,7 +2164,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4262,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Risk Management",
     "difficulty": "easy",
     "prompt": "Which task belongs on a hotel's routine guestroom preventive maintenance checklist?",
     "choices": [
@@ -2434,7 +2179,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4263,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A current guest requests a two-night stay extension, but the hotel is nearing capacity. How should the front desk agent respond?",
     "choices": [
@@ -2449,7 +2194,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4264,
     "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
+    "category": "Economics",
     "difficulty": "hard",
     "prompt": "A nearby competitor of comparable quality consistently prices rooms $10 lower and achieves higher occupancy. What strategic question should hotel management evaluate FIRST?",
     "choices": [
@@ -2462,24 +2207,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Before reacting to a competitor's $10 discount, management should analyze price elasticity of demand to determine whether matching the rate will generate enough incremental bookings to raise total RevPAR, or whether service differentiation justifies maintaining the premium."
   },
   {
-    "id": 4265,
-    "clusterId": "hospitality-tourism",
-    "category": "Lodging Operations",
-    "difficulty": "easy",
-    "prompt": "The term 'F&B' in hotel operations refers to:",
-    "choices": [
-      "Food and beverage",
-      "Furniture and bedding",
-      "Front and back office",
-      "Franchise and branding"
-    ],
-    "correctIndex": 0,
-    "explanation": "F&B stands for food and beverage, encompassing restaurants, bars, banquets, catering, and room service within the property."
-  },
-  {
     "id": 4266,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "The person who plans menus, supervises the kitchen, and manages culinary staff in a restaurant is the:",
     "choices": [
@@ -2494,7 +2224,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4267,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A restaurant’s food cost is $4,000 and its food sales are $16,000. The food cost percentage is:",
     "choices": [
@@ -2509,7 +2239,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4268,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A menu item sells for $18 with a food cost of $5.40 per plate. Its contribution margin per plate is:",
     "choices": [
@@ -2524,7 +2254,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4269,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "In menu engineering, a dish with high popularity and a low contribution margin is classified as a:",
     "choices": [
@@ -2539,7 +2269,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4270,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "What is the primary purpose of using standardized recipes in a commercial foodservice kitchen?",
     "choices": [
@@ -2554,7 +2284,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4271,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A restaurant tracks how many guests each server serves per shift. This metric primarily supports:",
     "choices": [
@@ -2569,7 +2299,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4272,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "In restaurant operations, the \"front of the house\" refers to",
     "choices": [
@@ -2582,69 +2312,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Front-of-the-house areas include spaces where staff interact directly with guests, such as dining rooms, bars, and host stands. Kitchens, storage areas, and dishwashing stations are part of the back of the house."
   },
   {
-    "id": 4273,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "medium",
-    "prompt": "A quick-service restaurant emphasizes speed and standardization. Which practice BEST fits that model?",
-    "choices": [
-      "Assembly-line production with limited menus and standardized portions",
-      "Tableside preparation of entrées from a trolley",
-      "Wine pairings selected by a sommelier",
-      "Multi-course tasting menus chosen nightly by the chef"
-    ],
-    "correctIndex": 0,
-    "explanation": "Quick service relies on simplified menus, standardized processes, and assembly-line efficiency to deliver fast, consistent, low-cost meals — the opposite of fine-dining techniques."
-  },
-  {
-    "id": 4274,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "hard",
-    "prompt": "A restaurant’s prime cost includes:",
-    "choices": [
-      "Depreciation plus taxes",
-      "Food cost plus labor cost",
-      "Marketing plus utilities",
-      "Rent plus insurance"
-    ],
-    "correctIndex": 1,
-    "explanation": "Prime cost combines food/beverage cost and labor cost — the two largest controllable expenses. Keeping prime cost around 60–65 percent of sales is a common industry target."
-  },
-  {
-    "id": 4275,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "When a guest reports a gluten allergy, the server should",
-    "choices": [
-      "assume grilled proteins are safe without checking",
-      "recommend removing bread from standard menu dishes",
-      "verify safe menu items and flag the ticket",
-      "substitute side items without notifying the kitchen"
-    ],
-    "correctIndex": 2,
-    "explanation": "Servers should confirm gluten-free ingredients with kitchen staff and clearly flag the allergy on the order ticket to prevent cross-contact. Removing visible bread or guessing ingredients does not protect guests with food allergies."
-  },
-  {
-    "id": 4276,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "medium",
-    "prompt": "A bar manager notices beverage cost percentages rising while sales remain flat. Which operational issue should the manager investigate first?",
-    "choices": [
-      "Increased guest orders for bottled water",
-      "Higher utility bills and equipment depreciation",
-      "Higher server tips and overtime wages",
-      "Over-pouring, spillage, and unrecorded complimentary drinks"
-    ],
-    "correctIndex": 3,
-    "explanation": "Beverage cost percentages rise without matching sales revenue when inventory is lost through over-pouring, waste, theft, or unrecorded comps. Labor, utilities, and depreciation affect operating expenses rather than direct liquor cost percentage."
-  },
-  {
     "id": 4277,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "Which type of restaurant service features fully cooked plates assembled in the kitchen and delivered ready to eat?",
     "choices": [
@@ -2659,7 +2329,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4278,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "In family-style restaurant service, food is typically",
     "choices": [
@@ -2674,7 +2344,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4279,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Selling",
     "difficulty": "hard",
     "prompt": "A restaurant owner wants to increase net profit margins without lowering perceived guest value. Which strategy is most effective?",
     "choices": [
@@ -2687,24 +2357,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Menu engineering boosts profit margins by drawing visual attention to high-contribution items and adjusting prices or recipes on underperforming dishes. Cutting portions or across-the-board discounting can hurt perceived value or erode margins."
   },
   {
-    "id": 4280,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "During formal table service of wine, after the host approves the sample taste, the server should pour wine for",
-    "choices": [
-      "the host first, then remaining table guests",
-      "guests ordering red meat entrées before others",
-      "the host's side of the table first",
-      "other guests first, finishing with the host"
-    ],
-    "correctIndex": 3,
-    "explanation": "After the host samples and approves the wine, proper table service etiquette is to pour for the other guests at the table first and finish by filling the host's glass."
-  },
-  {
     "id": 4281,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "How does a cafeteria-style food service operation primarily differ from a buffet?",
     "choices": [
@@ -2719,7 +2374,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4282,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Two guests continue sitting at a table long after finishing dinner during a peak rush. What is the server's most professional response?",
     "choices": [
@@ -2732,24 +2387,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Offering coffee, dessert, or a check inquiry politely maintains hospitality standards while signaling attention to the table. Rushing guests or abruptly clearing water glasses damages guest satisfaction and repeat business."
   },
   {
-    "id": 4283,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "An '86'd' item on a busy night means the item is:",
-    "choices": [
-      "The chef’s favorite",
-      "Discounted by 86 percent",
-      "Sold out or unavailable",
-      "Served extra spicy"
-    ],
-    "correctIndex": 2,
-    "explanation": "Restaurant slang '86' means an item is out of stock or discontinued for service; servers must know 86 lists to avoid promising unavailable dishes."
-  },
-  {
     "id": 4284,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A full-service restaurant chain is evaluating whether to add breakfast hours. Which financial comparison is most critical to this decision?",
     "choices": [
@@ -2762,39 +2402,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "When evaluating a new meal period, management must compare the expected incremental revenue against the additional food, labor, and utility costs required. Fixed sunk costs like annual rent or unrelated dinner data do not measure breakfast profitability."
   },
   {
-    "id": 4285,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "medium",
-    "prompt": "Automated beverage dispensing systems are primarily installed in bars to",
-    "choices": [
-      "standardize drink portions and reduce inventory shrinkage",
-      "encourage guests to order higher-priced top-shelf brands",
-      "increase wholesale discounts from beverage distributors",
-      "eliminate the need for state liquor licenses"
-    ],
-    "correctIndex": 0,
-    "explanation": "Automated beverage control systems measure exact pour volumes to maintain drink consistency, control pour costs, and minimize shrinkage from over-pouring or theft. They do not alter licensing requirements or wholesale pricing."
-  },
-  {
-    "id": 4286,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "Which role acts as the link between the kitchen and the dining room, calling orders and coordinating timing?",
-    "choices": [
-      "Bartender",
-      "Expediter",
-      "Steward",
-      "Cashier"
-    ],
-    "correctIndex": 1,
-    "explanation": "The expediter reads tickets, coordinates when dishes fire, and ensures courses reach tables together and at proper temperature — critical during peak service."
-  },
-  {
     "id": 4287,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A restaurant offers a fixed-price meal with several course choices at one set price. This is commonly called a:",
     "choices": [
@@ -2807,24 +2417,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Prix fixe (table d’hôte) pricing bundles multiple courses into one set price, simplifying ordering and helping the kitchen predict volume, unlike à la carte pricing per item."
   },
   {
-    "id": 4288,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "An à la carte menu prices:",
-    "choices": [
-      "By guest height",
-      "One total price for the entire meal",
-      "Only desserts",
-      "Each item separately"
-    ],
-    "correctIndex": 3,
-    "explanation": "À la carte means each dish carries its own price, letting guests compose their meal — contrasted with prix fixe bundles."
-  },
-  {
     "id": 4289,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Pricing",
     "difficulty": "hard",
     "prompt": "A caterer spends $22 on food per plate. If food must cost at most 30% of the selling price, what is the lowest price per plate the caterer can charge in whole cents?",
     "choices": [
@@ -2839,7 +2434,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4290,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A dishwasher discovers that the chemical sanitizer in the dish machine is below required concentration. What is the proper corrective action?",
     "choices": [
@@ -2854,7 +2449,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4291,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Which method safely thaws frozen poultry in a commercial kitchen?",
     "choices": [
@@ -2867,39 +2462,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Frozen food can be thawed safely under refrigeration at 41°F or lower, submerged under cold running water, in a microwave for immediate cooking, or as part of cooking. Room-temperature thawing, standing water, and hot water allow rapid bacterial growth."
   },
   {
-    "id": 4292,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "medium",
-    "prompt": "Ground beef should be cooked to a minimum internal temperature of:",
-    "choices": [
-      "212°F for one hour",
-      "100°F",
-      "Any temperature if it looks done",
-      "155°F for 15 seconds"
-    ],
-    "correctIndex": 3,
-    "explanation": "FDA Food Code requires ground meats to reach 155°F for 15 seconds because grinding distributes surface bacteria throughout the meat. Color alone is not a reliable indicator."
-  },
-  {
-    "id": 4293,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "hard",
-    "prompt": "Cooked soup must cool from 135°F to 70°F within two hours, then to 41°F within four more hours. If the soup is 90°F after three hours, staff must",
-    "choices": [
-      "discard the soup due to time-temperature abuse",
-      "place it directly into a blast freezer",
-      "transfer it into shallow pans with ice",
-      "reheat it to 165°F and restart cooling"
-    ],
-    "correctIndex": 0,
-    "explanation": "Because the soup failed to reach 70°F within the required two-hour first stage, it experienced time-temperature abuse and must be discarded. Reheating or rapid chilling is only permitted before the two-hour limit expires."
-  },
-  {
     "id": 4294,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "In food service operations, a cycle menu is a menu that",
     "choices": [
@@ -2914,7 +2479,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4295,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A guest returns a dessert because it does not match the menu description. After apologizing sincerely, the server should",
     "choices": [
@@ -2929,7 +2494,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4296,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Which workplace practice most effectively prevents slips and falls in a commercial kitchen?",
     "choices": [
@@ -2944,7 +2509,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4297,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Restaurants establish par stocks and reorder points in their storerooms primarily to",
     "choices": [
@@ -2959,7 +2524,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4298,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A restaurant’s average check was $24 last year and $26 this year while covers rose 10 percent. Total sales growth is closest to:",
     "choices": [
@@ -2972,24 +2537,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Sales = covers × average check. Growth factor = 1.10 × (26/24) ≈ 1.19, so sales grew roughly 19 percent — combining traffic growth with higher per-guest spending."
   },
   {
-    "id": 4299,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "In a large food service operation, the chief steward is primarily responsible for",
-    "choices": [
-      "dining room seating and reservation pacing",
-      "banquet entertainment booking and audiovisual setup",
-      "warewashing, kitchen sanitation, and chemical supplies",
-      "wine list curation and cellar inventory"
-    ],
-    "correctIndex": 2,
-    "explanation": "The chief steward oversees back-of-house sanitation, dishwashing operations, smallwares inventory, and cleaning chemical supplies. Wine curation belongs to the sommelier, while reservations and seating are front-of-house duties."
-  },
-  {
     "id": 4300,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "During an unexpected dinner rush, kitchen ticket times fall significantly behind. What is the manager's best immediate action?",
     "choices": [
@@ -3004,7 +2554,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4301,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A food truck operator selects daily parking sites based on nearby office density and lunchtime foot traffic. This practice demonstrates",
     "choices": [
@@ -3019,7 +2569,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4302,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "Which is an example of a noncommercial food service operation?",
     "choices": [
@@ -3034,7 +2584,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4303,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "Third-party delivery apps generate 25% of a restaurant group's sales but sharply reduce profit margins. Which strategic response best balances volume and profitability?",
     "choices": [
@@ -3047,39 +2597,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Raising delivery-specific menu prices helps offset third-party commission fees, while encouraging direct online orders preserves full margins without abruptly sacrificing the customer reach delivery apps provide."
   },
   {
-    "id": 4304,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "medium",
-    "prompt": "Hospitality establishments require bartenders to check photo identification for guests appearing under a specified age primarily to",
-    "choices": [
-      "verify guest identity before opening credit bar tabs",
-      "control seating turnover during high-volume weekend bar shifts",
-      "collect guest age data for targeted marketing campaigns",
-      "comply with alcohol laws and protect their license"
-    ],
-    "correctIndex": 3,
-    "explanation": "Strict ID verification ensures compliance with laws prohibiting alcohol sales to minors and protects the business from fines, dram-shop liability, and suspension or revocation of its liquor license."
-  },
-  {
-    "id": 4305,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "The term 'covers' in a restaurant refers to:",
-    "choices": [
-      "The number of guests served",
-      "Lids on soup pots",
-      "Insurance policies",
-      "Tablecloths used per shift"
-    ],
-    "correctIndex": 0,
-    "explanation": "A cover is one guest served. Cover counts measure volume and drive forecasting for staffing, purchasing, and prep quantities."
-  },
-  {
     "id": 4306,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A chef creates a new entrée featuring costly imported ingredients. Before adding the dish to the menu, the chef should verify that",
     "choices": [
@@ -3094,7 +2614,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4307,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Two chain restaurants operate with nearly identical menus in different cities. Location A maintains a 12% food cost, while Location B averages 22%. What is the MOST likely cause of this variance?",
     "choices": [
@@ -3107,24 +2627,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "Food cost percentage measures the cost of food sold relative to food sales, so wide variances between similar menus usually stem from portioning discipline, kitchen waste, purchasing prices, or inventory shrinkage. Wage rates, equipment depreciation, utilities, and table turnover affect labor, overhead, or total revenue rather than food cost percentage directly."
   },
   {
-    "id": 4308,
-    "clusterId": "hospitality-tourism",
-    "category": "Food Service",
-    "difficulty": "easy",
-    "prompt": "Which statement about restaurant tipping pools is TRUE?",
-    "choices": [
-      "Tip pools replace hourly minimum wages with fixed commission rates.",
-      "Tip pools allow salaried managers to receive a share of gratuities.",
-      "Tip pools guarantee every restaurant employee an identical daily payout.",
-      "Tip pools distribute gratuities among eligible staff using agreed formulas."
-    ],
-    "correctIndex": 3,
-    "explanation": "A tip pool collects gratuities and redistributes them among eligible service employees according to an agreed-upon formula, such as hours worked or point shares. Tip pooling does not replace base wages, guarantee equal payouts across all roles, or permit salaried managers to take a share of pooled tips."
-  },
-  {
     "id": 4309,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "When a restaurant guest asks a server, 'What is good here?' the server's BEST response demonstrates",
     "choices": [
@@ -3139,7 +2644,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4310,
     "clusterId": "hospitality-tourism",
-    "category": "Food Service",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "Batch cooking—preparing smaller quantities of food throughout service rather than all at once—primarily",
     "choices": [
@@ -3154,7 +2659,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4501,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "A luxury coastal resort notices that its Revenue Per Available Room (RevPAR) increased by 6% over last year, yet its Gross Operating Profit Per Available Room (GOPPAR) declined by 3% during the same period. What most likely explains this divergence?",
     "choices": [
@@ -3167,24 +2672,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "RevPAR measures only gross room revenue per available room, ignoring expenses. GOPPAR subtracts departmental and undistributed operating expenses—including OTA commissions, labor, and amenity costs—from total revenue, so rising acquisition and operating costs can reduce GOPPAR even while RevPAR climbs."
   },
   {
-    "id": 4502,
-    "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
-    "difficulty": "hard",
-    "prompt": "During a major midweek trade show, a convention hotel reaches 98% occupancy on Tuesday and Wednesday nights, while Monday night sits at 42% occupancy. Which revenue management control should the hotel apply to boost Monday occupancy without turning away one-night Monday travelers?",
-    "choices": [
-      "Enforce a two-night minimum stay on all Monday check-ins",
-      "Eliminate corporate negotiated rates for Thursday check-ins",
-      "Increase advance purchase discounts for Wednesday check-ins",
-      "Place a closed-to-arrival restriction on Tuesday check-ins"
-    ],
-    "correctIndex": 3,
-    "explanation": "Applying a closed-to-arrival (CTA) restriction on Tuesday forces guests seeking high-demand Tuesday and Wednesday convention nights to check in on Monday instead, filling the slow Monday shoulder night without turning away one-night Monday travelers."
-  },
-  {
     "id": 4503,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Pricing",
     "difficulty": "medium",
     "prompt": "A business hotel offers an advance-purchase rate that is 20% lower than its Best Available Rate (BAR), provided the guest books at least 14 days ahead and accepts a nonrefundable prepayment policy. What is the primary purpose of these booking conditions?",
     "choices": [
@@ -3199,7 +2689,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4504,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A 300-room resort has 220 rooms forecasted to sell at a transient rate of $240 per night with a $40 variable cost per occupied room. A tour operator requests 100 rooms for that same night at $175 per room. Assuming no ancillary spending, what should the revenue manager consider first when evaluating the group's displacement cost?",
     "choices": [
@@ -3214,7 +2704,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4505,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Pricing",
     "difficulty": "easy",
     "prompt": "A fine-dining restaurant sets the price of its signature dry-aged steak entrée at $68 rather than $67.95, emphasizing its exclusive sourcing and chef preparation. Which pricing strategy is the restaurant primarily using?",
     "choices": [
@@ -3229,7 +2719,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4506,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "While reviewing a restaurant's menu engineering matrix, a food and beverage manager identifies a popular pasta dish that sells in high volume but yields a low dollar contribution margin compared to other entrées. Which pricing or menu adjustment is most appropriate for this item?",
     "choices": [
@@ -3244,7 +2734,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4507,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A boutique hotel lists a standard room on its own website for $200 per night and sells the same room through an online travel agency (OTA) at $200 with an 18% commission. Why should the revenue manager evaluate Net RevPAR alongside standard RevPAR?",
     "choices": [
@@ -3259,7 +2749,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4508,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Pricing",
     "difficulty": "hard",
     "prompt": "An all-inclusive beachfront resort historically bundled airport transfers, non-motorized water sports, and spa access into one daily rate. To capture more consumer surplus while keeping its advertised base rate competitive on metasearch sites, management decides to price spa treatments and private cabanas separately. Which pricing tactic is the resort applying?",
     "choices": [
@@ -3274,7 +2764,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4509,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Pricing",
     "difficulty": "medium",
     "prompt": "Six weeks before a major holiday weekend, a regional theme park hotel reviews its booking pace report and sees that on-the-books (OTB) reservations are 25% ahead of Same Time Last Year (STLY) at the same average rate. Which revenue management action is most appropriate?",
     "choices": [
@@ -3289,7 +2779,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4510,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A historic bed-and-breakfast incurs $12,000 per month in fixed property expenses and $35 in variable housekeeping and breakfast costs per occupied room night. If management prices rooms at $155 per night during the off-season, how many room nights must the property sell each month to break even?",
     "choices": [
@@ -3304,7 +2794,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4511,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Pricing",
     "difficulty": "medium",
     "prompt": "A resort chain advertises a nightly room rate of $189 on search engines, then reveals a mandatory $45 \"destination amenity fee\" only on the final checkout screen before payment. Several state attorneys general challenge this practice as deceptive. What pricing issue does this scenario illustrate?",
     "choices": [
@@ -3319,7 +2809,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4512,
     "clusterId": "hospitality-tourism",
-    "category": "Pricing & Revenue Management",
+    "category": "Pricing",
     "difficulty": "easy",
     "prompt": "A newly opened mountain lodge surveys local competitors' nightly rates and sets its introductory rates 5% below comparable three-star properties in the area. Which pricing approach is the lodge using?",
     "choices": [
@@ -3469,7 +2959,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4522,
     "clusterId": "hospitality-tourism",
-    "category": "Economics",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "A boutique resort developer purchases beachfront land, hires local construction crews, installs commercial kitchen equipment, and coordinates financing to launch the property. Within the four economic factors of production, what role does the developer's risk-taking and coordination primarily represent?",
     "choices": [
@@ -3485,16 +2975,16 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "id": 4523,
     "clusterId": "hospitality-tourism",
     "category": "Business Law",
-    "difficulty": "medium",
-    "prompt": "A luxury boutique hotel posts a statutory notice in every guest room stating that a locked safe is available at the front desk for valuables and limiting the property's liability for items left in rooms. A guest leaves a $4,500 watch on a nightstand, and it disappears after the guest leaves the balcony door unlocked during dinner. Under innkeeper's liability statutes in most U.S. jurisdictions, what primarily determines the hotel's financial liability?",
+    "difficulty": "hard",
+    "prompt": "A local rule limits a hotel’s liability for lost valuables only if the hotel provides a safe and posts the required notice. The hotel has a safe but never posts the notice. What follows under this rule?",
     "choices": [
-      "Whether the hotel strictly followed statutory notice and safe-deposit rules",
-      "Whether the local municipality mandates private security patrol coverage",
-      "Whether the watch was declared on the property's standard check-in form",
-      "Whether the guest purchased supplemental travel insurance before arrival"
+      "The hotel fails to qualify for the liability limit",
+      "The hotel must reimburse every loss in full",
+      "The hotel qualifies because it provided the safe",
+      "The hotel may set its own liability limit"
     ],
     "correctIndex": 0,
-    "explanation": "Under state innkeeper's liability statutes, a hotel can limit its common-law strict liability for lost guest valuables if it provides a secure front-desk safe and posts required statutory notices in strict compliance with state law. Travel insurance, registration declarations, and municipal patrol mandates do not determine statutory innkeeper liability limits."
+    "explanation": "The rule requires both steps. Losing the benefit of a limit does not establish the amount of a guest’s actual loss."
   },
   {
     "id": 4524,
@@ -3510,21 +3000,6 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 1,
     "explanation": "Under Title III of the Americans with Disabilities Act (ADA), only dogs (and in narrow cases miniature horses) individually trained to perform specific tasks directly related to a disability qualify as service animals. Emotional support or comfort animals are not covered by the ADA, so a pet-free hotel may legally decline to admit them under federal ADA rules. Furthermore, hotels may never demand training certificates or charge pet fees for legitimate ADA service animals."
-  },
-  {
-    "id": 4525,
-    "clusterId": "hospitality-tourism",
-    "category": "Business Law",
-    "difficulty": "medium",
-    "prompt": "The owner of a 120-seat independent bistro streams curated playlists from a personal consumer music-subscription account over the dining room speakers to enhance guest ambiance. A representative from a performing rights organization (PRO) contacts the restaurant demanding licensing fees. Which legal principle governs this situation?",
-    "choices": [
-      "Consumer streaming subscriptions automatically cover background dining room audio",
-      "Personal playlists qualify as fair use when played without a separate cover fee",
-      "Playing streamed music in a commercial venue requires public performance licensing",
-      "Small restaurants under 3,750 square feet are exempt from all music copyright fees"
-    ],
-    "correctIndex": 2,
-    "explanation": "Broadcasting or streaming copyrighted music in a commercial restaurant constitutes a public performance under U.S. copyright law and requires licensing from performing rights organizations (such as ASCAP, BMI, or SESAC). Consumer streaming terms prohibit commercial use, the 3,750-square-foot exemption applies only to over-the-air radio or television broadcasts rather than streamed recordings, and ambient dining music does not qualify as fair use."
   },
   {
     "id": 4526,
@@ -3557,54 +3032,9 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "explanation": "A force majeure clause excuses nonperformance only when an enumerated extraordinary event makes performance impossible or illegal. Higher travel costs or reduced attendee demand represent economic hardship rather than impossibility, because flights and the hotel remain operational. Force majeure clauses apply mutually when drafted to cover both parties, and attrition clauses do not override valid force majeure events."
   },
   {
-    "id": 4528,
-    "clusterId": "hospitality-tourism",
-    "category": "Business Law",
-    "difficulty": "hard",
-    "prompt": "A hotel guest slips on a freshly mopped marble lobby floor where staff forgot to place a warning cone, suffering a fractured wrist. Under traditional common-law premises liability, what duty of care did the hotel owe to the guest?",
-    "choices": [
-      "A duty as a social guest to disclose only hazards known to management",
-      "A duty as a business invitee to inspect for and warn of unsafe hazards",
-      "A duty of strict liability guaranteeing complete safety from all falls",
-      "A duty as a licensee to refrain only from willful or reckless injury"
-    ],
-    "correctIndex": 1,
-    "explanation": "Registered hotel guests enter the property for mutual business benefit and are legally classified as business invitees. Property owners owe business invitees the highest standard of ordinary care: actively inspecting the premises to discover dangerous conditions and either repairing them or providing adequate warning. Hotels are not strictly liable insurers of guest safety, and the lower duties owed to licensees or social guests do not apply to paying guests."
-  },
-  {
-    "id": 4529,
-    "clusterId": "hospitality-tourism",
-    "category": "Business Law",
-    "difficulty": "medium",
-    "prompt": "A resort lounge bartender continues serving double cocktails to a visibly slurred, unsteady patron who later drives off the property and causes a serious highway collision. Under state Dram Shop laws, what legal exposure does the resort face?",
-    "choices": [
-      "Exclusive administrative fines limited solely to suspending the lounge's signage",
-      "Immunity from lawsuits because the patron voluntarily chose to operate a vehicle",
-      "Civil liability to injured third parties for serving an obviously intoxicated patron",
-      "Criminal felony charges automatically filed against the resort's general manager"
-    ],
-    "correctIndex": 2,
-    "explanation": "Dram Shop laws impose civil liability on alcohol-serving establishments when staff serve alcohol to an obviously intoxicated person who subsequently injures a third party. While liquor license penalties may also occur, the core legal exposure created by Dram Shop statutes is third-party tort liability rather than automatic felony charges for management or immunity based on patron choice."
-  },
-  {
-    "id": 4530,
-    "clusterId": "hospitality-tourism",
-    "category": "Business Law",
-    "difficulty": "hard",
-    "prompt": "A full-service restaurant pays its servers a sub-minimum cash wage while claiming a federal tip credit under the Fair Labor Standards Act (FLSA). Management proposes creating a mandatory tip pool that distributes 15% of servers' tips to salaried kitchen managers and dishwashers. Why does this proposal violate federal wage-and-hour regulations?",
-    "choices": [
-      "Federal law prohibits mandatory tip pooling in any restaurant claiming tax credits",
-      "Tip pools require unanimous written consent from every tipped front-of-house worker",
-      "Dishwashers may never receive pooled tips regardless of the hourly base wage paid",
-      "Employers claiming a tip credit cannot share tips with managers or kitchen staff"
-    ],
-    "correctIndex": 3,
-    "explanation": "Under the Fair Labor Standards Act (FLSA), managers and supervisors may never receive tips from a tip pool, and when an employer claims a tip credit (paying a sub-minimum direct wage), mandatory tip pools may include only customarily and regularly tipped front-of-house employees—not back-of-house staff such as dishwashers. Back-of-house workers may participate in a tip pool only if the employer pays the full statutory minimum wage without a tip credit."
-  },
-  {
     "id": 4531,
     "clusterId": "hospitality-tourism",
-    "category": "Business Law",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "To speed up express check-outs for corporate travelers, a front-desk supervisor writes guests' full 16-digit credit card numbers, expiration dates, and three-digit CVV security codes on paper backup logs stored in an unlocked drawer. Which compliance standard does this practice directly violate?",
     "choices": [
@@ -3634,7 +3064,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4533,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A boutique coastal inn receives 65% of its reservations through third-party Online Travel Agencies (OTAs) that charge an 18% commission per booking. To shift repeat guests toward its own booking engine without violating standard OTA rate-parity agreements, which promotional tactic should the inn implement?",
     "choices": [
@@ -3649,7 +3079,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4534,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "A historic mountain lodge experiences severe overcrowding, trail erosion, and negative guest reviews every October during peak foliage season, while remaining 30% occupied in April. Instead of cutting October service quality, the marketing director shifts October ad spend into promoting spring wellness retreats and raises minimum-stay requirements for autumn weekends. What marketing strategy is the director applying?",
     "choices": [
@@ -3664,7 +3094,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4535,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A city's Convention and Visitors Bureau (CVB) hosts 18 corporate meeting planners for a three-day, expenses-paid itinerary featuring site inspections of convention hotels, catering tastings, and local venue tours. What promotional tool is the CVB using to attract future group conventions?",
     "choices": [
@@ -3679,7 +3109,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4536,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Promotion",
     "difficulty": "hard",
     "prompt": "A resort group spends $12,000 on a paid social media video campaign promoting weekend spa packages. The campaign generates 480,000 impressions, 9,600 clicks, and $42,000 in trackable package bookings. When evaluating promotional effectiveness for executive leadership, which metric best demonstrates direct revenue efficiency?",
     "choices": [
@@ -3694,7 +3124,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4537,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A destination resort provides a travel influencer with a complimentary four-night stay valued at $2,800 in exchange for posting five Instagram Reels reviewing the property. Under Federal Trade Commission (FTC) endorsement guidelines, what must be included in the influencer's posts?",
     "choices": [
@@ -3709,7 +3139,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4538,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "A cruise line analyzes past booking data and separates travelers into four groups: \"first-time weekend samplers,\" \"multi-cruise loyalty members,\" \"shore-excursion enthusiasts,\" and \"last-minute flash-sale buyers.\" Which primary segmentation base is the cruise line using to tailor its email promotions?",
     "choices": [
@@ -3724,7 +3154,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4539,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "During shoulder season, a downtown theater hotel partners with a nearby symphony hall and an upscale steakhouse to market a \"Curtain & Cuisine\" package featuring two orchestra tickets, a three-course dinner, and a deluxe king room at one combined price. Why is this cooperative package effective for the participating businesses?",
     "choices": [
@@ -3739,7 +3169,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4540,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Promotion",
     "difficulty": "hard",
     "prompt": "After a regional food magazine publishes an unsolicited, glowing feature on a new farm-to-table restaurant's zero-waste kitchen, reservations triple for the next two months. Why does hospitality marketing classify this magazine feature as high-value earned media rather than paid advertising?",
     "choices": [
@@ -3754,7 +3184,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4541,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A national hotel chain redesigns its loyalty program so members who stay 30+ nights annually unlock late check-out, guaranteed room availability, and complimentary suite upgrades, rather than offering only flat point-per-dollar discounts. Which retention objective does this tiered structure primarily support?",
     "choices": [
@@ -3769,7 +3199,7 @@ export const hospitalityQuestions: PracticeQuestion[] = [
   {
     "id": 4542,
     "clusterId": "hospitality-tourism",
-    "category": "Marketing & Promotion",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "Before sending a winter ski-package email to 80,000 loyalty subscribers, a resort's marketing team sends Version A (\"Save 20% on Slope-Side Suites\") to 4,000 randomly selected subscribers and Version B (\"Complimentary Lift Tickets with Your Stay\") to another 4,000 subscribers, then compares booking conversions. Which research technique is the team using?",
     "choices": [
@@ -3846,15 +3276,15 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     "clusterId": "hospitality-tourism",
     "category": "Emotional Intelligence",
     "difficulty": "medium",
-    "prompt": "A banquet server notices a supervisor altering employee timecards by 15 minutes at the end of long shifts to keep labor percentages under budget. When the server politely asks about the adjustment, the supervisor hints that mentioning it to HR could jeopardize weekend shift assignments. What is the most ethically sound and emotionally intelligent action for the server?",
+    "prompt": "A banquet server’s timecard shows a shorter shift than the server worked. The supervisor refuses to correct it. Which action would best support a factual review?",
     "choices": [
-      "Document specific dates objectively and report the issue to human resources",
-      "Confront the supervisor angrily in front of coworkers during setup time",
-      "Adjust personal break times unofficially to recover the unpaid minutes worked",
-      "Accept the adjustment silently to preserve team harmony during busy events"
+      "Compare the department’s labor budget with sales",
+      "Send the dates and recorded hours to human resources",
+      "Ask coworkers to estimate the missing wages",
+      "Request a longer shift on the next schedule"
     ],
-    "correctIndex": 0,
-    "explanation": "Altering worked timecards violates wage law and workplace ethics, and hinting at schedule retaliation creates an improper barrier. Responding with emotional intelligence and integrity means regulating anger, keeping objective factual records, and escalating through proper human-resources channels rather than staying silent, confronting publicly, or taking informal retaliation."
+    "correctIndex": 1,
+    "explanation": "Specific dates and hours let human resources check the discrepancy against the records. A future shift would leave the original discrepancy unresolved."
   },
   {
     "id": 4548,
@@ -3900,5 +3330,335 @@ export const hospitalityQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Active listening—focusing attentively, paraphrasing, and asking clarifying questions—builds trust and reveals the buyer's true priorities (such as reliable shuttle scheduling) so the hotel can solve the root problem rather than unnecessarily cutting room rates. It is not a stalling tactic, blame-shifting tool, or rigid refusal to negotiate."
+  },
+  {
+    "id": 4601,
+    "clusterId": "hospitality-tourism",
+    "category": "Knowledge Management",
+    "difficulty": "medium",
+    "prompt": "One hotel has cut check-in time by changing how staff prepare room keys. Which action would best help sister properties repeat the improvement?",
+    "choices": [
+      "Add a check-in speed goal to each manager’s evaluation",
+      "Display a list of the chain’s fastest front desks",
+      "Publish the tested steps and an example in the chain’s staff library",
+      "Send each property a chart comparing its check-in times"
+    ],
+    "correctIndex": 2,
+    "explanation": "Other properties need the procedure that produced the result. A ranking shows where performance differs but does not tell anyone what to change."
+  },
+  {
+    "id": 4602,
+    "clusterId": "hospitality-tourism",
+    "category": "Knowledge Management",
+    "difficulty": "easy",
+    "prompt": "A resort matches each new concierge with an experienced one to learn which local trips suit different guests. What is the main benefit?",
+    "choices": [
+      "Measuring sales by distribution channel",
+      "Reducing the number of suppliers under contract",
+      "Standardizing the price of local excursions",
+      "Passing along knowledge gained through experience"
+    ],
+    "correctIndex": 3,
+    "explanation": "A mentor can explain subtle cues about guests and local conditions that a brochure leaves out."
+  },
+  {
+    "id": 4603,
+    "clusterId": "hospitality-tourism",
+    "category": "Information Management",
+    "difficulty": "hard",
+    "prompt": "A group reserved 80 rooms for Friday. The hotel’s pickup report lists 53 booked rooms. Seven reservations in that count were just canceled. How many rooms remain in the block if cancellations return to it?",
+    "choices": [
+      "20",
+      "27",
+      "34",
+      "46"
+    ],
+    "correctIndex": 2,
+    "explanation": "The group now has 46 booked rooms. Subtract 46 from the original block of 80 to find the remaining 34."
+  },
+  {
+    "id": 4604,
+    "clusterId": "hospitality-tourism",
+    "category": "Information Management",
+    "difficulty": "medium",
+    "prompt": "A manager wants to forecast staffing for a convention that shifts dates each year. Which comparison would be most useful?",
+    "choices": [
+      "Hourly arrivals during the previous convention",
+      "Annual room revenue from convention guests",
+      "Monthly occupancy for the same month last year",
+      "Daily room rates during the last holiday weekend"
+    ],
+    "correctIndex": 0,
+    "explanation": "Staffing depends on when guests arrive. Matching the event and looking by hour captures a rush that monthly totals obscure."
+  },
+  {
+    "id": 4605,
+    "clusterId": "hospitality-tourism",
+    "category": "Information Management",
+    "difficulty": "medium",
+    "prompt": "A guest receives two confirmations after changing a reservation by phone. What should an agent compare first to tell whether the guest now holds two bookings?",
+    "choices": [
+      "Times the messages were sent",
+      "Room rates on the two messages",
+      "Reservation confirmation numbers",
+      "Names of the booking agents"
+    ],
+    "correctIndex": 2,
+    "explanation": "A change may generate a second email under the same booking number. Different numbers point to separate records that the agent should check."
+  },
+  {
+    "id": 4606,
+    "clusterId": "hospitality-tourism",
+    "category": "Information Management",
+    "difficulty": "easy",
+    "prompt": "Which report should housekeeping consult to identify occupied rooms whose guests plan to leave today?",
+    "choices": [
+      "Forecasted arrivals",
+      "Room revenue by source",
+      "Advance deposits",
+      "Expected departures"
+    ],
+    "correctIndex": 3,
+    "explanation": "Expected departures identify rooms likely to turn over today. The arrivals report describes incoming demand."
+  },
+  {
+    "id": 4607,
+    "clusterId": "hospitality-tourism",
+    "category": "Selling",
+    "difficulty": "medium",
+    "prompt": "A family wants a quiet room and must leave at 5 a.m. Which statement best translates a hotel feature into a benefit for this family?",
+    "choices": [
+      "“Our lobby café opens at six and serves a full breakfast.”",
+      "“Our courtyard rooms have two beds and a desk beside the window.”",
+      "“Our corner suites come with access to the rooftop lounge.”",
+      "“Our courtyard rooms face away from traffic so you can sleep before the early drive.”"
+    ],
+    "correctIndex": 3,
+    "explanation": "The first statement connects room location to the family’s stated need for rest. The other statements list features without making that connection."
+  },
+  {
+    "id": 4608,
+    "clusterId": "hospitality-tourism",
+    "category": "Selling",
+    "difficulty": "medium",
+    "prompt": "A meeting planner says a conference package costs more than a nearby hotel’s quote. Which question should the sales manager ask first?",
+    "choices": [
+      "“Could you move the meeting to a weekday?”",
+      "“Would you sign today for a five percent discount?”",
+      "“Would you prefer to pay in two installments?”",
+      "“Which services does the other quote include?”"
+    ],
+    "correctIndex": 3,
+    "explanation": "Comparing inclusions reveals whether the quotes cover the same services. A discount or schedule change may be unnecessary if one quote excludes equipment."
+  },
+  {
+    "id": 4609,
+    "clusterId": "hospitality-tourism",
+    "category": "Selling",
+    "difficulty": "easy",
+    "prompt": "A traveler has chosen a train ticket. The agent suggests adding a guided walking tour at the destination. Which selling technique is the agent using?",
+    "choices": [
+      "Prospecting",
+      "Cross-selling",
+      "Qualifying",
+      "Trading up"
+    ],
+    "correctIndex": 1,
+    "explanation": "The tour is a separate, complementary purchase. Trading up would involve a higher class of rail ticket."
+  },
+  {
+    "id": 4610,
+    "clusterId": "hospitality-tourism",
+    "category": "Financial Analysis",
+    "difficulty": "hard",
+    "prompt": "A hotel has 160 rooms available. It sells 120 at an average daily rate of $144 and earns $2,400 from meetings. What is room revenue per available room?",
+    "choices": [
+      "$123",
+      "$144",
+      "$164",
+      "$108"
+    ],
+    "correctIndex": 3,
+    "explanation": "Room revenue is 120 × $144, or $17,280. Divide by all 160 available rooms. Including meeting revenue would produce $123."
+  },
+  {
+    "id": 4611,
+    "clusterId": "hospitality-tourism",
+    "category": "Operations",
+    "difficulty": "hard",
+    "prompt": "A tour company has 68 confirmed passengers. Each coach seats 24 people, and one seat on each coach must be reserved for a guide. How many passenger seats will be empty if it uses the fewest possible coaches?",
+    "choices": [
+      "1",
+      "4",
+      "0",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each coach carries 23 passengers. Three coaches provide 69 passenger seats, leaving one empty after 68 bookings."
+  },
+  {
+    "id": 4612,
+    "clusterId": "hospitality-tourism",
+    "category": "Emotional Intelligence",
+    "difficulty": "medium",
+    "prompt": "A guest says a delayed shuttle ruined a long-planned afternoon. Which response demonstrates empathy before the agent starts looking for alternatives?",
+    "choices": [
+      "“We changed the schedule after the bridge closed this morning.”",
+      "“Can you tell me the time printed on your shuttle ticket?”",
+      "“The next driver is about ten minutes from the lobby.”",
+      "“It sounds like you were really counting on that time together.”"
+    ],
+    "correctIndex": 3,
+    "explanation": "Empathy acknowledges the guest’s experience. Checking facts and offering alternatives are useful later, after recognizing the disappointment."
+  },
+  {
+    "id": 4613,
+    "clusterId": "hospitality-tourism",
+    "category": "Entrepreneurship",
+    "difficulty": "medium",
+    "prompt": "A local guide wants to test demand for a new sunrise tour while keeping fixed costs low. Which action best serves both goals?",
+    "choices": [
+      "Buy a vehicle after checking competing fares",
+      "Lease a storefront and post a seasonal schedule",
+      "Offer two paid departures using rented equipment",
+      "Survey residents about their favorite landmarks"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paid departures test actual purchases. Renting equipment limits the commitment if few people sign up."
+  },
+  {
+    "id": 4614,
+    "clusterId": "hospitality-tourism",
+    "category": "Professional Development",
+    "difficulty": "easy",
+    "prompt": "A hotel trainee wants to learn how reservations, housekeeping and the front desk coordinate room assignments. Which development activity would help most?",
+    "choices": [
+      "Attend a workshop on destination marketing",
+      "Complete a course on menu costing",
+      "Rotate through the three departments",
+      "Shadow the banquet sales director"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rotation lets the trainee see what information each department receives and passes along."
+  },
+  {
+    "id": 4615,
+    "clusterId": "hospitality-tourism",
+    "category": "Promotion",
+    "difficulty": "hard",
+    "prompt": "A museum spends $900 on a campaign. Its booking page gets 3,000 visits, 180 ticket orders and 120 first-time buyers from the campaign. What is its cost per new buyer?",
+    "choices": [
+      "$0.30",
+      "$5.00",
+      "$7.50",
+      "$6.00"
+    ],
+    "correctIndex": 2,
+    "explanation": "Divide the $900 cost by the 120 first-time buyers. Dividing by all 180 orders yields the cost per order, which answers a different question."
+  },
+  {
+    "id": 4616,
+    "clusterId": "hospitality-tourism",
+    "category": "Customer Relations",
+    "difficulty": "medium",
+    "prompt": "Several guests say their room-service trays stayed in the hallway after pickup requests. Which measure would tell the manager whether a new dispatch procedure solved the problem?",
+    "choices": [
+      "Number of meals delivered per room",
+      "Number of trays purchased per month",
+      "Average time from ordering to food delivery",
+      "Time from each pickup request to tray removal"
+    ],
+    "correctIndex": 3,
+    "explanation": "The complaint concerns the delay after guests request pickup. Timing that exact interval isolates the part of service that changed."
+  },
+  {
+    "id": 4617,
+    "clusterId": "hospitality-tourism",
+    "category": "Information Management",
+    "difficulty": "hard",
+    "prompt": "A resort’s booking system shows 90 arrivals for Friday. Of those, 12 guests have requested early check-in and 8 have confirmed late arrival. Which figure should the desk use for total expected arrivals?",
+    "choices": [
+      "102",
+      "90",
+      "110",
+      "70"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both special-request groups are already part of the 90 reservations. Adding them again double counts arrivals."
+  },
+  {
+    "id": 4618,
+    "clusterId": "hospitality-tourism",
+    "category": "Communications",
+    "difficulty": "medium",
+    "prompt": "A guest calls about a missing suitcase. Which statement should the desk agent use to close the call after recording the details?",
+    "choices": [
+      "“The concierge desk is open until 8 p.m.”",
+      "“Our drivers return to the hotel throughout the afternoon.”",
+      "“I’ll check with the driver and call you by 3 p.m.”",
+      "“The hotel keeps a log of items left on shuttles.”"
+    ],
+    "correctIndex": 2,
+    "explanation": "A clear next step and a specific follow-up time tell the guest what to expect. General operating information offers no commitment."
+  },
+  {
+    "id": 4619,
+    "clusterId": "hospitality-tourism",
+    "category": "Selling",
+    "difficulty": "hard",
+    "prompt": "A hotel quotes a meeting planner $1,400 for a room including equipment. A competitor quotes $1,150 plus $320 for the same equipment. How much can the planner save by choosing the hotel’s package?",
+    "choices": [
+      "$320",
+      "$250",
+      "$70",
+      "$570"
+    ],
+    "correctIndex": 2,
+    "explanation": "The competitor’s combined charge is $1,470. Compare equivalent packages to find the $70 savings."
+  },
+  {
+    "id": 4620,
+    "clusterId": "hospitality-tourism",
+    "category": "Professional Development",
+    "difficulty": "medium",
+    "prompt": "A tour guide receives conflicting directions from two supervisors about tomorrow’s route. What should the guide do before issuing the itinerary?",
+    "choices": [
+      "Combine both routes into a longer itinerary",
+      "Ask the supervisors to confirm one approved route",
+      "Publish the route that arrived first",
+      "Ask travelers to choose between the two routes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The guide needs agreement from those responsible for the route. Combining plans could change timing and costs without approval."
+  },
+  {
+    "id": 4621,
+    "clusterId": "hospitality-tourism",
+    "category": "Business Law",
+    "difficulty": "medium",
+    "prompt": "A hotel contract states that a group may reduce its 200-room block by 15% without penalty. The group uses 155 rooms. How many rooms fall below the contractual minimum?",
+    "choices": [
+      "30",
+      "45",
+      "25",
+      "15"
+    ],
+    "correctIndex": 3,
+    "explanation": "The group may release 30 rooms, leaving a minimum of 170. Actual use falls 15 rooms short of that minimum."
+  },
+  {
+    "id": 4622,
+    "clusterId": "hospitality-tourism",
+    "category": "Emotional Intelligence",
+    "difficulty": "easy",
+    "prompt": "A visitor becomes frustrated while describing a missed connection. Which response best shows active listening?",
+    "choices": [
+      "“My own trip was delayed last week, too.”",
+      "“You arrived on time, but the gate had changed. Is that right?”",
+      "“The departure board updates every ten minutes.”",
+      "“Would you like a list of tomorrow’s departures?”"
+    ],
+    "correctIndex": 1,
+    "explanation": "Restating the situation and inviting a correction checks understanding before the agent suggests a solution."
   }
 ];

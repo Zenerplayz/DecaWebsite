@@ -9,7 +9,7 @@
     "lint": "eslint src",
     "typecheck": "tsc --noEmit",
     "qa:browser": "node scripts/browser-qa.mjs",
-    "test": "node scripts/audit-questions.mjs && tsx --test scripts/calendar.test.ts"
+    "test": "node scripts/audit-questions.mjs && tsx --test scripts/calendar.test.ts scripts/practice.test.ts"
   },
   "dependencies": {
     "@date-fns/tz": "^1.5.0",

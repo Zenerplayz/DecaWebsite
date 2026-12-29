@@ -19,7 +19,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { CLUSTER_TRACKS, CHAPTER_LINKS } from "@/data/chapter";
-import { getClusterQuestions, practiceQuestions, shuffle } from "@/data/questions";
+import { drawSet, getClusterQuestions, practiceQuestions, shuffle, type ExamLevel } from "@/data/questions";
 import type { PracticeQuestion } from "@/data/types";
 import { PageHeader } from "@/components/PageHeader";
 
@@ -112,6 +112,7 @@ function PracticeContent() {
   );
   const [difficultyFilter, setDifficultyFilter] = useState<DifficultyFilter>("all");
   const [lengthChoice, setLengthChoice] = useState<PracticeLength>(25);
+  const [examLevel, setExamLevel] = useState<ExamLevel>("district");
   const [practiceMode, setPracticeMode] = useState<PracticeMode>("instant");
   const [stage, setStage] = useState<SessionStage>("setup");
 
@@ -239,15 +240,14 @@ function PracticeContent() {
     if (customQuestions) {
       selected = shuffle(customQuestions).map(shuffleChoices);
     } else {
-      const shuffled = shuffle(availablePool).map(shuffleChoices);
-      selected =
-        lengthChoice === "all" ? shuffled : shuffled.slice(0, lengthChoice);
+      selected = drawSet(availablePool, targetSessionCount, examLevel).map(shuffleChoices);
     }
     if (selected.length === 0) return;
 
     startedAt.current = Date.now();
     setSessionQuestions(selected);
-    setSessionTitle(customLabel ?? activeClusterMeta.name);
+    const level = examLevel === "district" ? "District" : "State";
+    setSessionTitle(customLabel ?? (lengthChoice === "all" ? activeClusterMeta.name : `${activeClusterMeta.name} · ${level}`));
     setCurrentIndex(0);
     setAnswers({});
     setElapsedSeconds(0);
@@ -475,18 +475,18 @@ function PracticeContent() {
                       return (
                         <button
                           key={track.slug}
-                      aria-pressed={isSelected}
+                          aria-pressed={isSelected}
                           type="button"
                           onClick={() =>
                             setSelectedCluster(track.slug as ClusterSlug)
                           }
-                          className={`flex flex-col justify-between border p-4 text-left transition-colors ${
+                          className={`flex flex-col border p-4 text-left transition-colors sm:last:odd:col-span-2 ${
                             isSelected
                               ? "border-pine-900 bg-pine-900 text-white"
                               : "border-ink-900/15 bg-stone-50 text-ink-900 hover:border-pine-900"
                           }`}
                         >
-                          <div className="flex items-center justify-between gap-2">
+                          <div className="flex w-full flex-wrap items-center justify-between gap-2">
                             <span
                               className={`font-mono-label text-xs font-semibold ${
                                 isSelected ? "text-gold-400" : "text-gold-600"
@@ -520,22 +520,13 @@ function PracticeContent() {
                           <p className="mt-2 text-base font-bold">
                             {track.name}
                           </p>
-                          <p
-                            className={`mt-1 text-xs leading-relaxed ${
-                              isSelected
-                                ? "text-stone-100/80"
-                                : "text-ink-700"
-                            }`}
-                          >
-                            {track.summary}
-                          </p>
                         </button>
                       );
                     })}
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div className="border border-ink-900/15 bg-white p-5">
                     <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
                       Step 02 · Difficulty
@@ -553,10 +544,10 @@ function PracticeContent() {
                         return (
                           <button
                             key={level.id}
-                        aria-pressed={active}
+                            aria-pressed={active}
                             type="button"
                             onClick={() => setDifficultyFilter(level.id)}
-                            className={`rounded-sm border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                            className={`rounded-sm border px-3 py-2 text-xs font-semibold transition-colors ${
                               active
                                 ? "border-pine-900 bg-pine-900 text-white"
                                 : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
@@ -586,10 +577,10 @@ function PracticeContent() {
                         return (
                           <button
                             key={String(opt.id)}
-                        aria-pressed={active}
+                            aria-pressed={active}
                             type="button"
                             onClick={() => setLengthChoice(opt.id)}
-                            className={`rounded-sm border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                            className={`rounded-sm border px-2.5 py-2 text-xs font-semibold transition-colors ${
                               active
                                 ? "border-pine-900 bg-pine-900 text-white"
                                 : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
@@ -604,14 +595,43 @@ function PracticeContent() {
 
                   <div className="border border-ink-900/15 bg-white p-5">
                     <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-                      Step 04 · Mode
+                      Step 04 · Exam level
+                    </p>
+                    <div className="mt-3 grid grid-cols-2 gap-1.5">
+                      {(["district", "state"] as const).map((level) => (
+                        <button
+                          key={level}
+                          type="button"
+                          disabled={lengthChoice === "all"}
+                          aria-pressed={examLevel === level && lengthChoice !== "all"}
+                          onClick={() => setExamLevel(level)}
+                          className={`rounded-sm border px-3 py-2 text-xs font-semibold disabled:opacity-50 ${
+                            examLevel === level && lengthChoice !== "all"
+                              ? "border-pine-900 bg-pine-900 text-white"
+                              : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
+                          }`}
+                        >
+                          {level === "district" ? "District" : "State"}
+                        </button>
+                      ))}
+                    </div>
+                    <p className="mt-2 text-xs leading-relaxed text-ink-700">
+                      {lengthChoice === "all"
+                        ? "Full bank includes every matching question."
+                        : "Select 100 Qs and All difficulties to match the full exam’s topic mix."}
+                    </p>
+                  </div>
+
+                  <div className="border border-ink-900/15 bg-white p-5">
+                    <p className="font-mono-label text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
+                      Step 05 · Mode
                     </p>
                     <div className="mt-3 grid grid-cols-2 gap-1.5">
                       <button
                         type="button"
                         aria-pressed={practiceMode === "instant"}
-                      onClick={() => setPracticeMode("instant")}
-                        className={`rounded-sm border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                        onClick={() => setPracticeMode("instant")}
+                        className={`rounded-sm border px-2.5 py-2 text-xs font-semibold transition-colors ${
                           practiceMode === "instant"
                             ? "border-pine-900 bg-pine-900 text-white"
                             : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
@@ -625,8 +645,8 @@ function PracticeContent() {
                       <button
                         type="button"
                         aria-pressed={practiceMode === "exam"}
-                      onClick={() => setPracticeMode("exam")}
-                        className={`rounded-sm border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                        onClick={() => setPracticeMode("exam")}
+                        className={`rounded-sm border px-2.5 py-2 text-xs font-semibold transition-colors ${
                           practiceMode === "exam"
                             ? "border-pine-900 bg-pine-900 text-white"
                             : "border-ink-900/15 bg-stone-50 text-ink-700 hover:border-pine-900"
@@ -658,22 +678,6 @@ function PracticeContent() {
                       ? "Feedback after each answer"
                       : "60 minutes for this set"}
                   </p>
-
-                  <div className="mt-5 border-t border-white/15 pt-4">
-                    <p className="font-mono-label text-[11px] uppercase tracking-wider text-stone-200/75 mb-2.5">
-                      Topics in the question bank ({categoriesInPool.length})
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {categoriesInPool.map((area) => (
-                        <span
-                          key={area}
-                          className="rounded-sm bg-pine-950/90 border border-white/15 px-2.5 py-1 text-[11px] text-stone-100"
-                        >
-                          {area}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
 
                   <button
                     type="button"
@@ -716,6 +720,22 @@ function PracticeContent() {
                       </button>
                     </div>
                   )}
+
+                  <details className="mt-5 border-t border-white/15 pt-4">
+                    <summary className="cursor-pointer font-mono-label text-[11px] uppercase tracking-wider text-stone-200/75 mb-2.5">
+                      Topics ({categoriesInPool.length})
+                    </summary>
+                    <div className="flex flex-wrap gap-1.5">
+                      {categoriesInPool.map((area) => (
+                        <span
+                          key={area}
+                          className="rounded-sm bg-pine-950/90 border border-white/15 px-2.5 py-1 text-[11px] text-stone-100"
+                        >
+                          {area}
+                        </span>
+                      ))}
+                    </div>
+                  </details>
                 </div>
               </div>
             </div>
@@ -738,14 +758,18 @@ function PracticeContent() {
                 <div className="border border-ink-900/15 bg-white">
                   {/* Card Top Bar */}
                   <div className="flex flex-wrap items-center justify-between gap-3 bg-pine-900 px-5 py-3.5 text-white">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="rounded-sm bg-gold-500 px-2 py-0.5 font-mono-label text-[11px] font-bold uppercase tracking-wider text-pine-950">
-                        {currentQuestion.category}
-                      </span>
-                      <span className="rounded-sm border border-white/20 px-2 py-0.5 font-mono-label text-[11px] uppercase text-stone-100">
-                        {currentQuestion.difficulty}
-                      </span>
-                    </div>
+                    {practiceMode === "instant" ? (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="rounded-sm bg-gold-500 px-2 py-0.5 font-mono-label text-[11px] font-bold uppercase tracking-wider text-pine-950">
+                          {currentQuestion.category}
+                        </span>
+                        <span className="rounded-sm border border-white/20 px-2 py-0.5 font-mono-label text-[11px] uppercase text-stone-100">
+                          {currentQuestion.difficulty}
+                        </span>
+                      </div>
+                    ) : (
+                      <span className="text-sm font-semibold">Exam</span>
+                    )}
                     <span className="font-mono-label text-xs font-semibold text-stone-200">
                       {practiceMode === "exam" && <span className="lg:hidden">{formatSeconds(remainingExamSeconds)} left · </span>}
                       Question {String(currentIndex + 1).padStart(2, "0")} /{" "}
@@ -807,13 +831,13 @@ function PracticeContent() {
                             onClick={() => selectAnswer(currentQuestion, idx)}
                             className={`group flex w-full items-center justify-between gap-4 border p-4 text-left transition-colors ${cardClasses}`}
                           >
-                            <div className="flex items-start gap-3.5">
+                            <div className="flex min-w-0 items-start gap-3.5">
                               <span
                                 className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-sm border font-mono-label text-xs font-bold transition-colors ${badgeClasses}`}
                               >
                                 {OPTION_LETTERS[idx]}
                               </span>
-                              <span className="text-sm sm:text-base font-medium leading-snug pt-0.5">
+                              <span className="min-w-0 [overflow-wrap:anywhere] text-sm sm:text-base font-medium leading-snug pt-0.5">
                                 {choice}
                               </span>
                             </div>
@@ -1203,7 +1227,7 @@ function PracticeContent() {
                         aria-pressed={reviewFilter === tab.id}
                         type="button"
                         onClick={() => setReviewFilter(tab.id)}
-                        className={`rounded-sm border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                        className={`rounded-sm border px-3 py-2 text-xs font-semibold transition-colors ${
                           reviewFilter === tab.id
                             ? "border-pine-900 bg-pine-900 text-white"
                             : "border-ink-900/15 bg-white text-ink-700 hover:border-pine-900"

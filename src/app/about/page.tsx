@@ -34,7 +34,7 @@ export default function AboutPage() {
               What we do at meetings
             </h2>
             <p className="text-sm leading-relaxed text-ink-700">
-              At meetings, we cover everything from how a role-play works to exam tips and tricks. Our officers walk you through a case, explain what judges look for and share ways to narrow down answer choices.
+              We cover various topics at meetings.
             </p>
             <div className="grid grid-cols-2 gap-3 pt-2">
               <div className="border border-ink-900/15 bg-white p-4">

@@ -73,12 +73,12 @@ export default function CompetePage() {
               which has a different focus from the Marketing exam. Use the official
               event list for sample exams and guidelines.
             </p>
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-6">
               {CLUSTER_TRACKS.map((cluster) => (
                 <Link
                   key={cluster.slug}
                   href={`/compete/practice?cluster=${cluster.slug}`}
-                  className="group flex flex-col justify-between border border-ink-900/15 bg-white p-6 hover:border-pine-900 transition-colors"
+                  className="group flex flex-col justify-between border border-ink-900/15 bg-white p-6 hover:border-pine-900 transition-colors sm:max-lg:last:col-span-2 lg:col-span-2 lg:[&:nth-last-child(-n+2)]:col-span-3"
                 >
                   <div>
                     <span className="font-mono-label text-xs font-semibold text-gold-600">
@@ -87,9 +87,6 @@ export default function CompetePage() {
                     <h3 className="mt-2 text-lg font-bold text-ink-900">
                       {cluster.name}
                     </h3>
-                    <p className="mt-2 text-sm text-ink-700 leading-relaxed">
-                      {cluster.summary}
-                    </p>
                   </div>
                   <div className="mt-5 flex items-center justify-between border-t border-stone-200 pt-3 text-xs font-semibold text-pine-900">
                     <span>Practice {cluster.shortName}</span>

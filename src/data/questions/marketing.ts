@@ -4,7 +4,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5101,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Marketing",
     "difficulty": "easy",
     "prompt": "A beverage company decides to redesign its packaging, adjust its price, run a new ad campaign, and place the product in more stores. Together, these decisions are known as the:",
     "choices": [
@@ -19,22 +19,22 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5102,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Marketing",
     "difficulty": "easy",
-    "prompt": "Which of the following is one of the four Ps of the marketing mix?",
+    "prompt": "A bakery keeps the same recipes, prices and ads but begins selling through grocery stores. Which element of the marketing mix changed?",
     "choices": [
-      "People",
+      "Promotion",
+      "Price",
       "Place",
-      "Planning",
-      "Profit"
+      "Product"
     ],
-    "correctIndex": 1,
-    "explanation": "The four Ps are product, price, place, and promotion. Place refers to how and where the product is distributed to customers."
+    "correctIndex": 2,
+    "explanation": "Selling through grocers changes where customers can buy the bread. That is a distribution decision, also called place."
   },
   {
     "id": 5103,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A smartphone is newly released, sales grow quickly, then level off for several years, and finally decline as newer models replace it. The sequence described is the:",
     "choices": [
@@ -49,7 +49,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5104,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "During which stage of the product life cycle do sales typically increase rapidly while competitors begin entering the market?",
     "choices": [
@@ -64,7 +64,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5105,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Marketing",
     "difficulty": "medium",
     "prompt": "A business that adopts the marketing orientation bases its decisions primarily on:",
     "choices": [
@@ -79,7 +79,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5106,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "Dividing a market into groups based on age, income, gender, or family size is an example of which type of segmentation?",
     "choices": [
@@ -94,7 +94,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5107,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "A gym targets customers by dividing its market into people who value convenience, people who want elite training, and people who seek a social atmosphere. This approach is best classified as:",
     "choices": [
@@ -109,7 +109,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5108,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "The specific group of consumers a company designs its product and marketing program to reach is called the:",
     "choices": [
@@ -124,7 +124,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5109,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "A shoe brand consistently markets itself as the durable boot ‘built for hard work.’ In consumers’ minds, the brand occupies a distinct place relative to competitors. This is known as:",
     "choices": [
@@ -139,7 +139,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5110,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A shopper buys the same brand of toothpaste every time without comparing alternatives because past purchases have been satisfying. This behavior illustrates:",
     "choices": [
@@ -154,7 +154,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5111,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "The first stage in the consumer decision-making process is generally:",
     "choices": [
@@ -169,7 +169,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5112,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "After buying an expensive laptop, a customer second-guesses whether she made the right choice after seeing an ad for a rival model. This feeling is known as:",
     "choices": [
@@ -184,7 +184,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5113,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A consumer who buys a luxury handbag mainly because it signals status and fits her self-image is being influenced primarily by which factor?",
     "choices": [
@@ -199,7 +199,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5114,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A cereal brand places its product at eye level and uses bright packaging so shoppers notice it among dozens of options. This tactic relates most directly to which consumer behavior concept?",
     "choices": [
@@ -214,7 +214,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5115,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Customer Relations",
     "difficulty": "hard",
     "prompt": "A coffee shop introduces a frequent-buyer rewards program. From a consumer behavior standpoint, the primary purpose of the program is to:",
     "choices": [
@@ -229,7 +229,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5116,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "Marketers studying reference groups are examining how a consumer’s buying decisions are affected by:",
     "choices": [
@@ -244,7 +244,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5117,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "An unplanned, spur-of-the-moment candy purchase at a checkout counter is best described as:",
     "choices": [
@@ -259,7 +259,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5118,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "Segmenting consumers into light users, heavy users, and non-users of a product is an example of which segmentation base?",
     "choices": [
@@ -274,7 +274,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5119,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "A marketer reads government census reports and industry publications to estimate market size. This is an example of gathering:",
     "choices": [
@@ -289,7 +289,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5120,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Which research method involves asking a small group of target customers open-ended questions in a guided discussion?",
     "choices": [
@@ -304,7 +304,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5121,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Before launching a new snack flavor nationwide, a company sells it in three test cities and tracks results. This step is best described as:",
     "choices": [
@@ -319,7 +319,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5122,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A key advantage of surveys over focus groups is that surveys generally:",
     "choices": [
@@ -334,7 +334,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5123,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A researcher watches how shoppers move through a store and which displays stop them, recording behavior directly rather than asking questions. This method is called:",
     "choices": [
@@ -349,7 +349,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5124,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "A retail manager wants fresh data on why customers stopped shopping at the store. Which source would be classified as primary data?",
     "choices": [
@@ -364,17 +364,17 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5125,
     "clusterId": "marketing",
-    "category": "Market Research",
-    "difficulty": "easy",
-    "prompt": "In market research, a hypothesis is best defined as:",
+    "category": "Marketing-Information Management",
+    "difficulty": "medium",
+    "prompt": "Before testing a new checkout, a researcher states that offering guest checkout will reduce abandoned orders. What has the researcher developed?",
     "choices": [
-      " A tentative statement that can be tested with evidence",
-      "A list of survey respondents",
-      "A proven conclusion about the market",
-      "The final recommendation to management"
+      "A hypothesis",
+      "An observation",
+      "A sampling frame",
+      "A research finding"
     ],
     "correctIndex": 0,
-    "explanation": "A hypothesis is an unproven, testable prediction that guides the design of the research and is confirmed or rejected by the data."
+    "explanation": "The researcher has made a prediction that can be tested. A finding comes from the results of the test."
   },
   {
     "id": 5126,
@@ -424,7 +424,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5129,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "If a retailer pays $40 for a jacket and applies a markup of 50% on cost, the selling price will be:",
     "choices": [
@@ -484,7 +484,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5133,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "The difference between a product’s selling price and its cost is known as:",
     "choices": [
@@ -544,7 +544,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5137,
     "clusterId": "marketing",
-    "category": "Promotion",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A promotional mix element that relies on direct, face-to-face interaction with prospective buyers is:",
     "choices": [
@@ -709,7 +709,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5148,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Of the 2,000 visitors to an online store last week, 60 made a purchase. The site’s conversion rate was:",
     "choices": [
@@ -724,7 +724,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5149,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "An e-mail campaign records 500 opens out of 10,000 delivered messages. The open rate is:",
     "choices": [
@@ -739,7 +739,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5150,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "On social media, likes, shares, comments, and saves divided by total followers or impressions measure the account’s:",
     "choices": [
@@ -754,7 +754,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5151,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "hard",
     "prompt": "A brand partners with a popular content creator who posts authentic product reviews to the creator’s own audience. This digital tactic is best described as:",
     "choices": [
@@ -769,7 +769,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5152,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "Improving website content and structure so pages rank higher in organic search results is known as:",
     "choices": [
@@ -784,7 +784,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5153,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "A company uses customer relationship management (CRM) software primarily to:",
     "choices": [
@@ -891,50 +891,35 @@ export const marketingQuestions: PracticeQuestion[] = [
     "clusterId": "marketing",
     "category": "Economics",
     "difficulty": "easy",
-    "prompt": "At the equilibrium price in a competitive market:",
+    "prompt": "At a price of $18, shoppers want 400 tickets and the theater offers 400. Which condition describes this market at $18?",
     "choices": [
-      "Quantity demanded exceeds quantity supplied",
       "Quantity supplied exceeds quantity demanded",
-      "Marginal cost exceeds market price",
-      "Quantity demanded equals quantity supplied"
+      "Quantity demanded equals quantity supplied",
+      "Marginal cost exceeds the selling price",
+      "Quantity demanded exceeds quantity supplied"
     ],
-    "correctIndex": 3,
-    "explanation": "At equilibrium, buyers want to buy exactly as many units as sellers offer at that price. Excess demand creates a shortage. Excess supply creates a surplus."
-  },
-  {
-    "id": 5161,
-    "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
-    "difficulty": "easy",
-    "prompt": "Marketing is best defined as the process of:",
-    "choices": [
-      "Creating, communicating, and delivering value to satisfy customer needs profitably",
-      "Selling as many units as possible regardless of customer fit",
-      "Setting prices higher than all competitors",
-      "Manufacturing products at the lowest possible cost"
-    ],
-    "correctIndex": 0,
-    "explanation": "Marketing centers on understanding customer needs and creating, communicating, and delivering offerings that provide value while meeting business goals."
+    "correctIndex": 1,
+    "explanation": "The quantities buyers and sellers choose match, so the market clears. Ticket counts alone cannot establish marginal cost."
   },
   {
     "id": 5162,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
-    "difficulty": "easy",
-    "prompt": "Which of the following is NOT one of the four Ps of the marketing mix?",
+    "category": "Marketing",
+    "difficulty": "medium",
+    "prompt": "A manufacturer can sell every unit it produces. Management focuses on increasing output and cutting unit costs before considering new customer preferences. Which orientation does this illustrate?",
     "choices": [
-      "Price",
-      "Process",
-      "Promotion",
-      "Product"
+      "Production",
+      "Market",
+      "Societal marketing",
+      "Selling"
     ],
-    "correctIndex": 1,
-    "explanation": "The four Ps are product, price, place, and promotion. Process is part of the extended services marketing mix, not the classic four Ps."
+    "correctIndex": 0,
+    "explanation": "The emphasis is on efficient output. A selling orientation would emphasize persuading people to buy existing inventory."
   },
   {
     "id": 5163,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A company’s sales divided by total industry sales for the same period measures its:",
     "choices": [
@@ -949,7 +934,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5164,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A firm that sells steel coils to auto manufacturers operates primarily in which type of market?",
     "choices": [
@@ -964,7 +949,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5165,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Economics",
     "difficulty": "easy",
     "prompt": "The value a product provides by being available where and when customers want it is called:",
     "choices": [
@@ -979,7 +964,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5166,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A toy company divides its market into infants, toddlers, school-age children, and tweens. This is an example of segmenting by:",
     "choices": [
@@ -994,7 +979,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5167,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A snow-blower manufacturer advertises heavily only in northern states. This reflects which segmentation base?",
     "choices": [
@@ -1009,7 +994,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5168,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "Targeting one small, well-defined group of customers with specialized products is known as:",
     "choices": [
@@ -1024,7 +1009,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5169,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "The set of benefits a brand promises to deliver to customers is called its:",
     "choices": [
@@ -1037,24 +1022,9 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "A value proposition summarizes why customers should buy the brand — the benefits and value it promises relative to alternatives."
   },
   {
-    "id": 5170,
-    "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
-    "difficulty": "easy",
-    "prompt": "In a SWOT analysis, strengths and weaknesses are:",
-    "choices": [
-      "External trends beyond company control",
-      "Internal factors within the organization",
-      "Macroeconomic forces shaping industry demand",
-      "Competitive threats from rival firms"
-    ],
-    "correctIndex": 1,
-    "explanation": "In a SWOT analysis, strengths and weaknesses are internal attributes and capabilities within the company's control. Opportunities and threats represent external trends, macroeconomic forces, and competitive pressures outside the firm."
-  },
-  {
     "id": 5171,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "Offering one product to the entire market with a single marketing mix is called:",
     "choices": [
@@ -1069,7 +1039,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5172,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A written document that outlines a company’s marketing objectives, strategies, and tactics for a specific period is a:",
     "choices": [
@@ -1084,7 +1054,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5173,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A running-shoe company notices that some buyers want racing performance while others want everyday comfort, so it develops two separate product lines with distinct ads for each. This strategy is:",
     "choices": [
@@ -1099,7 +1069,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5174,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "‘For busy parents who need healthy meals fast, Brand X frozen dinners offer restaurant-quality taste in five minutes.’ This sentence is best described as a:",
     "choices": [
@@ -1114,7 +1084,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5175,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Marketing",
     "difficulty": "medium",
     "prompt": "A bank surveys customers before designing a new mobile app so the features match what users actually want. This reflects which business philosophy?",
     "choices": [
@@ -1129,7 +1099,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5176,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A rising trend of consumers preferring plant-based foods would be classified in a SWOT analysis as a(n):",
     "choices": [
@@ -1144,7 +1114,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5177,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Two coffee shops sell similar drinks at similar prices, but one wins loyal customers by offering baristas who remember names and orders. Its advantage is based on:",
     "choices": [
@@ -1159,7 +1129,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5178,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "Which situation best illustrates possession utility?",
     "choices": [
@@ -1174,7 +1144,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5179,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "A software firm sells accounting systems directly to corporate finance departments. Compared with consumer marketing, the firm should expect:",
     "choices": [
@@ -1189,7 +1159,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5180,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A furniture maker begins offering customizable fabrics and finishes chosen online by each buyer. This move toward tailoring products to individual customers is known as:",
     "choices": [
@@ -1204,7 +1174,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5181,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "For a segment to be worth targeting, it must be large enough to be profitable. Marketers describe such a segment as:",
     "choices": [
@@ -1219,7 +1189,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5182,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A new competitor opens across the street from an independent bookstore. In a SWOT analysis, this event is classified as a:",
     "choices": [
@@ -1234,7 +1204,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5183,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "A heritage luxury watch brand wants to attract younger consumers without alienating loyal older buyers. The most strategically sound approach is to:",
     "choices": [
@@ -1249,7 +1219,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5184,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "Ranking the steps of target marketing in order, the correct sequence is:",
     "choices": [
@@ -1264,7 +1234,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5185,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "A cereal maker identifies two distinct segments—health-conscious adults and busy parents—but its current product appeals weakly to both. The strongest strategic response is to:",
     "choices": [
@@ -1279,7 +1249,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5186,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "New privacy laws restrict how apps collect user data. For a digital advertiser, this change belongs to which marketing environment factor?",
     "choices": [
@@ -1294,7 +1264,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5187,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "Customers view Brand A as indistinguishable from lower-priced competitors, yet Brand A charges 20% more and sales are declining. The root problem is most likely:",
     "choices": [
@@ -1309,7 +1279,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5188,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "A sporting-goods chain analyzes industry reports and finds pickleball equipment sales growing 30% annually while tennis gear stagnates. Shifting shelf space toward pickleball is an example of acting on:",
     "choices": [
@@ -1324,7 +1294,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5189,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Marketing",
     "difficulty": "hard",
     "prompt": "A beverage company labels its bottles 'eco-friendly' even though the packaging is not recyclable. Beyond regulatory penalties, the greatest marketing risk is:",
     "choices": [
@@ -1339,7 +1309,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5190,
     "clusterId": "marketing",
-    "category": "Marketing Fundamentals",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A regional airline finds its frequent-business-traveler segment is highly profitable but shrinking, while leisure travel is growing rapidly. The most balanced strategic response is to:",
     "choices": [
@@ -1354,7 +1324,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5191,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Selling",
     "difficulty": "easy",
     "prompt": "The stages of the consumer decision-making process, in order, are:",
     "choices": [
@@ -1369,7 +1339,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5192,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "Motivation, perception, learning, attitudes, and personality are all classified as which type of influence on buying behavior?",
     "choices": [
@@ -1384,7 +1354,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5193,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A consumer’s family, friends, coworkers, and social media communities affect purchases as:",
     "choices": [
@@ -1399,7 +1369,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5194,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "Routine purchases such as toothpaste or gasoline typically involve which level of decision making?",
     "choices": [
@@ -1414,7 +1384,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5195,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "The tendency to remember information that supports existing beliefs and forget the rest is called:",
     "choices": [
@@ -1429,7 +1399,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5196,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "In Maslow’s hierarchy, which need level motivates a consumer to buy a home security system primarily for protection?",
     "choices": [
@@ -1444,7 +1414,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5197,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A lasting evaluation — good or bad — of a person, object, or idea that guides buying is called a(n):",
     "choices": [
@@ -1459,7 +1429,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5198,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A college student researching laptops reads expert reviews, compares specifications online, and asks friends for advice before buying. This extensive information search indicates he views the purchase as:",
     "choices": [
@@ -1474,7 +1444,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5199,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "An auto dealership sends new car buyers a thank-you note and a complimentary first service appointment. The primary behavioral goal is to:",
     "choices": [
@@ -1489,7 +1459,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5200,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A teen buys sneakers because his favorite athlete endorses them. This illustrates the influence of:",
     "choices": [
@@ -1504,7 +1474,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5201,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "Two shoppers see the same store display, but only one notices it because she is actively shopping for that product type. This difference is best explained by:",
     "choices": [
@@ -1519,7 +1489,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5202,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A shopper consistently researches best-value options and enjoys comparing product specifications before buying. Which consumer decision-making style does this illustrate?",
     "choices": [
@@ -1534,7 +1504,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5203,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "Buying a bouquet of flowers because a friend is in the hospital is an example of a purchase driven by:",
     "choices": [
@@ -1549,7 +1519,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5204,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A marketer analyzing cultural influences on consumer behavior is primarily examining:",
     "choices": [
@@ -1564,7 +1534,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5205,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "After seeing repeated ads for a pain reliever, a shopper reaches for that brand automatically at the pharmacy. Repetition creating familiarity illustrates:",
     "choices": [
@@ -1579,7 +1549,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5206,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Selling",
     "difficulty": "hard",
     "prompt": "A retailer notices customers who buy grills also frequently buy grill covers in the same trip. Designing displays that pair these items exploits which behavioral insight?",
     "choices": [
@@ -1594,7 +1564,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5207,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "A firm discovers that dissatisfied customers rarely complain directly but quietly switch brands and warn friends. The most important managerial implication is to:",
     "choices": [
@@ -1609,7 +1579,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5208,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "Compared with purchasing a $3 candy bar, purchasing a $30,000 automobile typically involves:",
     "choices": [
@@ -1624,7 +1594,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5209,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "An energy-drink brand wants to overcome negative attitudes among health-conscious consumers. Which marketing action addresses those attitudes most directly?",
     "choices": [
@@ -1639,7 +1609,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5210,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A supermarket places premium wines near the entrance so early impressions elevate perceptions of the whole store. This leverages which perceptual effect?",
     "choices": [
@@ -1654,7 +1624,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5211,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "The set of brands a consumer actually considers when solving a problem is called the:",
     "choices": [
@@ -1669,7 +1639,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5212,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Word-of-mouth recommendations strongly influence consumer purchasing decisions primarily because buyers view them as:",
     "choices": [
@@ -1684,7 +1654,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5213,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A consumer’s way of life expressed through activities, interests, and opinions describes his or her:",
     "choices": [
@@ -1699,7 +1669,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5214,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "When a business handles a customer's product return poorly, the resulting dissatisfaction most directly threatens the firm through:",
     "choices": [
@@ -1714,7 +1684,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5215,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A consumer trusts a brand because ‘everyone I know uses it.’ Her judgment is being shaped mostly by:",
     "choices": [
@@ -1729,7 +1699,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5216,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "Which factor represents a situational influence on a consumer's buying behavior?",
     "choices": [
@@ -1744,7 +1714,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5217,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A shopper selects the second-cheapest gift to avoid overspending without appearing stingy. This compromise choice best reflects:",
     "choices": [
@@ -1759,7 +1729,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5218,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "Analytics reveal that many streaming subscribers cancel immediately after finishing one popular series. Which data-driven retention strategy addresses this churn most effectively?",
     "choices": [
@@ -1774,7 +1744,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5219,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "Marketers segmenting ‘early adopters’ from ‘laggards’ are classifying consumers by:",
     "choices": [
@@ -1789,7 +1759,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5220,
     "clusterId": "marketing",
-    "category": "Consumer Behavior",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "Research shows that business travelers prioritize high-speed Wi-Fi while leisure families prioritize recreational amenities. Sending identical promotional messages to both segments will most likely:",
     "choices": [
@@ -1804,7 +1774,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5221,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "What is the first step in the marketing research process?",
     "choices": [
@@ -1819,22 +1789,22 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5222,
     "clusterId": "marketing",
-    "category": "Market Research",
-    "difficulty": "easy",
-    "prompt": "A random sample is one in which:",
+    "category": "Marketing-Information Management",
+    "difficulty": "medium",
+    "prompt": "A retailer numbers every loyalty member and uses a random number generator to draw 200 distinct numbers, each equally likely. Which sampling method is this?",
     "choices": [
-      "The largest customers are interviewed exclusively",
-      "Every member of the population has an equal chance of being selected",
-      "Only volunteers are surveyed",
-      "Researchers choose respondents they find convenient"
+      "Systematic",
+      "Simple random",
+      "Convenience",
+      "Stratified"
     ],
     "correctIndex": 1,
-    "explanation": "Random sampling gives each population member equal selection probability, allowing results to be generalized with known confidence."
+    "explanation": "Every possible group of 200 members has the same chance of selection. A systematic sample would select members at a fixed interval after a random start."
   },
   {
     "id": 5223,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "How does qualitative marketing research primarily differ from quantitative marketing research?",
     "choices": [
@@ -1849,7 +1819,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5224,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Sales invoices, website analytics, and loyalty-card purchase histories are examples of:",
     "choices": [
@@ -1864,7 +1834,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5225,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "A survey asks customers, 'Don't you agree our award-winning service is the best in town?' This question is flawed because it introduces:",
     "choices": [
@@ -1879,7 +1849,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5226,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "A marketing information system (MIS) is best described as an organized process for:",
     "choices": [
@@ -1894,7 +1864,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5227,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Before commissioning a costly primary study, a marketing team should review existing sources because secondary data is generally:",
     "choices": [
@@ -1909,7 +1879,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5228,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A restaurant mails satisfaction surveys to 500 recent diners, but only 40 return completed forms. What is the primary methodological concern with these results?",
     "choices": [
@@ -1924,7 +1894,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5229,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "In an A/B test, landing page Version B achieves a 5% conversion rate compared with 3% for Version A. What should the marketing analyst conclude?",
     "choices": [
@@ -1939,7 +1909,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5230,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A retailer wants cause-and-effect evidence that a redesigned checkout layout speeds up transactions. Which research method is most appropriate?",
     "choices": [
@@ -1954,7 +1924,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5231,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Net Promoter Score (NPS) is calculated using a 0–10 rating scale that asks customers:",
     "choices": [
@@ -1969,7 +1939,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5232,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Mystery shoppers who pose as ordinary customers to evaluate service quality are conducting:",
     "choices": [
@@ -1984,7 +1954,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5233,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A survey finds average satisfaction of 4.2 out of 5 with a margin of error of ±0.4. This means management can be confident the true average falls between:",
     "choices": [
@@ -1999,7 +1969,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5234,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "A restaurant chain tests a new menu item in 20 randomly selected locations and compares sales lift against 20 matched control stores. What is the primary purpose of the control group?",
     "choices": [
@@ -2014,7 +1984,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5235,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "A manager rejects a study showing his strategy is failing, calling the researcher incompetent. This illustrates which barrier to using research effectively?",
     "choices": [
@@ -2029,7 +1999,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5236,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "After surveying 100 students at one university, a researcher concludes that 78% of U.S. consumers prefer Brand X. What is the primary flaw in this conclusion?",
     "choices": [
@@ -2044,7 +2014,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5237,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "Big-data analytics creates value for marketing decision makers primarily by:",
     "choices": [
@@ -2059,7 +2029,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5238,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "Eight participants in a focus group react enthusiastically to a new product concept, prompting management to skip quantitative testing and launch nationally. What is the greatest risk of this decision?",
     "choices": [
@@ -2074,7 +2044,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5239,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Data collected specifically for the current research problem through surveys or experiments is called:",
     "choices": [
@@ -2089,7 +2059,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5240,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Open-ended survey questions are useful when researchers want to:",
     "choices": [
@@ -2104,7 +2074,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5241,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Which activity best describes a firm's competitive intelligence efforts?",
     "choices": [
@@ -2119,7 +2089,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5242,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Why does a mall intercept survey often produce biased market research results?",
     "choices": [
@@ -2134,7 +2104,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5243,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "What is the primary purpose of conducting a marketing tracking study?",
     "choices": [
@@ -2149,7 +2119,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5244,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A researcher cross-tabulates purchase frequency against age groups. What does this analysis help identify?",
     "choices": [
@@ -2164,7 +2134,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5245,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Which research insight is conjoint analysis specifically designed to uncover?",
     "choices": [
@@ -2179,7 +2149,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5246,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "Online panel data show heavy users skew older, contradicting the team’s assumption that teens dominate. The professional response is to:",
     "choices": [
@@ -2194,7 +2164,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5247,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "A firm needs market input for a product launch decision due in two weeks. Between a rapid online survey and a slower, richer in-person study, which choice is most defensible?",
     "choices": [
@@ -2209,7 +2179,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5248,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Why do researchers pilot-test a questionnaire on a small group before launching the full survey?",
     "choices": [
@@ -2224,7 +2194,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5249,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Syndicated research services sell standardized data, such as retail scanner sales, to many subscribing companies. Their advantage is:",
     "choices": [
@@ -2239,7 +2209,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5250,
     "clusterId": "marketing",
-    "category": "Market Research",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "Pre-launch survey results indicate 60% purchase intent for a new product, yet actual first-year adoption reaches only 15%. What best explains this gap?",
     "choices": [
@@ -2254,7 +2224,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5251,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A product’s core benefit — what the buyer is really purchasing, such as ‘rest’ from a hotel room — is called the:",
     "choices": [
@@ -2269,7 +2239,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5252,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "Warranties, delivery, and customer support that surround a product are part of the:",
     "choices": [
@@ -2284,7 +2254,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5253,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "Goods bought frequently with minimal effort, such as bread or soap, are classified as:",
     "choices": [
@@ -2299,7 +2269,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5254,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A name, term, symbol, or design that identifies a seller’s products and distinguishes them from competitors is a:",
     "choices": [
@@ -2314,7 +2284,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5255,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "The added value a brand name gives a product beyond its functional benefits is called:",
     "choices": [
@@ -2329,7 +2299,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5256,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "How are company profits typically characterized during the introduction stage of the product life cycle?",
     "choices": [
@@ -2344,7 +2314,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5257,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "In the maturity stage of the product life cycle, marketers most commonly emphasize:",
     "choices": [
@@ -2359,7 +2329,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5258,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A group of related products sold under one brand by one company is called a:",
     "choices": [
@@ -2372,24 +2342,9 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "A product line is a set of closely related items — such as a shampoo brand in several sizes and formulas."
   },
   {
-    "id": 5259,
-    "clusterId": "marketing",
-    "category": "Product & Brand Management",
-    "difficulty": "easy",
-    "prompt": "Packaging performs all of the following functions EXCEPT:",
-    "choices": [
-      "Promoting the brand at the point of sale",
-      "Communicating information",
-      "Setting statutory interest rates",
-      "Protecting the product"
-    ],
-    "correctIndex": 2,
-    "explanation": "Packaging protects, informs, and promotes; setting interest rates is a governmental function unrelated to packaging."
-  },
-  {
     "id": 5260,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "An automaker adds a luxury, higher-priced trim to its established mid-market sedan line. Which product-mix strategy does this illustrate?",
     "choices": [
@@ -2404,7 +2359,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5261,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A cereal brand launches an oat milk using the same brand name. This strategy is:",
     "choices": [
@@ -2419,7 +2374,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5262,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Products sold under a retailer’s own brand name, manufactured by another company, are known as:",
     "choices": [
@@ -2434,7 +2389,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5263,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A company modifies its app’s interface based on user complaints. In product terms this is a:",
     "choices": [
@@ -2449,7 +2404,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5264,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Finding new users, new uses, or more usage per occasion for an existing product is called:",
     "choices": [
@@ -2464,7 +2419,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5265,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A firm decides to phase out a failing product gradually while still serving loyal customers. This strategy is called:",
     "choices": [
@@ -2479,7 +2434,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5266,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Which condition creates the greatest risk that a new brand extension will fail?",
     "choices": [
@@ -2494,7 +2449,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5267,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "Industry sales have plateaued, margins are narrowing, and several weaker competitors have exited the category. Which strategy offers the strongest long-term advantage?",
     "choices": [
@@ -2509,7 +2464,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5268,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "A well-known fast-food brand licenses its name to a third-party frozen dinner line with inconsistent quality. What is the most likely long-term outcome?",
     "choices": [
@@ -2524,7 +2479,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5269,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A product manager must allocate a constrained budget across a growth-stage product, a mature cash generator, and a declining item. Which portfolio strategy is most sound?",
     "choices": [
@@ -2539,7 +2494,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5270,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "A consumer brand discovers unauthorized counterfeit versions of its flagship product on online marketplaces. Beyond pursuing legal remedies, what is the most effective brand-protection step?",
     "choices": [
@@ -2554,7 +2509,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5271,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A product purchased infrequently after careful comparison of quality, price, and style across stores — like furniture — is a:",
     "choices": [
@@ -2569,7 +2524,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5272,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "Life insurance and burial plots, which consumers do not think about buying until prompted, are examples of:",
     "choices": [
@@ -2584,7 +2539,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5273,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Adding more varieties within the existing price range of a line — say, three new flavors at the same $4 price — is called:",
     "choices": [
@@ -2599,7 +2554,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5274,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "Maintaining a consistent visual look, tone, and message across packaging, advertising, retail displays, and social media primarily builds:",
     "choices": [
@@ -2614,7 +2569,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5275,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A snack food manufacturer reformulates its top-selling chips to remove artificial dyes in response to buyer feedback. This product modification primarily aims to:",
     "choices": [
@@ -2629,7 +2584,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5276,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "Two brands co-develop and jointly sell a limited-edition product bearing both names. This tactic is called:",
     "choices": [
@@ -2644,7 +2599,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5277,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "A technology firm continues supplying a low-margin legacy accessory because longtime enterprise clients still rely on it. What is the strongest strategic justification for keeping the item?",
     "choices": [
@@ -2659,7 +2614,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5278,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "The total group of all product lines a company offers is its:",
     "choices": [
@@ -2674,7 +2629,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5279,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A logo that cannot be spoken — only recognized visually — is called a:",
     "choices": [
@@ -2689,7 +2644,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5280,
     "clusterId": "marketing",
-    "category": "Product & Brand Management",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "Sales data reveal that a mid-tier model's new feature cannibalizes 30% of a firm's higher-margin flagship sales while generating minimal incremental demand. What should management do first?",
     "choices": [
@@ -2704,7 +2659,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5281,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "The path a product travels from producer to final consumer is called the:",
     "choices": [
@@ -2719,7 +2674,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5282,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "A farmer selling produce directly to consumers at a farmers market uses which channel?",
     "choices": [
@@ -2734,7 +2689,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5283,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "What is the primary role of a wholesaler within a traditional distribution channel?",
     "choices": [
@@ -2749,7 +2704,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5284,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "Distributing a product through every available outlet willing to carry it is called:",
     "choices": [
@@ -2764,7 +2719,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5285,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "Granting only one dealer per territory the right to sell a product is:",
     "choices": [
@@ -2777,24 +2732,9 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "Exclusive distribution limits outlets to preserve prestige and control, common for luxury cars and high-end brands."
   },
   {
-    "id": 5286,
-    "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
-    "difficulty": "easy",
-    "prompt": "Physical distribution includes all of the following activities EXCEPT:",
-    "choices": [
-      "Controlling inventory levels",
-      "Developing advertising copy",
-      "Coordinating freight shipping",
-      "Managing warehouse storage"
-    ],
-    "correctIndex": 1,
-    "explanation": "Physical distribution (logistics) encompasses the storage, handling, and movement of goods, including warehousing, freight shipping, and inventory control. Developing advertising copy is a promotional communications function rather than a physical distribution activity."
-  },
-  {
     "id": 5287,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A manufacturer sells through both its own online store and independent retail partners. This approach is called:",
     "choices": [
@@ -2809,7 +2749,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5288,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "Retailers complain that the manufacturer’s new direct-to-consumer website undercuts their prices. This situation illustrates:",
     "choices": [
@@ -2824,7 +2764,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5289,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "Two dealers of the same brand in neighboring towns compete aggressively on price. This is an example of:",
     "choices": [
@@ -2839,7 +2779,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5290,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "What is the primary objective of a just-in-time (JIT) inventory system?",
     "choices": [
@@ -2854,7 +2794,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5291,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A luxury watchmaker uses selective distribution rather than intensive distribution primarily because controlled availability:",
     "choices": [
@@ -2867,24 +2807,9 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "Selective distribution limits a product to carefully chosen retailers to preserve prestige and support higher margins. Intensive distribution maximizes market coverage, which can dilute a luxury brand's image."
   },
   {
-    "id": 5292,
-    "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
-    "difficulty": "medium",
-    "prompt": "Cross-docking in warehousing means:",
-    "choices": [
-      "Storing all goods for at least 90 days",
-      "Splitting warehouses between two companies permanently",
-      "Inspecting every item twice before sale",
-      "Moving incoming goods directly to outbound trucks with minimal storage"
-    ],
-    "correctIndex": 3,
-    "explanation": "Cross-docking speeds flow and cuts storage costs by transferring goods almost immediately from receiving to shipping."
-  },
-  {
     "id": 5293,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A producer takes over its former distributor’s operations. This move toward the supply source’s customer side is called:",
     "choices": [
@@ -2899,7 +2824,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5294,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "An e-commerce retailer promises two-day nationwide delivery. To fulfill this commitment profitably, its most critical logistics investment is:",
     "choices": [
@@ -2914,7 +2839,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5295,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "hard",
     "prompt": "A supplier requires retailers to purchase its slow-moving product line to obtain allocations of its top-selling item. This channel practice is known as:",
     "choices": [
@@ -2929,7 +2854,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5296,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "hard",
     "prompt": "A total distribution cost analysis shows overnight air preserves sales but erodes margins, whereas ocean freight cuts expenses but increases stockouts. The optimal logistics strategy:",
     "choices": [
@@ -2944,7 +2869,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5297,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "Retailers charge manufacturers fees for prominent shelf space, known as:",
     "choices": [
@@ -2957,24 +2882,9 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "Slotting allowances pay for shelf placement, reflecting retailers’ power over scarce display space."
   },
   {
-    "id": 5298,
-    "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
-    "difficulty": "medium",
-    "prompt": "Omnichannel retailing differs from simple multichannel retailing because it:",
-    "choices": [
-      "Focuses exclusively on physical stores",
-      "Integrates all channels so customers move seamlessly among them",
-      "Uses only one channel at a time",
-      "Operates each channel completely independently"
-    ],
-    "correctIndex": 1,
-    "explanation": "Omnichannel unifies inventory, pricing, and experience across store, web, and app so channels complement rather than compete."
-  },
-  {
     "id": 5299,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "Offering buy-online-pickup-in-store (BOPIS) primarily benefits omnichannel retailers by:",
     "choices": [
@@ -2989,7 +2899,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5300,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A broker differs from a merchant wholesaler primarily because a broker:",
     "choices": [
@@ -3004,7 +2914,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5301,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A retailer calculates an inventory turnover ratio of 4, compared with an industry benchmark of 8. This variance most likely indicates:",
     "choices": [
@@ -3019,7 +2929,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5302,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "A manufacturer signs exclusive-dealing agreements requiring distributors to carry only its brand. Under antitrust law, courts are most likely to uphold this arrangement when it:",
     "choices": [
@@ -3034,7 +2944,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5303,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Order processing, from purchase order to delivery confirmation, affects customer satisfaction most directly through:",
     "choices": [
@@ -3049,7 +2959,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5304,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "Shipping crude oil by pipeline and fresh-cut flowers by airfreight illustrates that transportation mode selection depends primarily on:",
     "choices": [
@@ -3064,7 +2974,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5305,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "In a vendor-managed inventory (VMI) system, replenishment works because the:",
     "choices": [
@@ -3079,7 +2989,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5306,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "hard",
     "prompt": "A luxury cosmetics brand discovers genuine products being sold by unauthorized discount retailers (gray-market diversion). The most effective initial response is to:",
     "choices": [
@@ -3094,7 +3004,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5307,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "In supply chain management, reverse logistics refers to:",
     "choices": [
@@ -3109,7 +3019,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5308,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "For low-priced convenience items such as chewing gum or bottled water, the most appropriate market-exposure strategy is:",
     "choices": [
@@ -3124,7 +3034,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5309,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "Opening a regional warehouse adds $500,000 in annual fixed costs while saving $700,000 in freight and $200,000 in lost-sale stockouts. Based on total cost analysis, the firm should:",
     "choices": [
@@ -3139,7 +3049,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5310,
     "clusterId": "marketing",
-    "category": "Distribution & Channel Management",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "In e-commerce fulfillment, a drop-shipping arrangement occurs when the:",
     "choices": [
@@ -3167,21 +3077,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "In the short run, price must at least cover variable cost; below that, every sale deepens the loss."
   },
   {
-    "id": 5312,
-    "clusterId": "marketing",
-    "category": "Pricing",
-    "difficulty": "easy",
-    "prompt": "Cost-plus pricing calculates price by:",
-    "choices": [
-      "Matching the highest competitor’s price",
-      "Surveying customer willingness to pay",
-      "Dividing total industry revenue by market share",
-      "Adding a desired markup percentage to unit cost"
-    ],
-    "correctIndex": 3,
-    "explanation": "Cost-plus is simple and guarantees margin over cost, though it ignores demand and competition."
-  },
-  {
     "id": 5313,
     "clusterId": "marketing",
     "category": "Pricing",
@@ -3199,7 +3094,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5314,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "In pricing analysis, the break-even point in units is calculated by dividing:",
     "choices": [
@@ -3229,7 +3124,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5316,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "If fixed costs are $20,000, price is $50, and variable cost is $30 per unit, the break-even volume is:",
     "choices": [
@@ -3244,7 +3139,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5317,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A retailer pays $60 for a lamp and wants a 40% markup on the selling price. The retail price should be:",
     "choices": [
@@ -3304,7 +3199,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5321,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An invoice with credit terms of '2/10, net 30' allows the buyer to take a:",
     "choices": [
@@ -3319,7 +3214,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5322,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A firm cuts price 10% on a product whose contribution margin is 25%. To keep total contribution dollars constant, unit volume must rise approximately:",
     "choices": [
@@ -3334,7 +3229,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5323,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Economics",
     "difficulty": "hard",
     "prompt": "Two competing airlines repeatedly cut fares on the same route until both operate at a loss. This outcome illustrates the risk of:",
     "choices": [
@@ -3379,7 +3274,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5326,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "In business-to-business sales contracts, FOB (Free On Board) shipping terms primarily specify:",
     "choices": [
@@ -3420,21 +3315,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Under the Robinson-Patman Act, price differentials offered to competing business buyers are legally defensible when justified by measurable cost savings in manufacturing, sale, or delivery. Arbitrary discounts or rewards unrelated to cost efficiencies or good-faith competitive matching create legal risk."
-  },
-  {
-    "id": 5329,
-    "clusterId": "marketing",
-    "category": "Pricing",
-    "difficulty": "medium",
-    "prompt": "Value-based pricing sets price according to:",
-    "choices": [
-      "Customers’ perceived value of the benefits received",
-      "Whatever the nearest competitor charged last year",
-      "Government-mandated formulas",
-      "The manufacturer’s historical costs plus inflation"
-    ],
-    "correctIndex": 0,
-    "explanation": "Value-based pricing starts with what customers will pay given the benefits delivered, then manages costs to protect margin."
   },
   {
     "id": 5330,
@@ -3482,21 +3362,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "Reference pricing works because shoppers judge whether an offer is a good deal by comparing the current price against an internal price memory or an advertised external benchmark. Retailers use posted regular prices or competitor comparisons to frame value perceptions."
   },
   {
-    "id": 5333,
-    "clusterId": "marketing",
-    "category": "Pricing",
-    "difficulty": "easy",
-    "prompt": "In retail pricing, markup is defined as:",
-    "choices": [
-      "the difference between selling price and cost",
-      "a manufacturer rebate issued after final purchase",
-      "the percentage reduction from a list price",
-      "total sales revenue minus all operating expenses"
-    ],
-    "correctIndex": 0,
-    "explanation": "Markup represents the amount added to a product's cost to arrive at its selling price, and it is commonly expressed as a percentage of cost or selling price. By contrast, a percentage reduction from list price describes a markdown, and revenue minus operating expenses reflects profit."
-  },
-  {
     "id": 5334,
     "clusterId": "marketing",
     "category": "Pricing",
@@ -3529,7 +3394,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5336,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "A manufacturer provides suggested retail prices, while retailers retain legal authority to set final prices. A supplier that threatens to drop dealers for discounting too deeply risks violating:",
     "choices": [
@@ -3540,21 +3405,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Resale price maintenance involves vertical agreements or coercive pressure between a manufacturer and independent channel resellers to control minimum retail prices. While suppliers may issue suggested retail prices, threatening to terminate discounting dealers can trigger antitrust scrutiny under vertical price-restraint rules."
-  },
-  {
-    "id": 5337,
-    "clusterId": "marketing",
-    "category": "Pricing",
-    "difficulty": "medium",
-    "prompt": "A supplier using freight-absorption pricing:",
-    "choices": [
-      "pays shipping charges to compete in distant markets",
-      "requires buyers to pay shipping from the factory",
-      "charges every customer an identical flat delivery fee",
-      "sets regional shipping rates by predetermined delivery zones"
-    ],
-    "correctIndex": 0,
-    "explanation": "Under freight-absorption pricing, the seller absorbs part or all of the actual transportation cost to keep total landed prices competitive with local suppliers in distant territories. Charging a flat fee to all buyers describes uniform delivered pricing, while making buyers pay from the plant describes FOB origin pricing."
   },
   {
     "id": 5338,
@@ -3574,7 +3424,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5339,
     "clusterId": "marketing",
-    "category": "Pricing",
+    "category": "Economics",
     "difficulty": "hard",
     "prompt": "Because industrial demand is derived from final consumer demand, a 20% decline in new-vehicle sales means automotive steel suppliers should anticipate:",
     "choices": [
@@ -3724,7 +3574,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5349,
     "clusterId": "marketing",
-    "category": "Promotion",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "Comparative advertising that names a rival must be careful to avoid:",
     "choices": [
@@ -3814,7 +3664,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5355,
     "clusterId": "marketing",
-    "category": "Promotion",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "Following a safety-related product recall, effective crisis communication best practice requires a company to:",
     "choices": [
@@ -3874,7 +3724,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5359,
     "clusterId": "marketing",
-    "category": "Promotion",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "What does attribution modeling in digital advertising attempt to determine?",
     "choices": [
@@ -3900,21 +3750,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Word-of-mouth marketing grows when satisfied customers share memorable experiences or earn rewards through referral programs. Banner ads, distribution expansion, and trade pricing are firm-controlled tactics rather than customer-driven advocacy."
-  },
-  {
-    "id": 5361,
-    "clusterId": "marketing",
-    "category": "Promotion",
-    "difficulty": "easy",
-    "prompt": "Frequency in media planning refers to:",
-    "choices": [
-      "The average number of times a person sees the message",
-      "The number of products in the line",
-      "The total number of different people exposed once",
-      "The speed of delivery trucks"
-    ],
-    "correctIndex": 0,
-    "explanation": "Reach counts unique people exposed; frequency measures repetition per person — both drive effective awareness."
   },
   {
     "id": 5362,
@@ -3945,21 +3780,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 2,
     "explanation": "Native advertising blends with the host platform's editorial look, feel, and format so it feels less disruptive than banner or pop-up ads. Despite matching surrounding content, native ads must still include clear sponsorship disclosures."
-  },
-  {
-    "id": 5364,
-    "clusterId": "marketing",
-    "category": "Promotion",
-    "difficulty": "medium",
-    "prompt": "In sales promotion, what is a premium?",
-    "choices": [
-      "A cash refund mailed after submitting purchase proof",
-      "A fee manufacturers pay retailers for shelf placement",
-      "A temporary price reduction printed on package labels",
-      "An item offered free or low-cost with purchase"
-    ],
-    "correctIndex": 3,
-    "explanation": "A premium is merchandise offered free or at a reduced cost as an extra incentive for buying a product, such as a bonus gift with purchase. Slotting allowances, price-off labels, and mail-in rebates are distinct promotional tools."
   },
   {
     "id": 5365,
@@ -4039,7 +3859,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5370,
     "clusterId": "marketing",
-    "category": "Promotion",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "An advertising campaign earns creative awards and high brand recall, yet market share remains flat. What should marketers examine next?",
     "choices": [
@@ -4129,7 +3949,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5376,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "Why does post-sale service quality strongly influence a business's future revenue?",
     "choices": [
@@ -4159,7 +3979,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5378,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "How does consultative selling differ from transactional selling?",
     "choices": [
@@ -4174,7 +3994,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5379,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "In objection handling, what are the three steps of the feel-felt-found technique?",
     "choices": [
@@ -4219,7 +4039,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5382,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "Which behavior best demonstrates active listening during a sales conversation?",
     "choices": [
@@ -4234,7 +4054,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5383,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "Mid-presentation, a sales representative realizes the proposed product cannot meet the prospect's compliance requirement. What should the representative do?",
     "choices": [
@@ -4249,7 +4069,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5384,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Human Resources Management",
     "difficulty": "hard",
     "prompt": "Sales quotas are primarily established by management to:",
     "choices": [
@@ -4279,7 +4099,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5386,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "Nonverbal communication significantly affects a sales interaction because:",
     "choices": [
@@ -4324,7 +4144,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5389,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "Just before signing a contract, a buyer requests a steep, unapproved discount. What is the strongest professional response?",
     "choices": [
@@ -4335,21 +4155,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 0,
     "explanation": "Protecting price integrity preserves profit margins and brand value while keeping the deal collaborative. Offering value-based trade-offs—such as modified payment terms, delivery schedules, or feature scope—addresses budget concerns constructively."
-  },
-  {
-    "id": 5390,
-    "clusterId": "marketing",
-    "category": "Selling",
-    "difficulty": "hard",
-    "prompt": "Territory design that assigns reps based on customer potential rather than geography alone aims to:",
-    "choices": [
-      "Concentrate all accounts in one city",
-      "Equalize earning opportunity and workload so effort aligns with market value",
-      "Eliminate the need for sales managers",
-      "Ensure every rep drives the fewest miles possible regardless of revenue"
-    ],
-    "correctIndex": 1,
-    "explanation": "Balanced territories keep motivation high and coverage complete by matching effort opportunity across assignments."
   },
   {
     "id": 5391,
@@ -4365,21 +4170,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 2,
     "explanation": "Tailored demos prove claimed benefits in the buyer’s own context, making value concrete and memorable."
-  },
-  {
-    "id": 5392,
-    "clusterId": "marketing",
-    "category": "Selling",
-    "difficulty": "medium",
-    "prompt": "The summary close works by:",
-    "choices": [
-      "Ending meetings without next steps",
-      "Comparing prices across five competitors aloud",
-      "Listing every objection ever raised",
-      "Restating agreed-upon benefits before asking for the order"
-    ],
-    "correctIndex": 3,
-    "explanation": "Summarizing confirmed points of agreement builds momentum toward a natural request for the purchase decision."
   },
   {
     "id": 5393,
@@ -4414,7 +4204,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5395,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Ethical selling requires that claims made to customers be:",
     "choices": [
@@ -4444,7 +4234,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5397,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Professional Development",
     "difficulty": "hard",
     "prompt": "A salesperson generates abundant qualified leads but experiences a sharp drop between product demonstrations and closed sales. Which coaching focus is most appropriate?",
     "choices": [
@@ -4459,7 +4249,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5398,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "Focusing on customer lifetime value (CLV) encourages salespeople to:",
     "choices": [
@@ -4474,7 +4264,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5399,
     "clusterId": "marketing",
-    "category": "Selling",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "Before contacting a prospect, reviewing their website, LinkedIn profile, and recent news is part of:",
     "choices": [
@@ -4504,7 +4294,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5401,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "Pay-per-click (PPC) advertising charges the advertiser only when:",
     "choices": [
@@ -4519,7 +4309,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5402,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "How do organic search engine results differ from paid search results?",
     "choices": [
@@ -4534,7 +4324,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5403,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "How is click-through rate (CTR) calculated for an online advertisement?",
     "choices": [
@@ -4549,7 +4339,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5404,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "Who is the primary audience targeted by digital retargeting (remarketing) campaigns?",
     "choices": [
@@ -4564,7 +4354,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5405,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "How does audience segmentation primarily improve email marketing performance?",
     "choices": [
@@ -4579,7 +4369,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5406,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A landing page promoted by a digital ad campaign records a 75% bounce rate. What does this metric most likely indicate?",
     "choices": [
@@ -4594,7 +4384,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5407,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An e-commerce company has a customer acquisition cost (CAC) of $80 and an average customer lifetime value (CLV) of $60. What does this indicate about the business?",
     "choices": [
@@ -4609,7 +4399,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5408,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "How does search engine marketing (SEM) differ from search engine optimization (SEO)?",
     "choices": [
@@ -4624,7 +4414,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5409,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "How does content marketing primarily attract and retain target customers?",
     "choices": [
@@ -4639,7 +4429,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5410,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Why do marketers prioritize an influencer's engagement rate over total follower count?",
     "choices": [
@@ -4654,7 +4444,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5411,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "As browsers phase out third-party cookies, digital advertisers increasingly rely on:",
     "choices": [
@@ -4669,7 +4459,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5412,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "To draw statistically valid conclusions from a digital A/B test, a marketer must ensure that:",
     "choices": [
@@ -4684,7 +4474,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5413,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "Marketing automation platforms create value for businesses primarily by:",
     "choices": [
@@ -4699,7 +4489,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5414,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "User-generated content (UGC) is valuable to marketers primarily because it:",
     "choices": [
@@ -4714,7 +4504,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5415,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "The primary objective of conversion rate optimization (CRO) is:",
     "choices": [
@@ -4729,7 +4519,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5416,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "hard",
     "prompt": "Last-click attribution systematically undervalues which campaign types?",
     "choices": [
@@ -4744,7 +4534,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5417,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "Key performance indicators (KPIs) should be chosen so that they:",
     "choices": [
@@ -4759,7 +4549,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5418,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "Social listening tools assist marketing teams primarily by:",
     "choices": [
@@ -4774,7 +4564,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5419,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "An online retailer drives strong traffic through paid ads, but 80% of shoppers abandon their carts. Which action addresses the root issue most effectively?",
     "choices": [
@@ -4789,7 +4579,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5420,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "In an affiliate marketing program, businesses typically compensate external partners:",
     "choices": [
@@ -4804,7 +4594,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5421,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "A call to action (CTA) on a promotional landing page is most effective when it:",
     "choices": [
@@ -4819,7 +4609,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5422,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "Mobile geo-targeting allows advertisers to deliver promotional messages based on a consumer's:",
     "choices": [
@@ -4834,7 +4624,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5423,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "A company's short-form video earns millions of organic views, yet website referrals remain minimal. Which marketing element is most likely missing?",
     "choices": [
@@ -4849,7 +4639,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5424,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "In digital marketing, responsive web design ensures that a website:",
     "choices": [
@@ -4864,7 +4654,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5425,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "Under strict data privacy regulations such as the GDPR, marketers must generally obtain:",
     "choices": [
@@ -4879,7 +4669,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5426,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A social media platform updates its algorithm, cutting a brand's organic reach in half. What is the most resilient long-term marketing response?",
     "choices": [
@@ -4894,7 +4684,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5427,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "When integrated into a company's digital customer experience, chatbots are most effective for:",
     "choices": [
@@ -4909,7 +4699,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5428,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Two campaigns cost $10,000 each. Campaign A generates $30,000 in attributed revenue; Campaign B generates $45,000. Campaign B’s ROAS is:",
     "choices": [
@@ -4924,7 +4714,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5429,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "A business launches a branded hashtag campaign encouraging customers to share product photos. The primary goal of this tactic is to:",
     "choices": [
@@ -4939,7 +4729,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5430,
     "clusterId": "marketing",
-    "category": "Digital Marketing",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "In web analytics, metrics such as average dwell time and scroll depth are classified as:",
     "choices": [
@@ -4984,7 +4774,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5433,
     "clusterId": "marketing",
-    "category": "Economics",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "According to the law of supply, a supply curve typically slopes upward because higher market prices:",
     "choices": [
@@ -4995,21 +4785,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 0,
     "explanation": "Higher prices raise potential revenue and profit per unit, giving producers an incentive to supply larger quantities to the market. Rising market prices do not lower input costs, mandate subsidies, or increase consumer demand."
-  },
-  {
-    "id": 5434,
-    "clusterId": "marketing",
-    "category": "Economics",
-    "difficulty": "easy",
-    "prompt": "Gross domestic product (GDP) measures the:",
-    "choices": [
-      "Net difference between national merchandise exports and total imports",
-      "Total value of final domestic goods and services produced",
-      "Combined net profit earned by domestic firms each year",
-      "Average disposable income earned by households across a nation"
-    ],
-    "correctIndex": 1,
-    "explanation": "Gross domestic product (GDP) measures the total market value of all final goods and services produced within a country's borders during a given period. Corporate profits, household income, and net exports represent narrower components rather than total domestic output."
   },
   {
     "id": 5435,
@@ -5209,7 +4984,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5448,
     "clusterId": "marketing",
-    "category": "Economics",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "When unemployment rises sharply, the most prudent near-term strategy for a discretionary home décor retailer is to:",
     "choices": [
@@ -5220,36 +4995,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Rising unemployment reduces household disposable income and weakens demand for discretionary goods. Highlighting value and shifting inventory toward accessible price points helps retain budget-conscious shoppers without taking on risky fixed-cost expansion."
-  },
-  {
-    "id": 5449,
-    "clusterId": "marketing",
-    "category": "Economics",
-    "difficulty": "easy",
-    "prompt": "Profit is calculated as:",
-    "choices": [
-      "Total revenue minus total costs",
-      "Assets minus liabilities minus equity",
-      "Total sales plus total expenses",
-      "Units sold times variable cost"
-    ],
-    "correctIndex": 0,
-    "explanation": "Profit is what remains after subtracting all costs from revenue — the fundamental measure of business viability."
-  },
-  {
-    "id": 5450,
-    "clusterId": "marketing",
-    "category": "Economics",
-    "difficulty": "medium",
-    "prompt": "Purchasing power declines when:",
-    "choices": [
-      "Wages rise faster than prices",
-      "Inflation rises faster than incomes",
-      "Taxes are cut substantially",
-      "Productivity improves dramatically"
-    ],
-    "correctIndex": 1,
-    "explanation": "When prices outpace earnings, each dollar buys less, shrinking real consumption capacity even if nominal pay is stable."
   },
   {
     "id": 5451,
@@ -5269,7 +5014,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5452,
     "clusterId": "marketing",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Interest rates rise significantly. Which business decision becomes most expensive?",
     "choices": [
@@ -5342,24 +5087,9 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "Lower battery costs reduce the marginal cost of manufacturing electric vehicles, shifting the EV supply curve to the right. As market supply expands relative to existing demand, equilibrium quantity sold rises while retail prices experience downward pressure."
   },
   {
-    "id": 5457,
-    "clusterId": "marketing",
-    "category": "Economics",
-    "difficulty": "easy",
-    "prompt": "Barriers to entry affect competition by:",
-    "choices": [
-      "Making it difficult or costly for new firms to enter a market",
-      "Eliminating the need for pricing strategy",
-      "Guaranteeing perfect information for all",
-      "Encouraging unlimited new competitors"
-    ],
-    "correctIndex": 0,
-    "explanation": "High capital needs, regulation, or brand loyalty deter entrants, protecting incumbents’ share and pricing power."
-  },
-  {
     "id": 5458,
     "clusterId": "marketing",
-    "category": "Economics",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "In a franchise business model, franchisees pay fees and royalties primarily to obtain:",
     "choices": [
@@ -5599,7 +5329,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5514,
     "clusterId": "marketing",
-    "category": "Customer Relations",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A top-tier B2B logistics client demands that an account manager falsify a delivery timestamp on a compliance log so the client can avoid a regulatory late penalty. How should the account manager handle this request to protect both the relationship and the company?",
     "choices": [
@@ -5644,7 +5374,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5517,
     "clusterId": "marketing",
-    "category": "Customer Relations",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "At a growing B2B marketing agency, sales executives negotiate custom deliverables during pitch calls, but they rarely record those promises in the shared Customer Relationship Management (CRM) system. Consequently, onboarding specialists ask clients the same discovery questions repeatedly. What does this breakdown illustrate?",
     "choices": [
@@ -5655,21 +5385,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 0,
     "explanation": "A core purpose of a CRM system is to create a unified, cross-functional customer record. When sales reps fail to log commitments in the CRM, internal silos develop, forcing clients to repeat information during onboarding and eroding confidence in the agency's coordination."
-  },
-  {
-    "id": 5518,
-    "clusterId": "marketing",
-    "category": "Customer Relations",
-    "difficulty": "hard",
-    "prompt": "A pharmacy loyalty app uses predictive analytics on purchase histories to infer that a customer may be pregnant and immediately displays prenatal vitamin ads on the user's home screen before she has disclosed the news to anyone. Even if permitted by the fine print, why does this practice often backfire in customer relations?",
-    "choices": [
-      "Targeted offers automatically reduce average order sizes in retail",
-      "Perceived surveillance erodes trust when targeting feels intrusive",
-      "Predictive ads violate federal HIPAA rules for all retail cashiers",
-      "Loyalty shoppers prefer unsegmented flyers over relevant discounts"
-    ],
-    "correctIndex": 1,
-    "explanation": "Ethical personalization balances relevance with customer comfort and transparency. Acting on sensitive inferences without explicit context triggers a 'creepiness' reaction—making customers feel surveilled rather than supported, which damages emotional trust even when allowed under fine-print terms."
   },
   {
     "id": 5519,
@@ -5706,15 +5421,15 @@ export const marketingQuestions: PracticeQuestion[] = [
     "clusterId": "marketing",
     "category": "Emotional Intelligence",
     "difficulty": "medium",
-    "prompt": "During a product launch meeting, two senior brand strategists disagree sharply over whether to allocate Q3 funds to influencer partnerships or trade show sponsorships. As the marketing director, you facilitate a discussion so both parties uncover shared revenue goals and design a hybrid campaign incorporating both channels. Which conflict-resolution style are you demonstrating?",
+    "prompt": "Two buyers keep interrupting each other in a meeting. What could the facilitator do to check whether each understands the other’s position?",
     "choices": [
-      "Collaborating, because the integrated plan fulfills both parties' core objectives",
-      "Accommodating, because leadership deferred to the strategists' primary preferences",
-      "Compromising, because each strategist conceded part of their initial budget proposal",
-      "Competing, because management mandated a hybrid structure over individual pitches"
+      "Ask each to put a revised price in writing",
+      "Have each summarize the other’s proposal before responding",
+      "Have each list the benefits of their own proposal",
+      "Put the two proposals to an immediate vote"
     ],
-    "correctIndex": 0,
-    "explanation": "Collaborating (problem-solving) involves high assertiveness and high cooperativeness to create an integrative solution that satisfies both parties' underlying goals. Unlike compromising—where each side simply gives up something—a collaborative hybrid campaign aligns both channels around shared revenue targets."
+    "correctIndex": 1,
+    "explanation": "Paraphrasing makes misunderstandings visible and gives the original speaker a chance to correct them. A vote tests preference instead."
   },
   {
     "id": 5522,
@@ -5735,16 +5450,16 @@ export const marketingQuestions: PracticeQuestion[] = [
     "id": 5523,
     "clusterId": "marketing",
     "category": "Emotional Intelligence",
-    "difficulty": "medium",
-    "prompt": "While negotiating a co-marketing agreement with a regional fitness chain, a beverage brand manager shifts the discussion from fixed booth fees to shared customer acquisition targets and cross-promotional coupon redemptions. According to principled negotiation standards, what strategy is the manager using?",
+    "difficulty": "hard",
+    "prompt": "A retailer requests lower delivery fees. The carrier asks whether fewer deliveries would work, then proposes combining shipments to cut costs for both firms. What negotiation strategy is the carrier using?",
     "choices": [
-      "Applying distributive bargaining tactics to maximize immediate fee reductions",
-      "Establishing a walk-away threshold before evaluating non-monetary concessions",
-      "Focusing on underlying mutual interests rather than rigid opening positions",
-      "Securing unilateral commitment terms prior to disclosing campaign deliverables"
+      "Establishing a walk-away price",
+      "Exploring underlying interests",
+      "Setting an opening anchor",
+      "Making a unilateral concession"
     ],
-    "correctIndex": 2,
-    "explanation": "In principled (integrative) negotiation, effective negotiators separate positions (such as a fixed booth fee) from underlying interests (such as acquiring new customers and driving coupon redemptions) so both parties can create mutual value."
+    "correctIndex": 1,
+    "explanation": "The carrier looks beyond the requested fee to the retailer’s goal of lower costs. Combining shipments can meet that goal while reducing the carrier’s expenses."
   },
   {
     "id": 5524,
@@ -5764,7 +5479,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5525,
     "clusterId": "marketing",
-    "category": "Emotional Intelligence",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "During a post-campaign review, a creative director tells a junior copywriter that several social media captions lacked a clear call to action and weakened conversion tracking. Which response best demonstrates emotional intelligence when receiving constructive feedback?",
     "choices": [
@@ -5792,21 +5507,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     "explanation": "Effective change management addresses employees' emotional concerns directly through participation and clear communication of benefits (\"what's in it for me\"). Involving veteran reps in pilot testing builds buy-in and demonstrates how automation reduces administrative work so they can invest more time in client relationships."
   },
   {
-    "id": 5527,
-    "clusterId": "marketing",
-    "category": "Emotional Intelligence",
-    "difficulty": "medium",
-    "prompt": "A U.S.-based consumer electronics firm is partnering with an agency in Tokyo to launch a wearable fitness device. During virtual planning meetings, the U.S. marketing lead notices that Japanese counterparts rarely voice direct disagreement during live calls. How should the lead interpret and adapt to this dynamic?",
-    "choices": [
-      "Conclude that the partner agency fully endorses every proposed campaign deliverable",
-      "Switch all strategic decisions to asynchronous polling without live review sessions",
-      "Recognize high-context cultural norms and gather written feedback post-meeting",
-      "Press team members individually on video calls until someone offers a counterargument"
-    ],
-    "correctIndex": 2,
-    "explanation": "Cultural sensitivity in global marketing requires understanding high-context communication norms, where preserving group harmony during live meetings may limit public disagreement. Following up with structured written feedback channels allows partners to share candid input respectfully."
-  },
-  {
     "id": 5528,
     "clusterId": "marketing",
     "category": "Emotional Intelligence",
@@ -5820,21 +5520,6 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Self-management (self-regulation) enables a professional to pause under stress, manage emotional impulses, and pivot immediately to constructive problem-solving. Deploying a contingency solution and communicating calmly preserves trust and keeps the event on track."
-  },
-  {
-    "id": 5529,
-    "clusterId": "marketing",
-    "category": "Emotional Intelligence",
-    "difficulty": "medium",
-    "prompt": "A cross-functional launch team needs to select one packaging design from three finalists. Although the initial poll favors Option B by a narrow margin, the product marketing manager worries that quiet objections from supply-chain reps were overlooked. Which approach best builds true consensus?",
-    "choices": [
-      "Surface supply-chain concerns openly and adapt the design until all reps consent",
-      "Defer the packaging selection to the senior brand executive to eliminate deadlock",
-      "Conduct an anonymous re-vote to confirm whether preferences remain unchanged",
-      "Adopt Option B immediately since a simple majority satisfies team governance rules"
-    ],
-    "correctIndex": 0,
-    "explanation": "Unlike majority voting or executive decrees, consensus building requires airing minority concerns—especially operational constraints—and refining the proposal until every stakeholder can support or consent to the final decision."
   },
   {
     "id": 5530,
@@ -5899,7 +5584,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5534,
     "clusterId": "marketing",
-    "category": "Professional Development",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "During a panel interview for a retail merchandising analyst position, an interviewer asks, \"Tell me about a time you used customer data to solve an inventory problem.\" Which response structure best satisfies behavioral interviewing standards?",
     "choices": [
@@ -5914,7 +5599,7 @@ export const marketingQuestions: PracticeQuestion[] = [
   {
     "id": 5535,
     "clusterId": "marketing",
-    "category": "Professional Development",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "Before annual promotion reviews, an advertising agency collects structured input on an account supervisor from direct reports, creative peers, client leads, and the VP of Operations. What professional development tool is the agency using?",
     "choices": [
@@ -6000,5 +5685,245 @@ export const marketingQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Joining professional associations and reading trade publications are foundational continuing-education habits that help marketers stay abreast of evolving industry benchmarks, technology tools, and professional networks throughout their careers."
+  },
+  {
+    "id": 5601,
+    "clusterId": "marketing",
+    "category": "Communications",
+    "difficulty": "medium",
+    "prompt": "A buyer tells a sales representative, “We need the shipment earlier.” Which response would best clarify the request?",
+    "choices": [
+      "“Should I send our shipping options by email?”",
+      "“Would you like a copy of the tracking notice?”",
+      "“On what date do you need it at your warehouse?”",
+      "“Who normally receives orders at your warehouse?”"
+    ],
+    "correctIndex": 2,
+    "explanation": "A delivery date turns a vague request into a requirement the representative can verify. The other questions leave the deadline unclear."
+  },
+  {
+    "id": 5602,
+    "clusterId": "marketing",
+    "category": "Communications",
+    "difficulty": "easy",
+    "prompt": "A marketing manager needs to show how sales changed each month over three years. Which visual would make the trend easiest to follow?",
+    "choices": [
+      "Pie chart",
+      "Line graph",
+      "Organization chart",
+      "Process diagram"
+    ],
+    "correctIndex": 1,
+    "explanation": "A line graph connects observations in time order. A pie chart shows shares of a total at one point."
+  },
+  {
+    "id": 5603,
+    "clusterId": "marketing",
+    "category": "Communications",
+    "difficulty": "hard",
+    "prompt": "A product manager needs candid feedback on a packaging change from employees across three shifts. Some employees hesitate to disagree with supervisors. Which method best fits?",
+    "choices": [
+      "A show of hands at the morning staff meeting",
+      "A shared document that lists each contributor",
+      "A discussion led by each shift supervisor",
+      "An anonymous questionnaire available to each shift"
+    ],
+    "correctIndex": 3,
+    "explanation": "An anonymous questionnaire reaches all shifts and reduces pressure to echo the supervisor. A named document preserves that pressure."
+  },
+  {
+    "id": 5604,
+    "clusterId": "marketing",
+    "category": "Information Management",
+    "difficulty": "medium",
+    "prompt": "A store wants to compare repeat purchases across online and in-store orders. Which field would best link purchases by the same person across channels?",
+    "choices": [
+      "A unique receipt number",
+      "The checkout terminal number",
+      "The date of the transaction",
+      "A common customer identifier"
+    ],
+    "correctIndex": 3,
+    "explanation": "The customer identifier stays the same from one purchase to the next. A receipt number identifies only one transaction."
+  },
+  {
+    "id": 5605,
+    "clusterId": "marketing",
+    "category": "Human Resources Management",
+    "difficulty": "medium",
+    "prompt": "A sales supervisor wants every applicant to have an equal chance to demonstrate how they handle objections. Which approach best supports a fair comparison?",
+    "choices": [
+      "Use the same sales scenario and scoring criteria",
+      "Compare the number of products each has sold",
+      "Let applicants choose a different sales role",
+      "Ask each applicant to describe a favorite sale"
+    ],
+    "correctIndex": 0,
+    "explanation": "A shared task and rubric make performance comparable. Past sales volume also reflects differences in products and territories."
+  },
+  {
+    "id": 5606,
+    "clusterId": "marketing",
+    "category": "Operations",
+    "difficulty": "hard",
+    "prompt": "A shop sells 18 jerseys a day. Deliveries take five days, and the shop keeps 24 jerseys as safety stock. At what inventory level should it reorder?",
+    "choices": [
+      "66 jerseys",
+      "114 jerseys",
+      "138 jerseys",
+      "90 jerseys"
+    ],
+    "correctIndex": 1,
+    "explanation": "Demand during lead time is 18 × 5, or 90 jerseys. Add the 24-unit reserve to get the reorder point."
+  },
+  {
+    "id": 5607,
+    "clusterId": "marketing",
+    "category": "Channel Management",
+    "difficulty": "medium",
+    "prompt": "Two authorized dealers serving the same territory complain that each is undercutting the other’s price. What type of channel conflict is occurring?",
+    "choices": [
+      "Interdepartmental",
+      "Horizontal",
+      "Vertical",
+      "Multilevel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both businesses operate at the dealer level. A disagreement between a manufacturer and one of the dealers would be vertical."
+  },
+  {
+    "id": 5608,
+    "clusterId": "marketing",
+    "category": "Marketing-Information Management",
+    "difficulty": "hard",
+    "prompt": "A store tested a new display on Saturday and the old display on Tuesday. Sales were higher on Saturday. Which change would best isolate the display’s effect?",
+    "choices": [
+      "Randomly rotate both displays across comparable time periods",
+      "Collect additional sales data only on Saturdays with the new display",
+      "Raise prices when the new display is in use",
+      "Ask Saturday shoppers whether they noticed the new display"
+    ],
+    "correctIndex": 0,
+    "explanation": "Day of the week could explain the sales difference. Randomly assigning displays to comparable periods helps separate their effect from traffic patterns."
+  },
+  {
+    "id": 5609,
+    "clusterId": "marketing",
+    "category": "Marketing-Information Management",
+    "difficulty": "medium",
+    "prompt": "A survey asks, “How satisfied were you with our delivery speed and packaging?” What should the researcher do before distributing it?",
+    "choices": [
+      "Replace the rating scale with a yes-or-no choice",
+      "Place the question at the beginning of the survey",
+      "Ask about speed and packaging in separate questions",
+      "Add a definition of packaging to the question"
+    ],
+    "correctIndex": 2,
+    "explanation": "A customer might like the packaging and dislike the speed. A single response would hide that difference."
+  },
+  {
+    "id": 5610,
+    "clusterId": "marketing",
+    "category": "Product/Service Management",
+    "difficulty": "hard",
+    "prompt": "A new flavor sells 900 units a week, but sales of existing flavors drop by 600 units. Each new unit contributes $3 and each displaced unit contributed $4. What is the weekly change in total contribution?",
+    "choices": [
+      "Increase of $300",
+      "Increase of $2,700",
+      "Increase of $900",
+      "Decrease of $600"
+    ],
+    "correctIndex": 0,
+    "explanation": "The new flavor adds $2,700 while displaced sales cost $2,400. The net gain is $300 after accounting for cannibalization."
+  },
+  {
+    "id": 5611,
+    "clusterId": "marketing",
+    "category": "Selling",
+    "difficulty": "medium",
+    "prompt": "A buyer says, “If the copier can staple large packets, I think we’re ready.” Which reply is a trial close?",
+    "choices": [
+      "“How frequently do you print packets for customers?”",
+      "“If the demonstration meets that requirement, would this model work for you?”",
+      "“Would you like to see the complete product catalog?”",
+      "“How many people currently use your copier?”"
+    ],
+    "correctIndex": 1,
+    "explanation": "The representative checks readiness to buy subject to a condition. Asking about packet volume would return to identifying needs."
+  },
+  {
+    "id": 5612,
+    "clusterId": "marketing",
+    "category": "Promotion",
+    "difficulty": "hard",
+    "prompt": "An ad reached 12,000 different people and recorded 42,000 impressions. The target audience contains 60,000 people. What was the average frequency among those reached?",
+    "choices": [
+      "0.7",
+      "5.0",
+      "3.5",
+      "1.4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Frequency is impressions divided by people reached. Dividing by the entire target audience includes people who never saw the ad."
+  },
+  {
+    "id": 5613,
+    "clusterId": "marketing",
+    "category": "Pricing",
+    "difficulty": "medium",
+    "prompt": "A retailer buys a jacket for $48 and wants a markup of 40% of the selling price. What should the ticket price be?",
+    "choices": [
+      "$76.80",
+      "$80.00",
+      "$67.20",
+      "$120.00"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cost is 60% of the selling price. Divide $48 by 0.60. Multiplying by 1.40 gives a markup based on cost instead."
+  },
+  {
+    "id": 5614,
+    "clusterId": "marketing",
+    "category": "Emotional Intelligence",
+    "difficulty": "medium",
+    "prompt": "A designer becomes quiet after a client rejects an idea. Which response by the team leader invites the designer to explain the reaction without assuming its cause?",
+    "choices": [
+      "“Are you upset because the client preferred the other design?”",
+      "“Should I assign the next revision to someone else?”",
+      "“Would you like me to tell the client you disagree?”",
+      "“I noticed you went quiet. What are your thoughts on the feedback?”"
+    ],
+    "correctIndex": 3,
+    "explanation": "The leader describes an observation and asks an open question. The other replies assume a feeling or suggest a remedy before hearing the designer’s view."
+  },
+  {
+    "id": 5615,
+    "clusterId": "marketing",
+    "category": "Financial Analysis",
+    "difficulty": "hard",
+    "prompt": "A campaign costs $2,400. Each extra sale brings in $50 and adds $30 in variable costs. How many additional sales must the campaign produce to break even?",
+    "choices": [
+      "160",
+      "120",
+      "48",
+      "80"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each sale contributes $20 toward the campaign. Divide $2,400 by $20. Using the $50 selling price ignores variable costs."
+  },
+  {
+    "id": 5616,
+    "clusterId": "marketing",
+    "category": "Information Management",
+    "difficulty": "easy",
+    "prompt": "A retailer stores “OH,” “Ohio” and “ohio” in the same state field. What would best prevent future entries from splitting one state across several reports?",
+    "choices": [
+      "Format order totals as currency",
+      "Use a drop-down list of state codes",
+      "Add a second address line",
+      "Sort customer names alphabetically"
+    ],
+    "correctIndex": 1,
+    "explanation": "A controlled list enforces one value for each state. Sorting can group existing values but cannot standardize future entries."
   }
 ];

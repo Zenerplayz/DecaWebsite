@@ -4,7 +4,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2101,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "An entrepreneur notices that local working parents struggle to find healthy after-school snacks and launches a snack delivery service. Which entrepreneurial activity does this scenario illustrate?",
     "choices": [
@@ -19,7 +19,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2102,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "Which characteristic is most commonly associated with successful entrepreneurs?",
     "choices": [
@@ -32,24 +32,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Entrepreneurs are generally characterized by risk tolerance, initiative, and the willingness to act on calculated risks rather than avoiding risk entirely."
   },
   {
-    "id": 2103,
-    "clusterId": "entrepreneurship",
-    "category": "Business Planning",
-    "difficulty": "easy",
-    "prompt": "The primary purpose of a business plan is to:",
-    "choices": [
-      "Eliminate the need for market research",
-      "Guarantee that the business will be profitable",
-      "Serve as a roadmap that describes the business and how it will achieve its goals",
-      "Replace the need for financial records once the business opens"
-    ],
-    "correctIndex": 2,
-    "explanation": "A business plan is a written roadmap describing the business, its target market, operations, and finances. It guides the owner and communicates the vision to lenders and investors, but it cannot guarantee profits."
-  },
-  {
     "id": 2104,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "An entrepreneur who uses personal savings and reinvests early sales revenue to fund the business instead of borrowing money is practicing:",
     "choices": [
@@ -62,24 +47,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Bootstrapping means starting and growing a business using personal funds and the company’s own revenue rather than outside investment or loans."
   },
   {
-    "id": 2105,
-    "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
-    "difficulty": "easy",
-    "prompt": "The main purpose of an elevator pitch is to:",
-    "choices": [
-      "Quickly communicate the business idea and its value in a short, persuasive way",
-      "Detail every operating procedure of the company",
-      "Replace the full business plan during investor due diligence",
-      "Provide a legally binding summary of the partnership agreement"
-    ],
-    "correctIndex": 0,
-    "explanation": "An elevator pitch is a brief, persuasive overview of a business idea, typically under two minutes, designed to spark interest in listeners such as investors or customers."
-  },
-  {
     "id": 2106,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "easy",
     "prompt": "In which form of business ownership does the owner have unlimited personal liability for the business’s debts?",
     "choices": [
@@ -92,24 +62,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "In a sole proprietorship there is no legal separation between the owner and the business, so the owner’s personal assets can be used to satisfy business debts. LLCs and corporations provide limited liability protection."
   },
   {
-    "id": 2107,
-    "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
-    "difficulty": "easy",
-    "prompt": "Scaling a business refers to:",
-    "choices": [
-      "Reducing prices to match competitors",
-      "Converting fixed costs into variable costs only",
-      "Growing revenue faster than costs as the business expands",
-      "Filing articles of incorporation in a new state"
-    ],
-    "correctIndex": 2,
-    "explanation": "Scaling means increasing revenue without a proportional increase in costs, allowing the business to grow efficiently while protecting profitability."
-  },
-  {
     "id": 2108,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Which of the following is an example of a fixed cost for a small bakery?",
     "choices": [
@@ -124,7 +79,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2109,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "How does a viable business opportunity differ from a basic business idea?",
     "choices": [
@@ -139,7 +94,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2110,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "In a SWOT analysis, which element would “a well-established competitor opening nearby” be classified as?",
     "choices": [
@@ -154,7 +109,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2111,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "Which pair of elements in a SWOT analysis describes internal factors?",
     "choices": [
@@ -169,7 +124,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2112,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A startup sells ownership shares to investors in exchange for capital. The investors now expect a share of future profits. This type of financing is best described as:",
     "choices": [
@@ -184,7 +139,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2113,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "What is a primary advantage of using debt financing rather than equity financing to fund a new venture?",
     "choices": [
@@ -199,7 +154,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2114,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "Before launching a tutoring service, an entrepreneur surveys local parents about pricing, interviews school counselors, and analyzes local competitors. These activities represent:",
     "choices": [
@@ -214,7 +169,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2115,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A software company wants legal protection for the source code it has written. Which form of intellectual property protection applies?",
     "choices": [
@@ -229,7 +184,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2116,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An entrepreneur uses net profits from a profitable flagship store to open a second location. This expansion is funded primarily through:",
     "choices": [
@@ -259,7 +214,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2118,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Marketing-Information Management",
     "difficulty": "hard",
     "prompt": "A founder identifies a growing population of remote workers who lack access to professional coworking space in suburban areas. Before committing resources, which step would BEST validate whether this is a genuine opportunity?",
     "choices": [
@@ -274,7 +229,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2119,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Marketing",
     "difficulty": "hard",
     "prompt": "Within the Business Model Canvas framework, what does the value proposition building block define?",
     "choices": [
@@ -289,7 +244,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2120,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A company has fixed costs of $12,000 per month. Each unit sells for $25 and has variable costs of $15 per unit. How many units must the company sell each month to break even?",
     "choices": [
@@ -304,7 +259,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2121,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "An inventor develops a new mechanism for folding bicycles and wants to prevent others from making, using, or selling the invention for a period of years. The appropriate protection is a:",
     "choices": [
@@ -319,7 +274,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2122,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "A subscription startup spends $4,000 on marketing in one month and acquires 100 new customers who each pay $60 per month. Based on these figures, what can the startup conclude?",
     "choices": [
@@ -334,7 +289,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2123,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Product/Service Management",
     "difficulty": "hard",
     "prompt": "An established food truck business expands by launching branded apparel and bottled sauces for grocery retail. Which growth strategy is the business pursuing?",
     "choices": [
@@ -347,39 +302,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Adding new, complementary product lines—such as bottled sauces and branded apparel—outside the original food truck format represents related (concentric) diversification. This growth strategy leverages existing brand recognition to enter new retail categories."
   },
   {
-    "id": 2124,
-    "clusterId": "entrepreneurship",
-    "category": "Economics",
-    "difficulty": "medium",
-    "prompt": "A new restaurant enters a market where several similar restaurants already compete aggressively on price. Economic theory suggests that increased competition will most directly tend to:",
-    "choices": [
-      "Eliminate the need for marketing entirely",
-      "Guarantee higher profit margins for all competitors",
-      "Raise prices and reduce quality across the market",
-      "Put downward pressure on prices and raise the burden of differentiation"
-    ],
-    "correctIndex": 3,
-    "explanation": "Greater competition typically pressures prices downward and forces businesses to differentiate their offerings to win customers, which raises the importance of a distinct value proposition."
-  },
-  {
-    "id": 2125,
-    "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
-    "difficulty": "easy",
-    "prompt": "Entrepreneurs demonstrate initiative primarily by:",
-    "choices": [
-      "Acting on opportunities without being prompted",
-      "Waiting for instructions before taking action",
-      "Following competitors’ strategies exactly",
-      "Delegating all decisions to outside consultants"
-    ],
-    "correctIndex": 0,
-    "explanation": "Initiative means identifying what needs to be done and acting on it independently—a core entrepreneurial trait reflected in starting ventures and seizing opportunities proactively."
-  },
-  {
     "id": 2126,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "Which section of a business plan would most likely describe the founder’s qualifications and the organizational structure of the company?",
     "choices": [
@@ -394,22 +319,22 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2127,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
-    "difficulty": "easy",
-    "prompt": "Profit margin measures:",
+    "category": "Financial Analysis",
+    "difficulty": "medium",
+    "prompt": "Two founders sell 500 kits at $40 each. Materials cost $12,000 and all other expenses total $5,000. What percentage of sales remains as profit?",
     "choices": [
-      "The total dollar amount of sales during a period",
-      "The amount owed to creditors at year end",
-      "The percentage of revenue remaining after costs are deducted",
-      "The number of units sold per employee"
+      "15%",
+      "25%",
+      "17.65%",
+      "40%"
     ],
-    "correctIndex": 2,
-    "explanation": "Profit margin expresses profit as a percentage of revenue, showing how much of each sales dollar the business keeps after covering its costs."
+    "correctIndex": 0,
+    "explanation": "Sales total $20,000, leaving $3,000 after expenses. Divide profit by sales to get 15%. Dividing by costs instead yields a markup of about 17.65%."
   },
   {
     "id": 2128,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Marketing",
     "difficulty": "easy",
     "prompt": "A statement explaining how a product solves customers’ problems and why it is better than alternatives is called the:",
     "choices": [
@@ -424,7 +349,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2129,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "easy",
     "prompt": "A logo, brand name, or slogan that identifies a business’s goods in the marketplace is protected by a:",
     "choices": [
@@ -439,7 +364,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2130,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "Granting another party the right to open locations using a company’s name, brand, and operating system in exchange for fees is called:",
     "choices": [
@@ -467,24 +392,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "In a market economy, profit acts as both an incentive and an information signal. High profits indicate goods and services that consumers value while rewarding businesses that operate efficiently."
   },
   {
-    "id": 2132,
-    "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
-    "difficulty": "medium",
-    "prompt": "Changes in demographics, technology, regulations, and consumer lifestyles often create entrepreneurial opportunities because they:",
-    "choices": [
-      "Reduce the importance of conducting any research",
-      "Guarantee government subsidies for new ventures",
-      "Make existing solutions permanently obsolete in all markets",
-      "Generate new problems and unmet needs that businesses can address"
-    ],
-    "correctIndex": 3,
-    "explanation": "Shifts in external conditions create new customer problems and needs. Alert entrepreneurs spot these changes and build solutions, which is a primary source of opportunity."
-  },
-  {
     "id": 2133,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "The executive summary of a business plan is typically written:",
     "choices": [
@@ -499,7 +409,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2134,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Wealthy individuals who invest their personal money in early-stage startups, often providing mentorship, are known as:",
     "choices": [
@@ -514,7 +424,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2135,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "Compared with angel investors, venture capital firms generally:",
     "choices": [
@@ -529,7 +439,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2136,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A startup launches a simple version of its app with only the essential features to gather user feedback quickly. This approach illustrates the concept of:",
     "choices": [
@@ -544,7 +454,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2137,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Market Planning",
     "difficulty": "hard",
     "prompt": "Why is defining a narrow target market especially important for a startup with limited resources?",
     "choices": [
@@ -559,7 +469,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2138,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "Forming a limited liability company (LLC) instead of operating as a sole proprietorship primarily protects the owner by:",
     "choices": [
@@ -574,7 +484,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2139,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "A founder signs a contract that prevents him from opening a competing coffee shop within five miles of his former partner’s shop for two years. This provision is known as a:",
     "choices": [
@@ -589,7 +499,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2140,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A subscription box company increases its customer base while keeping its fulfillment team the same size by automating packing. Revenue grows 80 percent while costs grow only 30 percent. The company is demonstrating:",
     "choices": [
@@ -604,7 +514,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2141,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A fast-growing bakery experiences rising unit costs as it adds staff and management layers. Economists describe this phenomenon as:",
     "choices": [
@@ -634,7 +544,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2143,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "A trend report shows declining interest in traditional gyms but rapid growth in home fitness subscriptions. An entrepreneur who pivots from opening a gym to building a workout app is responding to:",
     "choices": [
@@ -649,7 +559,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2144,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Entrepreneurship",
     "difficulty": "hard",
     "prompt": "In the business model canvas, the “revenue streams” block identifies:",
     "choices": [
@@ -664,7 +574,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2145,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "How do variable costs differ from fixed costs in a business budget?",
     "choices": [
@@ -679,7 +589,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2146,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Marketing-Information Management",
     "difficulty": "easy",
     "prompt": "What is an entrepreneur's primary reason for conducting market research prior to launching a new product?",
     "choices": [
@@ -692,24 +602,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Before investing significant capital, entrepreneurs conduct market research to verify that target customers genuinely need the product and are willing to pay a viable price. Validating demand reduces launch risk and informs product positioning."
   },
   {
-    "id": 2147,
-    "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
-    "difficulty": "easy",
-    "prompt": "Which of the following is a basic reason governments require certain business licenses and permits?",
-    "choices": [
-      "To guarantee profitability for licensed firms",
-      "To eliminate competition within the community",
-      "To protect public health, safety, and fair business practices",
-      "To replace the need for insurance coverage"
-    ],
-    "correctIndex": 2,
-    "explanation": "Licensing requirements exist to ensure businesses meet standards protecting consumers, employees, and the public, covering areas like health codes, zoning, and professional qualifications."
-  },
-  {
     "id": 2148,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A regional retailer begins selling its existing product line to customers in a neighboring state. Which growth strategy does this illustrate?",
     "choices": [
@@ -739,7 +634,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2150,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "A college student starts a campus phone-repair service after frequently hearing peers complain about cracked screens and slow turnaround times. The business opportunity originated primarily from:",
     "choices": [
@@ -754,7 +649,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2151,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company’s income statement shows revenue of $200,000 and total expenses of $170,000. Its net profit margin is:",
     "choices": [
@@ -769,7 +664,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2152,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A manufacturer negotiates a lower per-unit price for raw materials, reducing variable cost per unit while selling price and fixed costs remain constant. How does this change affect the break-even point?",
     "choices": [
@@ -782,24 +677,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Break-even volume equals fixed costs divided by unit contribution margin (selling price minus variable cost per unit). Lowering variable cost per unit increases the contribution margin, so fewer units must be sold to cover fixed costs."
   },
   {
-    "id": 2153,
-    "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
-    "difficulty": "hard",
-    "prompt": "A startup retains customers poorly despite strong acquisition numbers. The MOST strategic interpretation of this pattern is that:",
-    "choices": [
-      "High acquisition costs are wasted unless retention improves, since value comes from repeat purchases",
-      "Retention metrics are irrelevant to startup success",
-      "Acquisition spending should be doubled immediately regardless of retention",
-      "The company should stop measuring acquisition costs entirely"
-    ],
-    "correctIndex": 0,
-    "explanation": "Customer value depends heavily on retention and lifetime purchases. Spending heavily to acquire customers who churn quickly drives customer acquisition cost above the value each customer generates."
-  },
-  {
     "id": 2154,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "How does a general partnership primarily differ from a sole proprietorship?",
     "choices": [
@@ -814,7 +694,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2155,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A company buys its largest raw-material supplier to control its own inputs. This move is an example of:",
     "choices": [
@@ -844,7 +724,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2157,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "Realistic financial projections in a business plan should be based primarily on:",
     "choices": [
@@ -859,7 +739,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2158,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "During its grand opening week, a new coffee shop distributes free beverage samples to passersby. This sales promotion tactic primarily aims to:",
     "choices": [
@@ -874,7 +754,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2159,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "Two business partners convert their informal partnership into a corporation. What is the most significant legal change resulting from incorporation?",
     "choices": [
@@ -904,7 +784,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2161,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "Before launching her mobile pet-grooming van, an entrepreneur researches local demand, estimates startup costs, examines competitors, and evaluates whether she can obtain the needed permits. This structured evaluation is called a:",
     "choices": [
@@ -919,7 +799,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2162,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A cleaning-company founder writes a short statement describing the company’s core purpose and what it does for customers today. This statement is the company’s:",
     "choices": [
@@ -934,7 +814,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2163,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A gift-shop owner is confused because her shop shows a profit for the year, yet she sometimes cannot pay suppliers on time. The MOST likely explanation involves the difference between:",
     "choices": [
@@ -949,7 +829,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2164,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A fitness-app startup divides its potential users into groups based on age, income, and family size. Which segmentation method is the company using?",
     "choices": [
@@ -964,7 +844,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2165,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "easy",
     "prompt": "An entrepreneur wants to open a small manufacturing workshop in a building located in an area zoned only for retail shops. Before signing a lease, she should FIRST:",
     "choices": [
@@ -979,7 +859,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2166,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "A founder studies industry reports showing that households without children, remote-work rates, and plant-based food purchases are all rising steadily. Systematically examining these patterns to predict future demand is known as:",
     "choices": [
@@ -994,7 +874,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2167,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "Which statement accurately distinguishes a company's vision statement from its mission statement?",
     "choices": [
@@ -1009,7 +889,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2168,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A retailer has current assets of $85,000 and current liabilities of $60,000. Its working capital is:",
     "choices": [
@@ -1024,7 +904,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2169,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Pricing",
     "difficulty": "medium",
     "prompt": "A tech startup launches its new device at a deliberately high price to capture early adopters who value novelty, planning to lower the price later. This pricing approach is called:",
     "choices": [
@@ -1039,7 +919,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2170,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Risk Management",
     "difficulty": "easy",
     "prompt": "A restaurant forced to close for six weeks after a fire purchases this coverage to replace lost income during the shutdown. This protection is known as:",
     "choices": [
@@ -1054,7 +934,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2171,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "While evaluating potential ventures, an entrepreneur scores each concept on market size, startup capital, personal expertise, and projected profit. This process is best described as:",
     "choices": [
@@ -1069,7 +949,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2172,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "Why does an entrepreneur include a sales forecast in a startup business plan?",
     "choices": [
@@ -1084,7 +964,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2173,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A small-business owner applies for a partially government-guaranteed loan designed to help entrepreneurs who may not qualify for conventional bank financing. This loan is most likely issued through the:",
     "choices": [
@@ -1099,7 +979,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2174,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A new bakery chooses a consistent color palette, logo style, tone of voice, and packaging design so customers immediately recognize it. Together, these elements form the bakery’s:",
     "choices": [
@@ -1114,7 +994,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2175,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "easy",
     "prompt": "For a contract to be legally enforceable, it generally must include an offer, acceptance, and:",
     "choices": [
@@ -1129,7 +1009,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2176,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "Six months after launch, a meal-kit founder sees weak consumer subscriptions but strong wholesale demand from restaurants for her sauces, so she refocuses the company on B2B sauce supply. This strategic shift is known as a:",
     "choices": [
@@ -1144,7 +1024,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2177,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "In an implementation schedule, a founder sets targets to lease a storefront by March, hire two employees by May, and reach 500 monthly customers by December. These dated checkpoints are called:",
     "choices": [
@@ -1159,7 +1039,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2178,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A board-game startup raises $30,000 by collecting small pledges online, promising each backer an early copy of the game rather than any ownership stake. This funding method is:",
     "choices": [
@@ -1174,7 +1054,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2179,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Marketing-Information Management",
     "difficulty": "medium",
     "prompt": "To choose between a $29 and a $39 subscription price, an app startup shows each price to a different group of similar website visitors and compares sign-up rates. This pricing research method is known as:",
     "choices": [
@@ -1189,7 +1069,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2180,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A retail owner terminates an employee who has performed adequately and given no cause for dismissal. Under at-will employment rules, the termination is lawful UNLESS it was based on:",
     "choices": [
@@ -1204,7 +1084,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2181,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "An entrepreneur notices that every tutoring company in her city focuses on high school students while elementary parents report no good options. Serving the overlooked elementary segment illustrates finding opportunity through:",
     "choices": [
@@ -1219,7 +1099,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2182,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "Which section of a business plan would describe the specific group of customers the venture intends to serve, including their size and buying habits?",
     "choices": [
@@ -1234,7 +1114,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2183,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A startup spends $25,000 per month on rent, salaries, and other operating costs while generating no revenue. Investors referring to this monthly spending would call it the company’s:",
     "choices": [
@@ -1249,7 +1129,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2184,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "Why do many startups prioritize social media marketing during their earliest stages?",
     "choices": [
@@ -1264,7 +1144,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2185,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Risk Management",
     "difficulty": "easy",
     "prompt": "A customer slips on a wet floor in a boutique and sues for medical costs. Which type of insurance is designed to cover claims like this?",
     "choices": [
@@ -1279,7 +1159,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2186,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "hard",
     "prompt": "An entrepreneur is choosing between two ventures: a trendy product in a large market where she lacks experience, and a specialized product in a smaller market where she has industry expertise, supplier contacts, and minimal competition. Based on venture screening criteria, which option is better supported?",
     "choices": [
@@ -1294,7 +1174,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2187,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A catering founder models how her company would perform if food costs rose 20 percent or bookings fell 30 percent, and prepares action plans for each outcome. Which planning approach does this illustrate?",
     "choices": [
@@ -1309,7 +1189,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2188,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "An angel investor lends a startup $100,000 with the agreement that the debt will convert into equity shares at the next priced funding round. This instrument is called a:",
     "choices": [
@@ -1324,7 +1204,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2189,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Marketing",
     "difficulty": "hard",
     "prompt": "Three coffee shops compete on price near a campus. A fourth opens and markets itself exclusively as a quiet, study-focused café with reserved seating and premium beans, appealing to graduate students willing to pay more. This approach primarily demonstrates:",
     "choices": [
@@ -1339,7 +1219,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2190,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "Before showing her secret recipe process to a potential manufacturing partner, a founder has the partner sign an agreement promising confidentiality. If the partner later shares the recipe, her strongest contractual remedy stems from the signed:",
     "choices": [
@@ -1354,7 +1234,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2191,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "Census data shows the share of residents over age 65 in a county will nearly double within ten years. An entrepreneur opens a home-modification service installing grab bars and ramps. She is capitalizing on:",
     "choices": [
@@ -1369,7 +1249,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2192,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "Which topic belongs in the operations section of a food-truck business plan?",
     "choices": [
@@ -1384,7 +1264,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2193,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A founder raises capital by selling 40 percent of her company's shares through equity crowdfunding. What primary trade-off does she accept?",
     "choices": [
@@ -1399,7 +1279,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2194,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A travel startup segments customers by lifestyle and values, targeting “adventure seekers who prioritize experiences over possessions.” This is an example of which segmentation method?",
     "choices": [
@@ -1414,7 +1294,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2195,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Risk Management",
     "difficulty": "medium",
     "prompt": "An employee is injured while operating machinery in a small factory. Which coverage is specifically designed to pay for the employee’s medical treatment and lost wages?",
     "choices": [
@@ -1429,7 +1309,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2196,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A city already has eleven similar frozen-yogurt shops competing aggressively on price, and several closed within the past year. For an entrepreneur considering a twelfth shop, these conditions indicate:",
     "choices": [
@@ -1444,7 +1324,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2197,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "Instead of writing \"grow the business,\" a founder sets the goal: \"Increase monthly subscribers from 200 to 350 by June 30.\" How does this revision improve the goal?",
     "choices": [
@@ -1459,7 +1339,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2198,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A wholesaler arranges with its bank to borrow up to $50,000 as needed throughout the year to cover slow seasons, repaying whenever cash arrives. This arrangement is a:",
     "choices": [
@@ -1474,7 +1354,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2199,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "A lawn-care startup targets only neighborhoods within a ten-mile radius of its headquarters, tailoring offers to local climate and grass types. This is an example of:",
     "choices": [
@@ -1489,7 +1369,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2200,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "easy",
     "prompt": "When running payroll, a small-business owner must withhold a portion of each employee’s wages and remit it to the government along with a matching employer contribution for Social Security and Medicare. These obligations fall under:",
     "choices": [
@@ -1504,7 +1384,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2201,
     "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "After observing a pioneer launch a new smart-locker product, a second company studies early customer complaints and releases an improved, lower-priced version eight months later. What is the primary advantage of this fast-follower strategy?",
     "choices": [
@@ -1519,7 +1399,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2202,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A business plan section outlines how investors could eventually recover their money—through a buyback, acquisition, or public offering years later. This section addresses the:",
     "choices": [
@@ -1534,7 +1414,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2203,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A furniture maker completes $120,000 in orders in November and reports strong net income, but customers pay on net-60 terms while payroll and lumber bills are due immediately. Why does the company still face failure?",
     "choices": [
@@ -1549,7 +1429,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2204,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A startup regularly sends personalized email offers to past buyers and sees repeat purchases rise at minimal cost. Why is email marketing particularly effective in this scenario?",
     "choices": [
@@ -1564,7 +1444,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2205,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A sole proprietor operates under the trade name “Summit Web Design” rather than her legal name and registers that name with the county. This registration is commonly known as filing a:",
     "choices": [
@@ -1577,24 +1457,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "A DBA (“doing business as”) registers a trade name so a sole proprietor or partnership can operate publicly under a name different from the owner’s legal name."
   },
   {
-    "id": 2206,
-    "clusterId": "entrepreneurship",
-    "category": "Opportunity Recognition",
-    "difficulty": "hard",
-    "prompt": "A founder builds a weighted scoring matrix rating each of her four venture ideas on market growth, competitive intensity, capital required, regulatory burden, and personal expertise, then pursues the highest total score. The chief strength of this approach is that it:",
-    "choices": [
-      "Guarantees the chosen idea will succeed in the market",
-      "Applies consistent criteria across ideas, reducing bias in opportunity selection",
-      "Replaces the need for any customer research before launch",
-      "Removes all risk from entrepreneurship entirely"
-    ],
-    "correctIndex": 1,
-    "explanation": "Structured scoring forces side-by-side comparison using the same standards for every idea, limiting emotional bias—though it cannot guarantee outcomes or substitute for market validation."
-  },
-  {
     "id": 2207,
     "clusterId": "entrepreneurship",
-    "category": "Business Planning",
+    "category": "Entrepreneurship",
     "difficulty": "hard",
     "prompt": "Rather than assuming \"1 percent of the national market,\" a founder estimates revenue by counting nearby corporate offices, applying a realistic outreach conversion rate, and multiplying by average contract value. Which forecasting method is this?",
     "choices": [
@@ -1609,7 +1474,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2208,
     "clusterId": "entrepreneurship",
-    "category": "Startup Finance",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A company reports revenue of $80,000 and cost of goods sold of $48,000. Its gross profit margin is:",
     "choices": [
@@ -1624,7 +1489,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2209,
     "clusterId": "entrepreneurship",
-    "category": "Marketing for Startups",
+    "category": "Pricing",
     "difficulty": "hard",
     "prompt": "A streaming startup launches at $4 per month—well below rivals—and quickly doubles its subscriber base, yet cannot cover content licensing fees or raise prices without losing deal-seeking users. What strategic lesson about penetration pricing does this illustrate?",
     "choices": [
@@ -1639,7 +1504,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2210,
     "clusterId": "entrepreneurship",
-    "category": "Risk & Legal",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "A caterer signs a written contract for a June 14 wedding but cancels without legal excuse, forcing the client to pay $800 more for a replacement vendor. If the client sues, what remedy will a court most likely award?",
     "choices": [
@@ -1654,7 +1519,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2211,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "A bakery owner decides to open a second location in a nearby town after three years of steady profits. Opening a new location is an example of growth through:",
     "choices": [
@@ -1684,7 +1549,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2213,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Before interviewing candidates for a sales associate position, a small-business owner should first review:",
     "choices": [
@@ -1699,7 +1564,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2214,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "A print shop keeps a running count of defective business cards each week to catch quality problems early. This practice is part of:",
     "choices": [
@@ -1712,24 +1577,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Tracking defects to detect and correct problems before products reach customers is a core element of quality control in operations management."
   },
   {
-    "id": 2215,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "easy",
-    "prompt": "A retailer discovers that one of its suppliers uses child labor. The most ethical response is to:",
-    "choices": [
-      "Publicly deny any knowledge of the supplier’s practices",
-      "Lower orders slightly but maintain the partnership",
-      "Investigate the claim and end the relationship if it is confirmed",
-      "Continue buying while asking the supplier to keep it quiet"
-    ],
-    "correctIndex": 2,
-    "explanation": "Ethical sourcing requires businesses to investigate credible allegations of labor abuses and withdraw from relationships that violate human rights standards."
-  },
-  {
     "id": 2216,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "A software startup partners with a large bank that promotes its product to the bank’s business clients. This low-capital approach to growth is best described as:",
     "choices": [
@@ -1759,7 +1609,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2218,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "A landscaping company pairs each new hire with an experienced crew member who shows them procedures on the job during their first two weeks. This training method is called:",
     "choices": [
@@ -1789,7 +1639,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2220,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A purchasing manager for a small manufacturer accepts expensive gifts from a vendor bidding on a supply contract. This situation primarily creates a:",
     "choices": [
@@ -1804,7 +1654,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2221,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A clothing boutique launches its own line of accessories alongside the third-party brands it already carries, generating additional sales from current shoppers. Which growth strategy is the boutique using?",
     "choices": [
@@ -1819,7 +1669,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2223,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Which compensation element gives employees a direct financial incentive to increase sales?",
     "choices": [
@@ -1849,7 +1699,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2225,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A manufacturing firm publishes an annual report detailing its carbon emissions, charitable contributions, and workplace safety practices. This action best demonstrates a commitment to:",
     "choices": [
@@ -1864,7 +1714,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2226,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "hard",
     "prompt": "A regional fitness studio chain is evaluating whether to franchise its business model. Which condition most strongly supports franchising as a growth strategy?",
     "choices": [
@@ -1892,54 +1742,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Break-even volume equals fixed costs divided by contribution margin per unit: $40,000 ÷ ($24 − $14) = 4,000 cases per month."
   },
   {
-    "id": 2228,
-    "clusterId": "entrepreneurship",
-    "category": "Human Resources",
-    "difficulty": "hard",
-    "prompt": "A growing catering firm wants to reduce turnover among kitchen staff without significantly raising wages. The most effective first step is to:",
-    "choices": [
-      "Eliminate performance reviews to reduce workplace stress",
-      "Require signed non-compete agreements from all current employees",
-      "Conduct exit interviews and employee surveys to identify why staff leave",
-      "Post job openings on more job boards to build a larger applicant pool"
-    ],
-    "correctIndex": 2,
-    "explanation": "Diagnosing the actual causes of turnover through exit interviews and surveys lets the owner target fixes effectively; retention efforts fail when they address the wrong problems."
-  },
-  {
-    "id": 2229,
-    "clusterId": "entrepreneurship",
-    "category": "Operations",
-    "difficulty": "hard",
-    "prompt": "A specialty foods company discovers its single-source spice supplier will raise prices 30 percent. The best long-term operational response is to:",
-    "choices": [
-      "Purchase five years of inventory upfront regardless of cash position",
-      "Absorb the increase indefinitely to preserve goodwill",
-      "Immediately stop carrying every product that uses spices",
-      "Qualify a second supplier to create redundancy and negotiating leverage"
-    ],
-    "correctIndex": 3,
-    "explanation": "Developing alternative suppliers reduces dependence on any single vendor, provides pricing leverage, and protects production continuity—a key supply chain risk-management strategy."
-  },
-  {
-    "id": 2230,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "hard",
-    "prompt": "A founder learns that a batch of packaged snacks may be contaminated, though no customers have reported illness yet. The most ethical and legally prudent action is to:",
-    "choices": [
-      "Issue a voluntary recall and notify regulators and affected customers promptly",
-      "Wait for customer complaints before taking any action",
-      "Sell the remaining batch only to out-of-state retailers",
-      "Quietly discount the affected batch to move it out of inventory"
-    ],
-    "correctIndex": 0,
-    "explanation": "Businesses have a duty to protect consumer safety; prompt disclosure and recall minimize harm, fulfill legal obligations, and preserve long-term trust far better than concealment."
-  },
-  {
     "id": 2231,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "A U.S.-based gift company starts selling its products to customers in Canada for the first time. Entering a foreign market this way is called:",
     "choices": [
@@ -1969,7 +1774,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2233,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "During a performance review, a manager tells an employee both what she does well and one specific area to improve, with examples. This approach reflects:",
     "choices": [
@@ -1997,24 +1802,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Producing in large batches spreads fixed equipment, setup, and energy costs across greater output, achieving economies of scale that reduce per-unit cost. Conversely, large batches typically increase storage requirements and reduce flexibility for custom orders."
   },
   {
-    "id": 2235,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "easy",
-    "prompt": "An entrepreneur quotes a customer a higher price after learning the customer cannot comparison shop easily. While possibly legal, many would question whether this action is:",
-    "choices": [
-      "Collateralized",
-      "Fair",
-      "Diversified",
-      "Amortized"
-    ],
-    "correctIndex": 1,
-    "explanation": "Exploiting a customer’s lack of alternatives may be legal but raises ethical concerns about fairness, since ethical businesses treat customers honestly even when they could get away with more."
-  },
-  {
     "id": 2236,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A food truck business acquires the commissary kitchen that supplies it, bringing food preparation in-house. This is an example of:",
     "choices": [
@@ -2044,7 +1834,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2238,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "A salon owner wants to motivate experienced stylists who have plateaued financially. Beyond pay, she offers to fund advanced certification courses and promote top performers to mentor roles. This strategy primarily addresses motivation through:",
     "choices": [
@@ -2057,24 +1847,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Training investments and advancement opportunities satisfy employees’ needs for growth and recognition, which research shows can be as motivating as monetary rewards."
   },
   {
-    "id": 2239,
-    "clusterId": "entrepreneurship",
-    "category": "Operations",
-    "difficulty": "medium",
-    "prompt": "A bike assembler inspects every tenth bicycle coming off the line and tests brakes and gears thoroughly. Inspecting samples rather than finished lots helps the company:",
-    "choices": [
-      "Eliminate the need for worker training",
-      "Detect defects early without slowing production completely",
-      "Shift all quality responsibility onto suppliers",
-      "Remove all defective units from customer homes automatically"
-    ],
-    "correctIndex": 1,
-    "explanation": "Sampling inspection balances quality assurance with production efficiency, catching process problems early at far lower cost than inspecting every unit."
-  },
-  {
     "id": 2240,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A board member of a startup also owns 40 percent of a printing company bidding to produce the startup’s packaging. To act ethically, the board member should:",
     "choices": [
@@ -2089,7 +1864,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2241,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A pet groomer with a loyal customer base introduces monthly subscription grooming packages. Subscriptions support growth mainly by:",
     "choices": [
@@ -2119,7 +1894,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2243,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Which document states an employee’s pay rate, benefits, work schedule, and expectations for conduct?",
     "choices": [
@@ -2134,7 +1909,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2244,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A florist tracks which flower varieties wilt before sale and adjusts ordering accordingly. Reducing spoiled inventory primarily improves the shop’s:",
     "choices": [
@@ -2147,24 +1922,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Perishable inventory that spoils represents sunk cost with no revenue; cutting spoilage directly reduces waste expense and improves profit margins."
   },
   {
-    "id": 2245,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "easy",
-    "prompt": "A contractor discovers that a completed invoice accidentally overcharged a client by $400. What is the most ethical course of action?",
-    "choices": [
-      "Leave the closed invoice unchanged in accounting records",
-      "Offset the discrepancy against future miscellaneous material charges",
-      "Apply the credit silently toward a future project",
-      "Notify the client and issue a corrected invoice"
-    ],
-    "correctIndex": 3,
-    "explanation": "Ethical business conduct requires transparency, fairness, and accurate financial documentation. Promptly informing the client and correcting the billing error builds long-term trust, whereas concealing or quietly offsetting an overcharge undermines integrity."
-  },
-  {
     "id": 2246,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A successful tutoring company is deciding between opening company-owned branches or licensing its curriculum to independent tutors. A key disadvantage of company-owned branches is:",
     "choices": [
@@ -2194,7 +1954,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2248,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "hard",
     "prompt": "A retail owner must lay off two of eight employees due to falling sales. To handle the process ethically and legally, the owner should:",
     "choices": [
@@ -2209,7 +1969,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2249,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Risk Management",
     "difficulty": "hard",
     "prompt": "A manufacturer experiences frequent production stops because parts arrive late from overseas. Switching to dual sourcing and holding modest safety stock would primarily improve:",
     "choices": [
@@ -2224,7 +1984,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2250,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "An entrepreneur’s app collects location data from users. The privacy policy vaguely mentions data collection, but the data is actually sold to advertisers. The main ethical failure involves:",
     "choices": [
@@ -2239,7 +1999,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2251,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Market Planning",
     "difficulty": "medium",
     "prompt": "A meal-prep company begins offering frozen versions of its dishes in grocery stores, targeting customers it could not previously reach. This move into a new channel with adapted products is best labeled:",
     "choices": [
@@ -2269,7 +2029,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2253,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "After repeated documented warnings about tardiness, an employee continues arriving late. The next step in progressive discipline is typically:",
     "choices": [
@@ -2297,24 +2057,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Just-in-time inventory synchronizes deliveries with production schedules, cutting storage costs and waste, though it requires reliable suppliers to avoid stockouts."
   },
   {
-    "id": 2255,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "medium",
-    "prompt": "A business owner donates 5 percent of annual profits to local public schools and pays all staff a certified living wage. These decisions best exemplify:",
-    "choices": [
-      "Strategic supply chain integration",
-      "Socially responsible business practices",
-      "Regulatory compliance cost minimization",
-      "Short-term shareholder profit maximization"
-    ],
-    "correctIndex": 1,
-    "explanation": "Corporate social responsibility involves voluntarily investing in community well-being and fair employee compensation beyond legal minimums. Supporting local education and paying a living wage demonstrate commitment to broader stakeholder welfare."
-  },
-  {
     "id": 2256,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "A fitness studio retains 90 percent of its members annually while adding new sign-ups each month. Why does high customer retention strongly support profitable growth?",
     "choices": [
@@ -2344,7 +2089,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2258,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A bookstore owner holds brief weekly check-ins with each employee to discuss progress and remove obstacles. Regular one-on-one meetings primarily help with:",
     "choices": [
@@ -2374,7 +2119,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2260,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "An entrepreneur promises a client delivery by Friday despite knowing the deadline is unrealistic, hoping to win the contract. This behavior violates the ethical principle of:",
     "choices": [
@@ -2389,7 +2134,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2261,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A bakery partners with a local coffee shop so each business sells the other’s products. What is the primary benefit of this type of strategic alliance?",
     "choices": [
@@ -2419,7 +2164,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2263,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "A startup wants to fill an entry-level marketing position quickly with candidates who are already looking for work. Which recruiting channel is most appropriate?",
     "choices": [
@@ -2449,7 +2194,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2265,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "An entrepreneur discovers her supplier accidentally shipped her $500 of merchandise free of charge and never noticed. Acting ethically, she should:",
     "choices": [
@@ -2464,7 +2209,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2266,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A successful smoothie shop adds bottled smoothie products to grocery shelves in addition to its stores. This growth tactic is best described as:",
     "choices": [
@@ -2494,7 +2239,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2268,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "During interviews, a manager asks every candidate for a sales role the same set of prepared questions and scores answers against the same criteria. This approach primarily improves hiring by:",
     "choices": [
@@ -2524,7 +2269,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2270,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "Before launching a loyalty app, a café decides to collect only the customer data it actually needs and to explain in plain language how the data will be used. This decision reflects which ethical principle?",
     "choices": [
@@ -2539,7 +2284,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2271,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "hard",
     "prompt": "A software firm plans to enter a foreign market where its product requires major localization, regulations are complex, and it lacks local contacts. Which entry strategy best balances control with reduced risk?",
     "choices": [
@@ -2569,7 +2314,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2273,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "According to Maslow’s hierarchy of needs, an employer offering safe working conditions and health benefits is primarily addressing which level of employee needs?",
     "choices": [
@@ -2599,7 +2344,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2275,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Business Law",
     "difficulty": "easy",
     "prompt": "An advertisement claims a vitamin supplement \"cures the common cold\" despite having no supporting evidence. The advertisement is unethical primarily because it:",
     "choices": [
@@ -2612,24 +2357,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Advertising a cure without scientific evidence is deceptive and misleading to consumers. Businesses have an ethical and legal duty to substantiate product performance claims."
   },
   {
-    "id": 2276,
-    "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
-    "difficulty": "easy",
-    "prompt": "An online retailer launches a points program in which repeat purchases earn discounts. The main strategic goal of this retention program is to:",
-    "choices": [
-      "Shift all revenue to first-time shoppers",
-      "Eliminate the need for any customer service",
-      "Increase revenue per existing customer by leveraging current brand trust",
-      "Reduce the quality of products sold to loyal buyers"
-    ],
-    "correctIndex": 2,
-    "explanation": "Retention programs raise customer lifetime value by encouraging repeat purchases, which typically costs far less than acquiring brand-new customers."
-  },
-  {
     "id": 2277,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A city lowers its small-business property tax by $3,000 per year for downtown firms. All else equal, how should this change affect a downtown bakery's finances?",
     "choices": [
@@ -2642,39 +2372,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Property tax is a fixed operating expense, so reducing it by $3,000 lowers total costs without changing sales or variable costs. All else equal, that $3,000 cost savings flows directly into higher pre-tax profit."
   },
   {
-    "id": 2278,
-    "clusterId": "entrepreneurship",
-    "category": "Human Resources",
-    "difficulty": "medium",
-    "prompt": "Herzberg’s two-factor theory suggests that to truly motivate employees beyond mere dissatisfaction, a manager should focus on:",
-    "choices": [
-      "Motivators such as recognition, achievement, and meaningful work",
-      "Only increasing salary to the market minimum",
-      "Strictly enforcing clock-in times",
-      "Removing all responsibility from employees"
-    ],
-    "correctIndex": 0,
-    "explanation": "Herzberg found hygiene factors like pay prevent dissatisfaction, but genuine motivation comes from motivators such as recognition, achievement, and enriched job content."
-  },
-  {
-    "id": 2279,
-    "clusterId": "entrepreneurship",
-    "category": "Operations",
-    "difficulty": "easy",
-    "prompt": "Lean operations aim to create value for customers primarily by:",
-    "choices": [
-      "Adding approval layers to every decision",
-      "Eliminating waste such as excess inventory, waiting, and defects",
-      "Producing only in very large batches once per year",
-      "Increasing inventory levels as a safety measure"
-    ],
-    "correctIndex": 1,
-    "explanation": "Lean thinking focuses on continuously identifying and removing non-value-adding waste from processes, improving speed, quality, and cost simultaneously."
-  },
-  {
     "id": 2280,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A business owner applies utilitarian reasoning when resolving a difficult ethical dilemma. This approach means she will select the option that:",
     "choices": [
@@ -2689,7 +2389,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2281,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A U.S. apparel brand wants to test foreign demand with minimal upfront investment before committing major capital. Which international expansion step carries the lowest initial risk?",
     "choices": [
@@ -2719,7 +2419,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2283,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "On a new hire’s first week, a small business assigns a buddy, reviews the employee handbook, and sets 30-day goals. These activities are part of:",
     "choices": [
@@ -2749,7 +2449,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2285,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A stakeholder analysis of a planned factory expansion would most likely prioritize which question first?",
     "choices": [
@@ -2764,7 +2464,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2286,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "A gym notices members cancel after three months and responds by adding free monthly fitness assessments for continuing members. This initiative targets which metric?",
     "choices": [
@@ -2794,7 +2494,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2288,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An employee leaves a job paying $52,000 per year. Replacing her costs $8,000 in recruiting plus $6,000 in training for a new hire. What is the total replacement cost?",
     "choices": [
@@ -2824,7 +2524,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2290,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A reliable vendor offers a business owner a personal gift during contract renewal negotiations. What is the owner's most ethical course of action?",
     "choices": [
@@ -2839,7 +2539,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2291,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A regional chain forms a joint venture with a logistics company to launch same-day delivery. Compared with building delivery in-house, a key advantage of the joint venture is:",
     "choices": [
@@ -2869,7 +2569,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2293,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager wants to delegate a weekly report to an assistant without losing oversight of quality. Which delegation practice best balances accountability with employee empowerment?",
     "choices": [
@@ -2884,7 +2584,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2294,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "A restaurant establishes a rule that every dish must leave the kitchen within 12 minutes of ordering. In operations management, this benchmark serves as a:",
     "choices": [
@@ -2897,24 +2597,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "A 12-minute kitchen ticket benchmark establishes a measurable quality standard for service speed and operational consistency. Managers use such standards to monitor performance and correct bottlenecks."
   },
   {
-    "id": 2295,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "medium",
-    "prompt": "A competitor's former employee offers to sell your firm his previous employer's confidential client list. What is the most ethical response?",
-    "choices": [
-      "Negotiate a lower price for selected contacts",
-      "Refuse the offer to purchase the list",
-      "Purchase the list through a third-party broker",
-      "Review the list before deciding on purchase"
-    ],
-    "correctIndex": 1,
-    "explanation": "A competitor's confidential client list is protected proprietary information or a trade secret. Refusing the offer avoids unethical conduct and legal liability for trade-secret misappropriation."
-  },
-  {
     "id": 2296,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Selling",
     "difficulty": "easy",
     "prompt": "A candle maker launches a matching room-scent diffuser under its existing brand name. This product line extension primarily aims to:",
     "choices": [
@@ -2944,7 +2629,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2298,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "According to Vroom's expectancy theory, employees are motivated when effort leads to performance, performance leads to rewards, and:",
     "choices": [
@@ -2974,7 +2659,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2300,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "In business governance, a corporate code of ethics is best described as:",
     "choices": [
@@ -2987,24 +2672,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "A code of ethics is a written framework that translates a company's core values into standards for daily decision-making and workplace behavior. It helps employees navigate gray areas consistently and ethically."
   },
   {
-    "id": 2301,
-    "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
-    "difficulty": "hard",
-    "prompt": "A subscription box company finds that acquiring a customer costs $60 while the average customer generates $45 of lifetime profit. To grow profitably, the company should FIRST:",
-    "choices": [
-      "Stop collecting customer feedback entirely",
-      "Cut prices below cost to win market share immediately",
-      "Raise acquisition spending aggressively on more paid ads",
-      "Improve retention and raise customer lifetime value before scaling ad spend"
-    ],
-    "correctIndex": 3,
-    "explanation": "When customer lifetime value is below acquisition cost, scaling marketing deepens losses; extending customer lifetime (retention) or profitability per customer must come first so growth economics turn positive."
-  },
-  {
     "id": 2302,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A business pays $15,000 in quarterly estimated income taxes. Over a full year, how much will it have paid in these estimates?",
     "choices": [
@@ -3019,7 +2689,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2303,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Top performers keep leaving a firm for rivals offering slightly higher pay. Beyond matching salaries, which action best addresses deeper retention drivers according to motivation research?",
     "choices": [
@@ -3032,39 +2702,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Motivation research shows that while competitive pay prevents dissatisfaction, long-term retention relies on intrinsic motivators such as advancement opportunities, autonomy, and meaningful recognition. Increasing surveillance or narrowing job variety often worsens turnover."
   },
   {
-    "id": 2304,
-    "clusterId": "entrepreneurship",
-    "category": "Operations",
-    "difficulty": "medium",
-    "prompt": "A bakery schedules two bakers to overlap during the morning rush and assigns one baker mid-afternoon. This staffing pattern primarily focuses on:",
-    "choices": [
-      "Assigning identical shift lengths regardless of traffic",
-      "Minimizing morning coverage to reduce payroll costs",
-      "Aligning labor hours with fluctuating customer demand",
-      "Maintaining uniform staffing levels across all shifts"
-    ],
-    "correctIndex": 2,
-    "explanation": "Overlapping bakers during the morning rush and scaling back mid-afternoon matches labor capacity to predictable demand peaks. Demand-based scheduling controls payroll costs without sacrificing service speed during busy periods."
-  },
-  {
-    "id": 2305,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "easy",
-    "prompt": "A website’s privacy policy says customer emails are “never shared,” yet the owner sells the email list to advertisers. Besides breaching trust, the primary ethical failure involves:",
-    "choices": [
-      "Using email instead of printed mail",
-      "Charging advertisers too little for the list",
-      "Advertising products customers might enjoy",
-      "Failure to honor explicit commitments about customer data use"
-    ],
-    "correctIndex": 3,
-    "explanation": "Customers consented based on a specific privacy promise; selling their data violates that explicit commitment, undermining informed consent and potentially violating privacy laws."
-  },
-  {
     "id": 2306,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A math-tutoring firm expands into test preparation and science tutoring for its current student base. This growth strategy is best characterized as:",
     "choices": [
@@ -3079,7 +2719,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2307,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A furniture maker hires a specialist finisher instead of having each carpenter finish every piece. If output rises from 80 to 100 chairs per month at the same labor hours, productivity increased by what percentage?",
     "choices": [
@@ -3094,7 +2734,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2308,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager assigns invoicing to an office assistant but requires personal approval before any invoice is sent, creating week-long delays. What is the core delegation mistake?",
     "choices": [
@@ -3122,24 +2762,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "A single shift produces only 5,000 bottles per day, leaving a 4,000-bottle shortfall against the 9,000-bottle daily demand. Adding the second shift provides the capacity needed to fulfill orders even though overtime raises average unit cost to $0.23."
   },
   {
-    "id": 2310,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "hard",
-    "prompt": "An entrepreneur discovers a minor product defect before closing a major quarterly sale. Applying a principles-based ethics framework, she should:",
-    "choices": [
-      "Disclose the defect regardless of the financial outcome",
-      "Evaluate whether net benefits outweigh potential customer harm",
-      "Offer a partial rebate if the buyer complains",
-      "Delay disclosure until warranty claims actually occur"
-    ],
-    "correctIndex": 0,
-    "explanation": "A principles-based (deontological) framework prioritizes moral duties such as honesty over financial outcomes. Even when disclosure risks losing a sale, upholding ethical obligations remains required."
-  },
-  {
     "id": 2311,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "A toy company lets a foreign manufacturer produce and sell its branded board games in exchange for a fee on each unit sold. This growth strategy is called:",
     "choices": [
@@ -3154,7 +2779,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2312,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A US importer agrees to pay a Japanese supplier 3,000,000 yen when the exchange rate is 150 yen per dollar. How much will the importer pay in dollars?",
     "choices": [
@@ -3169,7 +2794,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2313,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A salesperson earns $40,000 per year plus a 5 percent commission on all sales. If she sells $200,000 worth of product during the year, what is her total compensation?",
     "choices": [
@@ -3199,7 +2824,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2315,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A purchasing manager accepts an expensive gift from a vendor shortly before choosing which supplier will receive a large contract. This situation is best described as:",
     "choices": [
@@ -3214,7 +2839,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2316,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A craft brewery partners with a popular coffee roaster to launch a limited-edition coffee stout featuring both brand names prominently. This strategy is best described as:",
     "choices": [
@@ -3244,7 +2869,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2318,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "During a performance review, a manager rates every employee as excellent regardless of actual results because she wants to avoid difficult conversations. The most likely consequence is that:",
     "choices": [
@@ -3259,7 +2884,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2319,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "A bakery tests a random sample of loaves from each production batch for weight, texture, and appearance before shipping. This practice is part of:",
     "choices": [
@@ -3272,24 +2897,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Inspecting output against defined standards before products reach customers is quality assurance testing, which catches defects early and protects the brands reputation."
   },
   {
-    "id": 2320,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "hard",
-    "prompt": "A startup founder learns that a job applicant previously worked at a direct competitor and has confidential information about that competitor's unreleased product plans. The ethical course of action is to:",
-    "choices": [
-      "Offer the applicant a bonus for sharing the competitor's data after being hired",
-      "Ask detailed questions about the competitor's secrets during the interview",
-      "Evaluate the candidate only on her own skills and experience, not on access to competitor secrets",
-      "Contact the competitor and offer to trade the information for mutual benefit"
-    ],
-    "correctIndex": 2,
-    "explanation": "Using a new hire's confidential knowledge from a former employer can expose the company to trade secret lawsuits and violates ethical standards; candidates should be judged solely on their own qualifications."
-  },
-  {
     "id": 2321,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Channel Management",
     "difficulty": "easy",
     "prompt": "A clothing boutique opens a temporary retail space in a busy shopping district for six weeks during the holiday season. This type of location is called a:",
     "choices": [
@@ -3319,7 +2929,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2323,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Which form of compensation is classified as an employee benefit rather than direct wages?",
     "choices": [
@@ -3349,7 +2959,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2325,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "A furniture store advertises a sofa for $499 but tells interested customers the sofa is unavailable and steers them toward a $699 model instead. This pricing tactic is:",
     "choices": [
@@ -3364,7 +2974,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2326,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A regional coffee chain with 12 locations acquires an 8-store competitor in neighboring districts. What is the most direct strategic benefit of this acquisition?",
     "choices": [
@@ -3394,7 +3004,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2328,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A manager notices that a consistently reliable employee's work quality has dropped sharply over the past month. What is the manager's best first step?",
     "choices": [
@@ -3424,7 +3034,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2330,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A manager considers reading employees' personal text messages sent on their own phones during break periods. What is the primary ethical concern with this practice?",
     "choices": [
@@ -3439,7 +3049,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2331,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A loyalty program gives customers one point per dollar spent, with 100 points redeemable for a $5 discount. What effective percentage discount do points represent per dollar spent?",
     "choices": [
@@ -3469,7 +3079,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2333,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Under which compensation structure does an employees income fluctuate most directly with his sales performance?",
     "choices": [
@@ -3484,7 +3094,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2334,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A fulfillment center ships orders by ground service costing $8 per package taking 5 days, or air service costing $22 per package arriving in 1 day. If 300 packages ship monthly and the company switches 25 percent of them from ground to air, what is the total monthly shipping cost?",
     "choices": [
@@ -3499,7 +3109,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2335,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "An entrepreneur knowingly presents inflated revenue projections to prospective investors to secure startup funding. What is the primary ethical and legal issue?",
     "choices": [
@@ -3514,7 +3124,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2336,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A software company licenses its project-management tool to a large corporation, which resells it under its own brand name. This arrangement is known as:",
     "choices": [
@@ -3544,7 +3154,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2338,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "A growing startup wants to strengthen team cohesion among remote employees who rarely interact. Which approach is most effective?",
     "choices": [
@@ -3559,7 +3169,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2339,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "A restaurant tracks the time elapsed from order placement to table delivery, targeting under 15 minutes. Which metric is the restaurant monitoring?",
     "choices": [
@@ -3572,24 +3182,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Service cycle time measures the total duration from the start of a customer request to final delivery. Monitoring this operational metric helps managers identify kitchen or service bottlenecks and maintain speed standards."
   },
   {
-    "id": 2340,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "medium",
-    "prompt": "A marketing director is asked to promote a supplement as curing headaches faster than medicine, despite lacking clinical evidence. What is the director's ethical responsibility?",
-    "choices": [
-      "Approve the campaign as standard promotional sales puffery",
-      "Match competitor claims until regulators issue formal guidance",
-      "Reject unproven health claims and propose evidence-based messaging",
-      "Publish the claim accompanied by fine-print liability disclaimers"
-    ],
-    "correctIndex": 2,
-    "explanation": "Advertising specific health benefits without scientific substantiation is deceptive and unethical, even with fine-print disclaimers. Unlike harmless puffery, factual performance claims require reliable evidence."
-  },
-  {
     "id": 2341,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "Before leasing a permanent storefront in a new city, a food truck owner operates weekend pop-up booths to gauge local demand. What is the primary advantage of this strategy?",
     "choices": [
@@ -3619,7 +3214,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2343,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager needs to coach an underperforming employee who typically reacts defensively to feedback. Which coaching approach is most effective?",
     "choices": [
@@ -3649,7 +3244,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2345,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "After leaving Company A for a competitor, a salesperson uses a copy of Company A's confidential customer list to solicit accounts. How should this action be evaluated?",
     "choices": [
@@ -3664,7 +3259,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2346,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A bookstore replaces its punch-card program with a points-based rewards system. What key financial principle should guide how point values are set?",
     "choices": [
@@ -3694,7 +3289,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2348,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "When does an employee performance appraisal system provide the greatest value to a small business?",
     "choices": [
@@ -3724,7 +3319,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2350,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A startup board member owns a majority stake in a print shop and votes to award the startup's printing contract to his firm without disclosing his ownership. What is the primary ethical violation?",
     "choices": [
@@ -3739,7 +3334,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2351,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "An apparel company licenses its trademark to a mattress maker whose poor-quality products generate strong sales initially but spark customer backlash against the apparel brand. What is the key strategic lesson?",
     "choices": [
@@ -3752,24 +3347,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "When licensing a brand, poor licensee quality can permanently erode the licensor's brand equity. Licensors protect their reputation by vetting partners carefully and embedding enforceable quality standards and inspection rights in the contract."
   },
   {
-    "id": 2352,
-    "clusterId": "entrepreneurship",
-    "category": "Economics",
-    "difficulty": "easy",
-    "prompt": "An ice cream shop sees sales triple every summer and fall by half every winter. The best operational response to this seasonality is to:",
-    "choices": [
-      "Close permanently during winter months in all cases",
-      "Raise prices only in winter when demand is lowest",
-      "Adjust staffing, inventory, and cash reserves to match predictable seasonal swings",
-      "Keep identical staffing and inventory levels year-round"
-    ],
-    "correctIndex": 2,
-    "explanation": "Because seasonal patterns are predictable, businesses should scale staffing and inventory with demand and save peak-season profits to cover off-season expenses."
-  },
-  {
     "id": 2353,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "A business is deciding between paying its two salespeople a flat salary or straight commission. Compared with salaries, a straight-commission structure is most likely to:",
     "choices": [
@@ -3784,7 +3364,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2354,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "A manufacturer finds that 4 percent of units from one assembly line fail final inspection. Which action addresses the root cause of the defects?",
     "choices": [
@@ -3799,7 +3379,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2355,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "A company learns that an employee used a fake online profile to post negative reviews of a competitor's product. What is the most ethical managerial response?",
     "choices": [
@@ -3814,7 +3394,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2356,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A gym chain co-brands with a sports drink company, placing co-branded coolers in each location while the beverage firm funds part of the chain's advertising. What is the primary benefit of this partnership to the gym chain?",
     "choices": [
@@ -3829,7 +3409,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2357,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A business sells 1,000 units monthly at $50 each. After raising the price to $55, monthly sales drop to 980 units. What is the new total revenue, and what does this indicate about demand?",
     "choices": [
@@ -3844,7 +3424,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2358,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "Which practice best supports fair treatment of employees during terminations caused by downsizing?",
     "choices": [
@@ -3872,36 +3452,6 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Scheduled preventive maintenance catches wear before failure, cutting unplanned downtime, avoiding costly emergency repairs, and extending asset life even though it requires planning and parts inventory."
   },
   {
-    "id": 2360,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "medium",
-    "prompt": "Before an investor meeting, an entrepreneur realizes her projected revenue figures were calculated incorrectly and are overstated by 40 percent. The ethical action is to:",
-    "choices": [
-      "Present the figures anyway and correct them only if questioned",
-      "Blame the error on an accountant if discovered later",
-      "Correct the projections before presenting them and note the revision transparently",
-      "Round the numbers down slightly but keep the inflated trend"
-    ],
-    "correctIndex": 2,
-    "explanation": "Presenting knowingly false financials to investors is fraudulent misrepresentation. Correcting errors proactively preserves trust, complies with disclosure duties, and avoids legal exposure."
-  },
-  {
-    "id": 2361,
-    "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
-    "difficulty": "easy",
-    "prompt": "A bakery opens a second location in the same shopping district as its first store rather than in a distant city. Clustering locations close together primarily helps the business:",
-    "choices": [
-      "Avoid paying sales tax on out-of-state sales",
-      "Guarantee higher prices at the new location",
-      "Eliminate the need for any local advertising",
-      "Share staff, equipment, and marketing costs across nearby stores"
-    ],
-    "correctIndex": 3,
-    "explanation": "Geographic clustering lets nearby locations share inventory, employees, deliveries, and brand awareness, lowering expansion costs and risk compared with entering distant markets."
-  },
-  {
     "id": 2362,
     "clusterId": "entrepreneurship",
     "category": "Economics",
@@ -3919,7 +3469,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2363,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "A café owner designs onboarding training for new baristas. Which sequence best follows sound training program design?",
     "choices": [
@@ -3934,7 +3484,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2364,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "A growing retail shop replaces handwritten ledgers with point-of-sale software that records transactions and updates stock levels automatically. What is the primary operational benefit of this upgrade?",
     "choices": [
@@ -3949,7 +3499,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2365,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "An entrepreneur preparing quarterly reports for investors includes a note explaining an unexpected loss from a failed product line instead of burying it in other figures. This approach best demonstrates:",
     "choices": [
@@ -3964,7 +3514,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2366,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A fitness studio offers current members one free month for every friend they refer who signs up for a membership. The main advantage of this referral program is that it:",
     "choices": [
@@ -3994,7 +3544,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2368,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "Which combination of metrics would most directly help a small business owner evaluate employee engagement?",
     "choices": [
@@ -4009,7 +3559,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2369,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A manufacturer spends $40,000 per year disposing of scrap fabric. It invests $15,000 in equipment that cuts waste by 70 percent annually. What are the first-year net savings after the investment?",
     "choices": [
@@ -4024,7 +3574,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2370,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "After a software bug exposes customer records, a startup founder promptly notifies affected users and explains the corrective steps underway. Which ethical principle does this response best demonstrate?",
     "choices": [
@@ -4039,7 +3589,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2371,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Selling",
     "difficulty": "medium",
     "prompt": "A salon notices that most clients purchase haircuts without buying retail hair-care items. Training stylists to recommend a matching shampoo after each appointment illustrates:",
     "choices": [
@@ -4069,7 +3619,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2373,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A warehouse owner installs loading-dock guardrails, mandates protective eyewear, and conducts monthly safety drills. What is the primary purpose of these measures?",
     "choices": [
@@ -4099,7 +3649,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2375,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A clothing retailer publishes a list of its garment factories and audits them for fair wages and safe conditions. This practice is known as:",
     "choices": [
@@ -4114,7 +3664,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2376,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A software company earns $60,000 a month from 300 customers on the same subscription plan. It cuts the price by 10% for everyone and gains 80 customers. No one cancels. What is the new monthly recurring revenue?",
     "choices": [
@@ -4144,7 +3694,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2378,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A graphic designer works for several clients, sets her own schedule, provides her own computer and software, and invoices each client monthly. For classification purposes, she is best described as:",
     "choices": [
@@ -4174,7 +3724,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2380,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "An app collects user location data to improve delivery routing. Which practice best represents responsible AI and data use?",
     "choices": [
@@ -4189,7 +3739,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2381,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "During a rapid growth phase when customer orders exceed roasting capacity, a coffee roaster modestly raises prices. Why can this pricing adjustment be an effective strategy?",
     "choices": [
@@ -4219,7 +3769,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2383,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "The main purpose of conducting exit interviews with departing employees is to:",
     "choices": [
@@ -4232,24 +3782,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Exit interviews reveal reasons employees leave, such as pay, management, or culture, giving the employer insight to fix problems and improve retention of remaining staff."
   },
   {
-    "id": 2384,
-    "clusterId": "entrepreneurship",
-    "category": "Operations",
-    "difficulty": "medium",
-    "prompt": "An online retailer standardizes its returns process with preprinted labels, a restocking checklist, and a rule to inspect items before resale. The primary operational goal of structured returns handling is to:",
-    "choices": [
-      "Increase the number of defective products shipped",
-      "Shift all shipping costs onto customers permanently",
-      "Recover product value quickly while maintaining accurate inventory records",
-      "Eliminate customer refunds required by law"
-    ],
-    "correctIndex": 2,
-    "explanation": "Efficient returns processing restores sellable inventory quickly, keeps stock counts accurate, and protects margins, while also improving the customer's return experience."
-  },
-  {
     "id": 2385,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Customer Relations",
     "difficulty": "easy",
     "prompt": "A tech startup sponsors local school coding clubs and donates laptops to community centers. This kind of community engagement primarily helps the business by:",
     "choices": [
@@ -4264,7 +3799,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2386,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A regional pizza chain planning national expansion enters only metropolitan markets where it can open three stores within 12 months to share distribution and advertising. This approach best illustrates:",
     "choices": [
@@ -4279,7 +3814,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2387,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A small manufacturer borrows $250,000 at a variable interest rate. If rising inflation leads the central bank to raise rates from 5 percent to 7 percent annually, the additional yearly interest expense is:",
     "choices": [
@@ -4294,7 +3829,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2388,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "hard",
     "prompt": "A small firm's engagement survey shows declining scores on 'recognition' while turnover among top performers rises. After acting on the feedback, which result would best demonstrate the intervention succeeded?",
     "choices": [
@@ -4309,7 +3844,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2389,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "A small business transitions from manual ledgers to cloud-based accounting software that automatically syncs bank transactions. Compared with manual bookkeeping, what is the primary operational benefit?",
     "choices": [
@@ -4322,24 +3857,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Cloud accounting software automates transaction imports, minimizing manual data entry and giving managers immediate access to current financial records. It does not alter bank interest rates, guarantee loan approval, or reduce tax rates."
   },
   {
-    "id": 2390,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "medium",
-    "prompt": "An entrepreneur discovers that a batch of packaged food may be contaminated after it has already been distributed. The most ethical course of action is to:",
-    "choices": [
-      "Issue a recall and notify customers and regulators promptly",
-      "Relabel the products with newer dates and continue selling them",
-      "Wait and recall only if customers report illness",
-      "Sell the remaining inventory at a steep discount quietly"
-    ],
-    "correctIndex": 0,
-    "explanation": "Protecting consumer safety takes priority over short-term profits; prompt recalls and disclosures fulfill legal obligations and preserve long-term trust."
-  },
-  {
     "id": 2391,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Promotion",
     "difficulty": "easy",
     "prompt": "A tutoring company grows by asking satisfied parents to recommend it to other families and rewarding them with a free session for each successful referral. This strategy relies mainly on:",
     "choices": [
@@ -4369,7 +3889,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2393,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "A manager creates a training program where new hires shadow experienced staff for two weeks, complete checklists of core skills, and receive feedback at week's end. The strongest feature of this design is that it:",
     "choices": [
@@ -4384,7 +3904,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2394,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A furniture workshop currently discards wood offcuts costing $18,000 annually in wasted material. It begins selling offcuts as craft pieces, recovering $11,000 per year, and spends $2,500 yearly sorting them. What is the annual net gain from this waste-reduction initiative?",
     "choices": [
@@ -4399,7 +3919,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2395,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A startup founder discovers that a major investor's relative owns a vendor bidding on a company supply contract. What is the most ethical way to handle this conflict of interest?",
     "choices": [
@@ -4414,7 +3934,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2396,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Pricing",
     "difficulty": "medium",
     "prompt": "A catering firm wants to generate more revenue from its current clients rather than acquiring new accounts. Which tactic best supports this objective?",
     "choices": [
@@ -4444,7 +3964,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2398,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Professional Development",
     "difficulty": "easy",
     "prompt": "Before launching a customer-service training program, a manager should FIRST:",
     "choices": [
@@ -4472,24 +3992,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Although Site A costs $1,200 more per month in rent, it projects twice as many daily customers (900 vs. 450), creating substantially higher sales potential that can more than offset the added fixed cost. Rent does not reduce variable ingredient costs, alter per-unit margins, or drop automatically with sales."
   },
   {
-    "id": 2400,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "hard",
-    "prompt": "A startup misses a critical launch deadline due to engineering problems. Investors expect an update next week. The most ethical communication strategy is to:",
-    "choices": [
-      "Stop responding to investors until the product ships",
-      "Blame the failure entirely on a junior engineer by name",
-      "Report the delay honestly, explain the root cause, and share a revised timeline",
-      "Announce the launch happened successfully and delay disclosure of problems"
-    ],
-    "correctIndex": 2,
-    "explanation": "Investors accept setbacks when told truthfully with context and a credible recovery plan; honesty about failure sustains credibility far better than cover-ups or blame-shifting."
-  },
-  {
     "id": 2401,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A SaaS company has 500 customers paying $40/month. It introduces a premium annual tier equal to $45/month and converts 120 customers to it. What is the new monthly recurring revenue?",
     "choices": [
@@ -4519,7 +4024,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2403,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "A business hires a worker for a fixed project, controls how and when he works, supplies his tools, and pays him weekly like other staff. Concerning proper classification, this worker is likely:",
     "choices": [
@@ -4549,7 +4054,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2405,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "A coffee company pays certified prices to farmers and verifies plantations prohibit child labor. Paying above-market prices for verified labor standards is an example of:",
     "choices": [
@@ -4564,7 +4069,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2406,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "During early growth, a company chooses penetration pricing, charging low prices to build market share quickly. The main risk of this strategy is that:",
     "choices": [
@@ -4594,7 +4099,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2408,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "A restaurant posts clear procedures for operating the fryer, requires non-slip shoes, and trains staff to report hazards immediately. These measures chiefly serve to:",
     "choices": [
@@ -4609,7 +4114,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2409,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "An electronics retailer's return data shows that 25% of a specific laptop model is returned due to a recurring battery defect. What is the best operational response?",
     "choices": [
@@ -4624,7 +4129,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2410,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "An HR manager discovers that the company's automated resume-screening software systematically rejects qualified applicants from specific zip codes. What is the most ethical immediate action?",
     "choices": [
@@ -4639,7 +4144,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2411,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "A founder plans to retire in five years and wants her daughter to take over the bakery. Developing a timeline, training plan, and ownership transfer process for this transition is called:",
     "choices": [
@@ -4654,7 +4159,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2412,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A city raises its minimum wage from $12 to $15 per hour. A small café that employs four full-time workers at exactly $12 will see its weekly labor costs increase by how much, assuming each works 40 hours per week?",
     "choices": [
@@ -4669,7 +4174,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2413,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Two co-founders disagree strongly about opening a second location. After each restates the other's perspective, they agree to test a limited trial period before committing. This conflict-resolution approach best illustrates:",
     "choices": [
@@ -4697,24 +4202,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Moving flexible orders from peak Mondays to idle Thursdays balances workload across the week, improving capacity utilization through demand-leveling scheduling. Backward integration, product-line depth, and quality controls address ownership, assortment, and defect prevention rather than capacity balance."
   },
   {
-    "id": 2415,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "easy",
-    "prompt": "A toy manufacturer ensures that commercials aimed at young children clearly display total product costs and avoid exaggerating performance capabilities. This practice best reflects:",
-    "choices": [
-      "Penetration pricing for rapid market entry",
-      "Ethical marketing toward vulnerable young audiences",
-      "Cause-related promotion to strengthen brand equity",
-      "Comparative advertising against competing toy brands"
-    ],
-    "correctIndex": 1,
-    "explanation": "Disclosing full costs and avoiding exaggerated claims protects young children, who have limited ability to critically evaluate advertising messages. Penetration pricing, cause-related promotion, and comparative advertising refer to pricing, charity tie-ins, and competitor comparisons rather than ethical protection of vulnerable audiences."
-  },
-  {
     "id": 2416,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "An app gains new users automatically because each additional user makes the service more valuable to everyone else. This growth dynamic is known as:",
     "choices": [
@@ -4744,7 +4234,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2418,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "At a software startup, managers treat mistakes as learning opportunities and actively invite feedback from junior employees. This workplace culture most directly fosters",
     "choices": [
@@ -4774,7 +4264,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2420,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "A startup employee learns from a friend on the target company’s board that a competitor will soon announce an acquisition offer for a supplier. The employee considers buying stock in the competitor before the announcement. Doing so would constitute:",
     "choices": [
@@ -4789,7 +4279,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2421,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "A business owner wants to sell his company within two years. A buyer offers a multiple based on earnings before interest, taxes, depreciation, and amortization (EBITDA). To maximize the sale price, the owner should primarily focus on:",
     "choices": [
@@ -4819,7 +4309,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2423,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Which metric best measures whether a company is successfully retaining its employees over time?",
     "choices": [
@@ -4834,7 +4324,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2424,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Product/Service Management",
     "difficulty": "medium",
     "prompt": "A coffee roaster uses lean startup methodology to launch a new cold-brew line. Which sequence best reflects the build-measure-learn loop?",
     "choices": [
@@ -4849,7 +4339,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2425,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A retailer renovates its storefront with a ramp, automatic doors, and website screen-reader tools beyond what local codes require. These investments primarily demonstrate",
     "choices": [
@@ -4864,7 +4354,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2426,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A subscription box company finds that its average customer stays for 14 months and generates $30 of gross profit per month. What is the approximate lifetime value of an average customer?",
     "choices": [
@@ -4894,7 +4384,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2428,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A manager wants to boost employee motivation through non-monetary recognition. Which action best supports this goal?",
     "choices": [
@@ -4909,7 +4399,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2429,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "A manufacturer depends on a single supplier for a critical component. During negotiations for next year’s contract, the buyer’s strongest legitimate source of leverage is:",
     "choices": [
@@ -4922,24 +4412,9 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "explanation": "Negotiating leverage comes from credible alternatives; qualifying backup suppliers or in-house capability gives the buyer legitimate power to negotiate better terms."
   },
   {
-    "id": 2430,
-    "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
-    "difficulty": "hard",
-    "prompt": "Days before contract renewal talks, a vendor sends an entrepreneur an expensive gift basket that exceeds company gift limits. What is the most ethical response?",
-    "choices": [
-      "Return the gift, disclose it, and negotiate objectively",
-      "Accept the gift privately to preserve vendor goodwill",
-      "Keep the gift while requesting a larger discount",
-      "Share the gift with staff to avoid favoritism"
-    ],
-    "correctIndex": 0,
-    "explanation": "Accepting gifts above policy limits creates a conflict of interest and can impair objective judgment during negotiations. Returning or donating the item and disclosing the offer protects transparency and ethical standards."
-  },
-  {
     "id": 2431,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "easy",
     "prompt": "A founder sells a majority stake to a private equity firm while remaining as a paid advisor for two years. This exit strategy is best described as a(n)",
     "choices": [
@@ -4969,7 +4444,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2433,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Which combination of documents best establishes a new hire's duties, reporting line, performance standards, and starting pay?",
     "choices": [
@@ -4999,7 +4474,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2435,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A company installs energy-efficient lighting, sources materials responsibly, and publishes a voluntary environmental impact report. These actions best illustrate",
     "choices": [
@@ -5014,7 +4489,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2436,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A software founder reviews monthly recurring revenue, churn rate, and customer acquisition cost on an executive dashboard each month. These metrics serve as",
     "choices": [
@@ -5044,7 +4519,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2438,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "A restaurant rotates weekend shifts equitably among servers and posts schedules two weeks in advance. The primary HR benefit of this practice is",
     "choices": [
@@ -5074,7 +4549,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2440,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A marketing manager proposes ads implying a supplement cures a disease without clinical evidence. What is the strongest ethical objection to running these ads?",
     "choices": [
@@ -5089,7 +4564,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2441,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Promotion",
     "difficulty": "medium",
     "prompt": "A fitness studio finds that referred members cost 70% less to acquire and renew at twice the rate of ad-acquired members. What should the studio conclude?",
     "choices": [
@@ -5119,7 +4594,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2443,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "An employee reports repeated inappropriate comments by a supervisor. HR documents the complaint, separates their work areas, and launches an impartial investigation within 48 hours. This response demonstrates",
     "choices": [
@@ -5149,7 +4624,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2445,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "An entrepreneur learns a rival’s unreleased product roadmap because a disgruntled former employee emailed it to her. Publishing the details on her blog would be:",
     "choices": [
@@ -5164,7 +4639,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2446,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Market Planning",
     "difficulty": "easy",
     "prompt": "Before expanding into a neighboring state, a regional coffee chain studies population density, income levels, and competitor locations there. This research supports which stage of the expansion decision?",
     "choices": [
@@ -5194,7 +4669,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2448,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "A company conducts anonymous quarterly employee surveys on workload and leadership trust, then shares action plans openly. The primary purpose of this practice is to",
     "choices": [
@@ -5209,7 +4684,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2449,
     "clusterId": "entrepreneurship",
-    "category": "Operations",
+    "category": "Channel Management",
     "difficulty": "medium",
     "prompt": "A furniture manufacturer switches from custom-building each order to assembling standardized components on demand. The primary operational benefit of this shift is",
     "choices": [
@@ -5224,7 +4699,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2450,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A founder awards a construction contract to a cousin whose bid is 15% higher than competing offers, without disclosing the family relationship. This situation primarily represents",
     "choices": [
@@ -5239,7 +4714,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2451,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Entrepreneurship",
     "difficulty": "hard",
     "prompt": "A founder receives two buyout offers: $800,000 cash at closing, or $400,000 upfront plus up to $700,000 in earnouts tied to aggressive three-year targets. If she doubts those targets are realistic, the all-cash offer is preferable primarily because",
     "choices": [
@@ -5254,7 +4729,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2452,
     "clusterId": "entrepreneurship",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A craft brewer calculates the opportunity cost of using her garage as a taproom instead of renting it out for $900 per month. If the taproom earns $1,400 per month in accounting profit, her economic profit from the space decision is:",
     "choices": [
@@ -5265,21 +4740,6 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 2,
     "explanation": "Economic profit subtracts opportunity cost from accounting profit: $1,400 − $900 = $500 per month attributable to choosing the taproom over renting."
-  },
-  {
-    "id": 2453,
-    "clusterId": "entrepreneurship",
-    "category": "Human Resources",
-    "difficulty": "easy",
-    "prompt": "A landscaping company pays interns below minimum wage for their first summer, arguing they are “training.” Under the Fair Labor Standards Act, nonexempt employees must generally:",
-    "choices": [
-      "Be paid only upon project completion",
-      "Waive all wage rights as a condition of employment",
-      "Work unlimited unpaid overtime if salaried in title only",
-      "Receive at least the federal minimum wage for all hours worked"
-    ],
-    "correctIndex": 3,
-    "explanation": "The FLSA requires covered nonexempt employees to earn at least the federal minimum wage and overtime pay, and employers cannot contract around these protections."
   },
   {
     "id": 2454,
@@ -5299,7 +4759,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2455,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A digital platform discovers its recommendation algorithm boosts engagement by promoting harmful content. Leadership decides to redesign the algorithm despite an expected short-term revenue decline. This decision best demonstrates",
     "choices": [
@@ -5314,7 +4774,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2456,
     "clusterId": "entrepreneurship",
-    "category": "Growth Strategy",
+    "category": "Product/Service Management",
     "difficulty": "easy",
     "prompt": "A meal-prep business grows by offering breakfast subscriptions to its existing dinner customers while using the same kitchens and delivery routes. This growth strategy is best described as",
     "choices": [
@@ -5344,7 +4804,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2458,
     "clusterId": "entrepreneurship",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "Two department heads blame each other for a delayed product launch. The CEO asks each leader to explain the other team's constraints before developing a shared launch checklist. This conflict-resolution approach succeeded primarily because it",
     "choices": [
@@ -5374,7 +4834,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2460,
     "clusterId": "entrepreneurship",
-    "category": "Business Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Before signing a nondisclosure agreement with a prospective partner, an entrepreneur realizes she already possesses similar findings from her own independent research. The most ethical course of action is to",
     "choices": [
@@ -5391,15 +4851,15 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     "clusterId": "entrepreneurship",
     "category": "Emotional Intelligence",
     "difficulty": "medium",
-    "prompt": "Two co-founders of a growing logistics startup disagree over whether to reinvest quarterly profits into warehouse automation or expand their sales team. Both outcomes are critical to long-term growth, and neither founder wants to sacrifice strategic priorities. Which conflict-resolution style should they use to reach a durable agreement?",
+    "prompt": "One founder wants to hire two salespeople and the other wants two technicians. They agree to hire one of each, although both still prefer their original plans. Which conflict style does this illustrate?",
     "choices": [
-      "Competing assertively until the lead founder decides",
-      "Accommodating the other's preference to preserve harmony",
-      "Compromising by splitting the remaining budget equally",
-      "Collaborating to build a phased plan serving both goals"
+      "Compromising",
+      "Competing",
+      "Accommodating",
+      "Avoiding"
     ],
-    "correctIndex": 3,
-    "explanation": "Collaborating (a win-win approach) seeks an integrative solution that satisfies both co-founders' critical strategic priorities when neither issue can be sacrificed. Compromising splits the difference without fully meeting either goal, accommodating yields to one side, and competing forces one founder's preference over the other."
+    "correctIndex": 0,
+    "explanation": "Each founder gave up part of a preferred outcome to reach a middle ground. Accommodation would have one founder yield to the other."
   },
   {
     "id": 2502,
@@ -5464,7 +4924,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2506,
     "clusterId": "entrepreneurship",
-    "category": "Emotional Intelligence",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "A bakery owner discovers that a shift lead has been leaving closing checklists incomplete, forcing morning staff to spend extra time sanitizing equipment. Which statement demonstrates assertive communication when addressing the issue with the shift lead?",
     "choices": [
@@ -5734,7 +5194,7 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
   {
     "id": 2524,
     "clusterId": "entrepreneurship",
-    "category": "Professional Development",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A first-time biotech founder struggles to navigate FDA regulatory submissions and raise Series A capital. She joins an accelerator and pairs with a retired biotech CEO who shares strategic perspective from past exits without directing daily operations. Which developmental role is the retired CEO fulfilling?",
     "choices": [
@@ -5835,5 +5295,215 @@ export const entrepreneurshipQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 0,
     "explanation": "As a venture scales beyond a small founding team, an entrepreneur must grow from doing every operational task personally into delegating routine approvals and empowering staff so the leader can focus on strategic growth and avoid becoming an organizational bottleneck."
+  },
+  {
+    "id": 2601,
+    "clusterId": "entrepreneurship",
+    "category": "Entrepreneurship",
+    "difficulty": "hard",
+    "prompt": "A repair service tested two neighborhoods. East produced 30 paid jobs from 300 flyers and West produced 24 from 120. Jobs earn the same contribution and flyers cost the same. Which result favors expanding in West?",
+    "choices": [
+      "It generated six more jobs in total",
+      "It earned a larger contribution per job",
+      "It generated twice as many jobs per flyer",
+      "It required twice as many flyers per job"
+    ],
+    "correctIndex": 2,
+    "explanation": "West converted 20% of flyers into jobs and East converted 10%. East had more total jobs because it received more flyers."
+  },
+  {
+    "id": 2602,
+    "clusterId": "entrepreneurship",
+    "category": "Entrepreneurship",
+    "difficulty": "medium",
+    "prompt": "A founder has a working prototype and eight interested stores. Each store requires a different package size. Which next step would most directly test whether the venture can fill the orders profitably?",
+    "choices": [
+      "List the founders’ relevant industry experience",
+      "Compare the stores’ social media audiences",
+      "Ask shoppers to rank proposed brand names",
+      "Cost a small production run for each requested size"
+    ],
+    "correctIndex": 3,
+    "explanation": "The packaging requirement affects setup time and unit costs. A trial run reveals whether the selling price can cover those costs."
+  },
+  {
+    "id": 2603,
+    "clusterId": "entrepreneurship",
+    "category": "Entrepreneurship",
+    "difficulty": "easy",
+    "prompt": "A dog walker notices that nurses on overnight shifts cannot use daytime pet services. Which observation would best support an opportunity to offer late visits?",
+    "choices": [
+      "Other walkers charge more on holidays",
+      "Nurses have placed deposits for overnight visits",
+      "Local pet stores report higher weekday sales",
+      "Several nearby clinics have expanded their hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Deposits connect a specific unmet need to willingness to pay. Longer clinic hours alone do not show whether employees will buy pet care."
+  },
+  {
+    "id": 2604,
+    "clusterId": "entrepreneurship",
+    "category": "Selling",
+    "difficulty": "medium",
+    "prompt": "A café owner likes a supplier’s samples but worries about running out of stock on weekends. Which response best addresses the buying objection?",
+    "choices": [
+      "“We can print your logo on each package.”",
+      "“Our invoices are payable at the end of the month.”",
+      "“Our Friday reorder option includes Saturday delivery.”",
+      "“Our largest package lowers the cost per serving.”"
+    ],
+    "correctIndex": 2,
+    "explanation": "The owner questions continuity of supply. The reorder and delivery schedule directly addresses that concern."
+  },
+  {
+    "id": 2605,
+    "clusterId": "entrepreneurship",
+    "category": "Promotion",
+    "difficulty": "hard",
+    "prompt": "A startup distributes 2,000 unique coupons. Of 400 visitors to its landing page, 80 redeem a coupon. What is the redemption rate based on coupons distributed?",
+    "choices": [
+      "20%",
+      "5%",
+      "16%",
+      "4%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Divide 80 redemptions by 2,000 distributed coupons. The 20% figure uses visitors and measures a different conversion."
+  },
+  {
+    "id": 2606,
+    "clusterId": "entrepreneurship",
+    "category": "Promotion",
+    "difficulty": "medium",
+    "prompt": "A new studio wants nearby residents to try a class during its slowest hours without reducing the evening price. Which promotion best fits?",
+    "choices": [
+      "A referral credit valid for evening sessions",
+      "A discount on any annual membership",
+      "A first-visit pass valid on weekday afternoons",
+      "A two-for-one offer during opening weekend"
+    ],
+    "correctIndex": 2,
+    "explanation": "The afternoon pass directs trial visits to unused capacity. The broader offers could also reduce revenue during busy periods."
+  },
+  {
+    "id": 2607,
+    "clusterId": "entrepreneurship",
+    "category": "Promotion",
+    "difficulty": "easy",
+    "prompt": "A local paper runs an unpaid feature about a startup’s reusable delivery crates. What form of promotion did the business receive?",
+    "choices": [
+      "Direct marketing",
+      "Personal selling",
+      "Paid advertising",
+      "Publicity"
+    ],
+    "correctIndex": 3,
+    "explanation": "The newspaper independently chose to cover the business. Advertising would involve buying the placement."
+  },
+  {
+    "id": 2608,
+    "clusterId": "entrepreneurship",
+    "category": "Communications",
+    "difficulty": "medium",
+    "prompt": "A founder asks a supplier to move a delivery forward. Which subject line gives the supplier the clearest action and deadline?",
+    "choices": [
+      "“Please confirm by May 3 whether order 418 can arrive May 8”",
+      "“Updates requested for May deliveries and store opening”",
+      "“Follow-up to our discussion about an earlier shipment”",
+      "“Order 418 and our revised opening schedule for May”"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first line identifies the order, the proposed delivery date and when the supplier needs to reply."
+  },
+  {
+    "id": 2609,
+    "clusterId": "entrepreneurship",
+    "category": "Operations",
+    "difficulty": "hard",
+    "prompt": "A kiosk can make 12 orders every 15 minutes. Demand averages 60 orders an hour for two hours. With no initial line and no customers leaving, how many orders are waiting at the end of the rush?",
+    "choices": [
+      "96",
+      "12",
+      "24",
+      "48"
+    ],
+    "correctIndex": 2,
+    "explanation": "Capacity is 48 orders per hour. Demand exceeds it by 12 per hour, creating a backlog of 24 over two hours."
+  },
+  {
+    "id": 2610,
+    "clusterId": "entrepreneurship",
+    "category": "Marketing-Information Management",
+    "difficulty": "medium",
+    "prompt": "A founder surveys customers who renewed a subscription to learn why other users canceled. What is the main problem with the study?",
+    "choices": [
+      "The study considers only one kind of subscription",
+      "The sample excludes the group whose behavior matters",
+      "The survey took place after a renewal decision",
+      "The analyst collected primary data instead of secondary data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only former subscribers can directly explain their cancellations. More responses from retained customers will not fix the coverage gap."
+  },
+  {
+    "id": 2611,
+    "clusterId": "entrepreneurship",
+    "category": "Pricing",
+    "difficulty": "hard",
+    "prompt": "A maker accepts an order for 200 extra bags at $14 each. Variable cost is $9 per bag and the order requires a $600 setup. No regular sales are displaced. How will profit change?",
+    "choices": [
+      "Increase by $2,200",
+      "Increase by $1,000",
+      "Increase by $400",
+      "Decrease by $600"
+    ],
+    "correctIndex": 2,
+    "explanation": "The extra units contribute $5 each, or $1,000. Subtract the one-time setup cost of $600 to get a $400 increase."
+  },
+  {
+    "id": 2612,
+    "clusterId": "entrepreneurship",
+    "category": "Channel Management",
+    "difficulty": "medium",
+    "prompt": "A small grower wants to reach 30 independent stores but can make only one delivery each week. Which channel member could buy the crop in bulk and resell smaller quantities to the stores?",
+    "choices": [
+      "A freight carrier",
+      "An advertising agency",
+      "A manufacturer’s agent",
+      "A merchant wholesaler"
+    ],
+    "correctIndex": 3,
+    "explanation": "A merchant wholesaler takes title to goods and breaks large shipments into smaller lots. An agent typically negotiates sales without taking title."
+  },
+  {
+    "id": 2613,
+    "clusterId": "entrepreneurship",
+    "category": "Strategic Management",
+    "difficulty": "hard",
+    "prompt": "A meal service earns $8 per order after variable costs. A second pickup site would cost $960 monthly and attract 180 orders, including 75 shifted from the first site. How would total monthly profit change?",
+    "choices": [
+      "Increase by $840",
+      "Increase by $480",
+      "Decrease by $120",
+      "Decrease by $360"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only 105 orders are new to the business. They contribute $840, which falls $120 short of the new site’s monthly cost."
+  },
+  {
+    "id": 2614,
+    "clusterId": "entrepreneurship",
+    "category": "Information Management",
+    "difficulty": "easy",
+    "prompt": "A founder needs to find out which products buyers most often purchase together. Which record would be most useful?",
+    "choices": [
+      "Itemized receipts with transaction numbers",
+      "Total daily receipts by location",
+      "Monthly inventory counts by product",
+      "A directory of repeat customers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transaction numbers connect items in the same basket. Daily sales totals cannot reveal whether two items appeared in one order."
   }
 ];

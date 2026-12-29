@@ -4,7 +4,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1101,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A restaurant owner spends a weekend mapping out where she wants her business to be in five years and what steps are needed to get there. Which management function is she performing?",
     "choices": [
@@ -19,7 +19,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1102,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A manager who delegates authority to a department head is practicing which management function?",
     "choices": [
@@ -34,7 +34,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1103,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "Each month, a store manager compares actual sales to the sales targets set at the beginning of the year and takes corrective action when results fall short. This is an example of which management function?",
     "choices": [
@@ -49,22 +49,22 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1104,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "easy",
-    "prompt": "Span of control refers to the number of:",
+    "prompt": "Two shift leaders each supervise six clerks. Both leaders report directly to Maya. What is Maya’s span of control?",
     "choices": [
-      "levels in an organization’s hierarchy",
-      "hours a manager works each week",
-      "departments within a company",
-      "employees one manager directly supervises"
+      "12",
+      "14",
+      "2",
+      "6"
     ],
-    "correctIndex": 3,
-    "explanation": "Span of control is defined as the number of subordinates reporting directly to a single manager; a wide span means many direct reports."
+    "correctIndex": 2,
+    "explanation": "Count only the people who report directly to Maya. The clerks report to their shift leaders."
   },
   {
     "id": 1105,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A supervisor notices that two team members are in conflict over project responsibilities and steps in to resolve the disagreement and re-energize the group. Which management function is being demonstrated?",
     "choices": [
@@ -79,7 +79,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1106,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "In a retail chain, a sales associate reports to the shift supervisor, who reports to the store manager, who reports to the district manager. This clear line of authority is known as:",
     "choices": [
@@ -94,7 +94,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1107,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "An employee receives conflicting instructions from both the production manager and the marketing manager. According to the unity of command principle, what is the underlying problem?",
     "choices": [
@@ -109,7 +109,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1108,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A middle manager creates quarterly departmental action plans that support the CEO’s three-year strategic plan. These shorter-range plans are best classified as:",
     "choices": [
@@ -124,7 +124,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1109,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "During a SWOT analysis, a company lists its aging manufacturing equipment under weaknesses and new government regulations under threats. This illustrates that SWOT analysis separates factors into:",
     "choices": [
@@ -139,7 +139,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1110,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A company’s rule that every customer complaint must be answered within 24 hours applies continuously to all situations of its type. This type of plan is best described as a:",
     "choices": [
@@ -154,7 +154,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1111,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "What is the correct logical sequence of the basic steps in the control process?",
     "choices": [
@@ -169,22 +169,22 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1112,
     "clusterId": "business-management",
-    "category": "Management Functions",
-    "difficulty": "hard",
-    "prompt": "Under management by objectives (MBO), a manager and each employee jointly set specific measurable goals and then periodically review progress toward them. The primary purpose of MBO is to:",
+    "category": "Strategic Management",
+    "difficulty": "medium",
+    "prompt": "A retailer wants to cut returns. Each department head agrees with a supervisor on a return-rate target and a date to review results. Which approach is the retailer using?",
     "choices": [
-      "replace formal strategic planning with daily decision making",
-      "standardize pay increases across all departments",
-      "eliminate the need for performance appraisals entirely",
-      "align individual employee goals with overall organizational goals"
+      "Job enrichment",
+      "Competitive benchmarking",
+      "Management by exception",
+      "Management by objectives"
     ],
     "correctIndex": 3,
-    "explanation": "MBO, popularized by Peter Drucker, links each employee’s objectives to the organization’s broader goals so everyone works toward the same outcomes."
+    "explanation": "The supervisor and department head set a measurable goal together. Management by exception concentrates on deviations from a standard."
   },
   {
     "id": 1113,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A plant manager only investigates quality reports when defect rates exceed 3%, ignoring minor variations below that threshold. This control technique is known as management by:",
     "choices": [
@@ -199,7 +199,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1114,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "hard",
     "prompt": "A manufacturer groups its workforce into divisions for kitchen appliances, laundry equipment, and air conditioners, each with its own sales and service staff. This is an example of departmentalization by:",
     "choices": [
@@ -214,7 +214,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1115,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Which document outlines a position’s duties, responsibilities, working conditions, and reporting relationships?",
     "choices": [
@@ -229,7 +229,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1116,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "On a new employee’s first day, the company introduces her to coworkers, explains company policies, and tours her through the facility. This process is called:",
     "choices": [
@@ -244,7 +244,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1117,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Once a year, a supervisor formally rates each employee’s job performance against written standards and discusses the results with them. This activity is known as:",
     "choices": [
@@ -259,7 +259,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1118,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Knowledge Management",
     "difficulty": "medium",
     "prompt": "A warehouse trains each employee to perform several different jobs on the line so workers can rotate positions during absences. This practice is called:",
     "choices": [
@@ -274,7 +274,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1119,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "When an employee voluntarily leaves a company, the human resources manager conducts a meeting asking why she is leaving and how the workplace could improve. This meeting is known as an:",
     "choices": [
@@ -289,7 +289,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1120,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "What is a primary advantage of filling a vacant position with an internal candidate rather than recruiting externally?",
     "choices": [
@@ -304,7 +304,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1121,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "A company allows employees to choose their start and end times as long as they work core hours from 10 a.m. to 2 p.m. This flexible arrangement is commonly called:",
     "choices": [
@@ -319,7 +319,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1122,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "According to Frederick Herzberg’s two-factor theory, improving which of the following would most likely reduce dissatisfaction but NOT by itself create lasting motivation?",
     "choices": [
@@ -334,7 +334,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1123,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "According to Maslow’s hierarchy of needs, which correctly ranks needs from lowest to highest?",
     "choices": [
@@ -349,7 +349,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1124,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager receives performance evaluations from supervisors, peers, direct reports, and clients. This multi-source appraisal method is known as:",
     "choices": [
@@ -364,7 +364,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1125,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A bakery pays $4,000 per month in rent whether it sells 100 loaves or 10,000 loaves. Rent is an example of a:",
     "choices": [
@@ -379,7 +379,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1126,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "A company has $50,000 in fixed costs, sells its product for $25 per unit, and incurs variable costs of $15 per unit. What is its break-even point?",
     "choices": [
@@ -394,7 +394,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1127,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "easy",
     "prompt": "Inspecting finished products to detect defects before they reach customers is an example of:",
     "choices": [
@@ -469,7 +469,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1132,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "hard",
     "prompt": "Total quality management (TQM) differs from traditional inspection-based quality control primarily because TQM",
     "choices": [
@@ -484,7 +484,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1133,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Project Management",
     "difficulty": "hard",
     "prompt": "A project manager uses a bar chart that displays each task as a horizontal bar spanning its scheduled start and finish dates. This scheduling tool is called a:",
     "choices": [
@@ -561,15 +561,15 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "clusterId": "business-management",
     "category": "Economics",
     "difficulty": "medium",
-    "prompt": "Gross domestic product (GDP) is best defined as the total value of:",
+    "prompt": "A mill sells flour to a baker for $80. The baker uses all the flour to make bread sold to households for $230. Both firms produce locally this year. How much does the bread add to GDP?",
     "choices": [
-      "all wages paid to workers in a country during a given period",
-      "all goods and services produced within a country during a given period",
-      "all goods imported into a country during a given period",
-      "all corporate profits earned worldwide by a country’s firms"
+      "$230",
+      "$310",
+      "$80",
+      "$150"
     ],
-    "correctIndex": 1,
-    "explanation": "GDP measures the total market value of all final goods and services produced within a country’s borders in a specific time period."
+    "correctIndex": 0,
+    "explanation": "The final sale includes the flour. Adding the mill’s $80 to the baker’s $150 in added value gives the same $230."
   },
   {
     "id": 1139,
@@ -692,21 +692,6 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Breach of contract occurs when one party fails to perform its obligations, entitling the injured party to seek remedies such as damages."
   },
   {
-    "id": 1147,
-    "clusterId": "business-management",
-    "category": "Business Law",
-    "difficulty": "medium",
-    "prompt": "A 16-year-old signs a contract to buy a car and later decides he no longer wants it. Under general contract law principles, the contract is likely:",
-    "choices": [
-      "automatically illegal and criminally enforceable",
-      "valid only if a court approves the purchase price",
-      "voidable at his option because he is a minor",
-      "fully binding because he signed it willingly"
-    ],
-    "correctIndex": 2,
-    "explanation": "Contracts made by minors are generally voidable at the minor’s discretion, since the law protects young people from their own contractual commitments."
-  },
-  {
     "id": 1148,
     "clusterId": "business-management",
     "category": "Business Law",
@@ -724,7 +709,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1149,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A purchasing manager owns stock in a vendor bidding on a large contract but does not disclose this to his employer. His failure to disclose creates a:",
     "choices": [
@@ -737,24 +722,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "A conflict of interest arises when personal financial interests could improperly influence professional judgment or decisions."
   },
   {
-    "id": 1150,
-    "clusterId": "business-management",
-    "category": "Ethics",
-    "difficulty": "easy",
-    "prompt": "Business ethics is best defined as:",
-    "choices": [
-      "the legal minimum required to avoid lawsuits",
-      "principles of right and wrong that guide business conduct",
-      "strategies for maximizing shareholder returns",
-      "rules issued only by government regulatory agencies"
-    ],
-    "correctIndex": 1,
-    "explanation": "Business ethics concerns moral principles applied to business decisions, going beyond mere compliance with the letter of the law."
-  },
-  {
     "id": 1151,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "An accountant discovers her employer is falsifying expense reports and reports the wrongdoing to government regulators. Her action is best described as:",
     "choices": [
@@ -769,7 +739,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1152,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "The triple bottom line evaluates a company’s performance using which three dimensions?",
     "choices": [
@@ -784,7 +754,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1153,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager facing a difficult decision asks whether the choice will produce the greatest good for the greatest number of affected people. She is applying which ethical framework?",
     "choices": [
@@ -799,7 +769,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1154,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A company advertises its products as “environmentally friendly” while its factories actually violate pollution standards. This deceptive practice is known as:",
     "choices": [
@@ -844,7 +814,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1157,
     "clusterId": "business-management",
-    "category": "Professional Development",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "During a client meeting, an employee paraphrases the client’s concerns and asks clarifying questions before responding. This communication technique demonstrates:",
     "choices": [
@@ -904,7 +874,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1161,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Which management function involves arranging tasks, people, and resources into a working structure?",
     "choices": [
@@ -919,7 +889,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1162,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "A hotel manager interviews candidates and selects a new front-desk clerk. Which management function does this represent?",
     "choices": [
@@ -934,7 +904,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1163,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A broad statement of an organization’s purpose and long-term direction is called its:",
     "choices": [
@@ -949,7 +919,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1164,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Risk Management",
     "difficulty": "easy",
     "prompt": "Plans designed to respond to unexpected events such as supply disruptions or natural disasters are called:",
     "choices": [
@@ -964,7 +934,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1165,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "In a SWOT analysis, a competitor opening a new location across the street would be listed as a:",
     "choices": [
@@ -979,7 +949,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1166,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "Which level of management is most responsible for setting long-range strategic goals for the entire organization?",
     "choices": [
@@ -994,7 +964,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1167,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "An organizational structure in which decisions are made by top executives rather than lower-level employees is described as:",
     "choices": [
@@ -1009,7 +979,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1168,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A manager gives an employee the authority to complete a task but retains full accountability for the outcome. This practice best illustrates:",
     "choices": [
@@ -1024,7 +994,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1169,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A company organizes departments into marketing, finance, human resources, and production. This is departmentalization by:",
     "choices": [
@@ -1039,7 +1009,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1170,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A bank assigns regional managers to oversee branches in the Northeast, South, Midwest, and West. This structure reflects departmentalization by:",
     "choices": [
@@ -1054,7 +1024,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1171,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A company with few management levels and many employees reporting to each supervisor has a:",
     "choices": [
@@ -1069,7 +1039,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1172,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Project Management",
     "difficulty": "medium",
     "prompt": "Which type of plan would a company create specifically to launch one new product next spring?",
     "choices": [
@@ -1084,7 +1054,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1173,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A SWOT analysis reveals that a firm’s highly trained workforce gives it an advantage rivals cannot copy quickly. This belongs in which quadrant?",
     "choices": [
@@ -1099,7 +1069,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1174,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A first-line supervisor creates daily work schedules and task assignments for the coming week. These plans are best classified as:",
     "choices": [
@@ -1114,7 +1084,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1175,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "An employee bypasses her immediate supervisor to present an idea directly to the vice president. Which principle of organizational structure has been violated?",
     "choices": [
@@ -1129,7 +1099,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1176,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "In an organizational structure, staff positions differ from line positions primarily because staff personnel",
     "choices": [
@@ -1144,7 +1114,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1177,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A retail chain’s written guideline that returns are accepted within 30 days with a receipt is an example of a:",
     "choices": [
@@ -1159,37 +1129,22 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1178,
     "clusterId": "business-management",
-    "category": "Management Functions",
-    "difficulty": "hard",
-    "prompt": "A matrix organizational structure is characterized by employees reporting to:",
+    "category": "Operations",
+    "difficulty": "easy",
+    "prompt": "A designer reports to the art director for training and to a product manager for launch deadlines. Which organizational structure does this illustrate?",
     "choices": [
-      "only one functional manager at all times",
-      "both a functional manager and a project or product manager",
-      "a rotating supervisor chosen monthly by seniority",
-      "an external client liaison only"
+      "Functional",
+      "Matrix",
+      "Line and staff",
+      "Geographic"
     ],
     "correctIndex": 1,
-    "explanation": "Matrix structures combine functional and project dimensions, giving each employee two bosses — which improves coordination but can violate unity of command."
-  },
-  {
-    "id": 1179,
-    "clusterId": "business-management",
-    "category": "Management Functions",
-    "difficulty": "hard",
-    "prompt": "A CEO decides to push pricing, hiring, and purchasing decisions down to individual store managers. The main expected benefit of this decentralization is:",
-    "choices": [
-      "elimination of all management levels",
-      "reduced need for financial controls",
-      "faster responses to local market conditions",
-      "guaranteed consistency across all locations"
-    ],
-    "correctIndex": 2,
-    "explanation": "Decentralization empowers managers closest to customers to act quickly on local information, though it can reduce uniformity across units."
+    "explanation": "The designer answers to both a functional leader and a project leader. That dual reporting relationship distinguishes a matrix."
   },
   {
     "id": 1180,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "During the controlling process, a department manager discovers that actual operating costs significantly exceed budget standards. Which step completes the control cycle most appropriately?",
     "choices": [
@@ -1204,7 +1159,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1181,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A company uses brainstorming sessions where employees freely suggest ideas without criticism, following the rule that quantity of ideas matters before quality. This technique is used primarily during which planning activity?",
     "choices": [
@@ -1219,7 +1174,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1182,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A firm analyzes its external environment and identifies rising consumer interest in eco-friendly packaging it could easily produce. In SWOT terms, this combination points to a(n):",
     "choices": [
@@ -1234,7 +1189,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1183,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "Which scenario best illustrates the organizing function rather than the planning function?",
     "choices": [
@@ -1249,7 +1204,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1184,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A company’s decision-making process follows these steps, but they are out of order: (1) choose the best alternative, (2) define the problem, (3) implement the decision, (4) identify alternatives, (5) evaluate alternatives. What is the correct order?",
     "choices": [
@@ -1264,7 +1219,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1185,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A warehouse manager posts a sign stating “No forklift may be operated without certification.” Compared with a policy, this directive is more accurately called a:",
     "choices": [
@@ -1279,7 +1234,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1186,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "In management, organizational accountability means that employees",
     "choices": [
@@ -1294,7 +1249,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1187,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Information Management",
     "difficulty": "easy",
     "prompt": "Which document visually shows the hierarchy of positions and reporting relationships in a company?",
     "choices": [
@@ -1309,7 +1264,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1188,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A manager who motivates employees through encouragement and recognition is performing which management function?",
     "choices": [
@@ -1324,7 +1279,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1189,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A company's strategic plan calls for national expansion. Its marketing director then develops a two-year promotional campaign for the western region. This campaign is an example of a(n)",
     "choices": [
@@ -1339,7 +1294,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1190,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "Which factor most likely justifies a NARROW span of control for a manager?",
     "choices": [
@@ -1352,24 +1307,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Complex or hazardous work needing close guidance forces narrower spans; simple tasks and skilled workers allow wider spans."
   },
   {
-    "id": 1191,
-    "clusterId": "business-management",
-    "category": "Management Functions",
-    "difficulty": "medium",
-    "prompt": "Delegation is most likely to fail when a manager:",
-    "choices": [
-      "matches the task to an employee’s demonstrated skills",
-      "assigns authority along with clear expectations and deadlines",
-      "delegates the task but continues to make every small decision about it",
-      "gives the employee freedom to choose the method but checks milestones"
-    ],
-    "correctIndex": 2,
-    "explanation": "Micromanaging after delegating removes the employee’s authority, defeats the purpose of delegation, and signals distrust."
-  },
-  {
     "id": 1192,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A company evaluates a major decision by asking how it affects employees, customers, suppliers, and the community. Collectively, these groups are known as:",
     "choices": [
@@ -1384,7 +1324,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1193,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager uses a decision-making style in which she makes the choice alone after gathering information, then announces it to the team. This is best described as:",
     "choices": [
@@ -1399,7 +1339,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1194,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Economics",
     "difficulty": "hard",
     "prompt": "A manufacturer finds that hiring a fifth quality inspector reduces defects significantly, whereas hiring a tenth inspector barely alters defect rates while sharply increasing payroll costs. This outcome best illustrates",
     "choices": [
@@ -1414,7 +1354,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1195,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "Which situation best demonstrates empowerment rather than simple delegation?",
     "choices": [
@@ -1429,7 +1369,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1196,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "A job specification outlines the __________ required for a role, whereas a job description outlines the position's __________.",
     "choices": [
@@ -1444,7 +1384,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1197,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Placing help-wanted ads and attending college career fairs are activities associated with which HR function?",
     "choices": [
@@ -1459,7 +1399,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1198,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Knowledge Management",
     "difficulty": "easy",
     "prompt": "Teaching a new hire how to operate the company’s point-of-sale system is an example of:",
     "choices": [
@@ -1474,7 +1414,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1199,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Which form of employee compensation is classified as an indirect financial payment?",
     "choices": [
@@ -1489,7 +1429,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1200,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "A structured conversation in which an employer asks a candidate behavioral questions is called a(n):",
     "choices": [
@@ -1504,7 +1444,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1201,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "A hiring manager gives every applicant for a cashier position the same timed math test. This selection tool is best described as a(n):",
     "choices": [
@@ -1519,7 +1459,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1202,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "An HR manager verifies a candidate’s previous employment dates and asks a former supervisor to describe the candidate’s reliability. This step in the hiring process is:",
     "choices": [
@@ -1534,7 +1474,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1203,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "Two employees share one full-time position, each working half of the week. This staffing arrangement is called:",
     "choices": [
@@ -1549,7 +1489,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1204,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "An employee works four 10-hour days per week instead of five 8-hour days. This schedule is known as a:",
     "choices": [
@@ -1564,7 +1504,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1205,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "Which action best illustrates an employer complying with equal employment opportunity (EEO) laws during hiring?",
     "choices": [
@@ -1579,7 +1519,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1206,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "A company pays bonuses when teams exceed quarterly performance targets. This incentive is designed primarily to:",
     "choices": [
@@ -1594,7 +1534,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1207,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "During a union organizing campaign, a manager warns employees that anyone signing a union authorization card will be terminated. Under U.S. labor law, this action is",
     "choices": [
@@ -1609,7 +1549,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1208,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "When a neutral third party makes a binding decision to settle a labor dispute, the process is called:",
     "choices": [
@@ -1622,24 +1562,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Arbitration ends with a binding ruling from the third party; mediation only facilitates discussion without imposing a decision."
   },
   {
-    "id": 1209,
-    "clusterId": "business-management",
-    "category": "Human Resources",
-    "difficulty": "hard",
-    "prompt": "Douglas McGregor’s Theory X assumes that employees:",
-    "choices": [
-      "dislike work and must be closely controlled and coerced",
-      "perform best with no supervision at all",
-      "are motivated equally by all factors",
-      "seek responsibility and are self-motivated"
-    ],
-    "correctIndex": 0,
-    "explanation": "Theory X managers assume laziness requiring control and punishment, while Theory Y assumes workers are self-motivated and seek responsibility."
-  },
-  {
     "id": 1210,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "According to Vroom's expectancy theory, an employee's motivation to exert high effort depends directly on believing that",
     "choices": [
@@ -1654,7 +1579,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1211,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A rating error occurs when a supervisor lets one outstanding trait, such as punctuality, inflate scores on unrelated dimensions like teamwork. This bias is called the:",
     "choices": [
@@ -1669,7 +1594,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1212,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Knowledge Management",
     "difficulty": "hard",
     "prompt": "A company identifies that two senior engineers could retire within three years and begins developing mid-level staff to fill their roles. This HR activity is called:",
     "choices": [
@@ -1684,7 +1609,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1213,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "The number of employees who leave an organization during a period, expressed as a percentage of total staff, is called the:",
     "choices": [
@@ -1699,7 +1624,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1214,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A graphic designer works full-time from her home office, communicating with the office by video call. This arrangement is called:",
     "choices": [
@@ -1714,7 +1639,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1215,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "Which interview question is legally permissible in a U.S. job interview?",
     "choices": [
@@ -1729,7 +1654,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1216,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "A restaurant chain promotes its top-performing line cook to kitchen manager without supervisory training, and the employee struggles to lead the staff. This outcome best illustrates that",
     "choices": [
@@ -1744,7 +1669,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1217,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "In Herzberg’s terms, which change would act as a true MOTIVATOR rather than a hygiene factor?",
     "choices": [
@@ -1759,7 +1684,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1218,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "hard",
     "prompt": "A firm uses a forced-ranking system in which a fixed percentage of employees must receive the lowest rating regardless of absolute performance. A likely drawback of this approach is:",
     "choices": [
@@ -1774,7 +1699,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1219,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "easy",
     "prompt": "Costs that change in direct proportion to production volume, such as raw materials, are called:",
     "choices": [
@@ -1834,7 +1759,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1223,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A factory produces 500 units at a total cost of $12,000. If fixed costs are $4,500, what is the variable cost per unit?",
     "choices": [
@@ -1849,7 +1774,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1224,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "A company has fixed costs of $80,000, a selling price of $40, and variable costs of $24 per unit. How many units must it sell to earn a $16,000 profit?",
     "choices": [
@@ -1894,7 +1819,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1227,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "A quality analyst creates a bar graph that ranks product defect categories from highest to lowest frequency to prioritize corrective efforts. Which quality management tool is the analyst using?",
     "choices": [
@@ -1909,7 +1834,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1228,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "Building quality into processes so defects are prevented rather than caught after production reflects the concept of:",
     "choices": [
@@ -1939,7 +1864,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1230,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Project Management",
     "difficulty": "medium",
     "prompt": "A project manager identifies which sequence of tasks determines the earliest possible completion date for a construction project. She is performing:",
     "choices": [
@@ -1954,7 +1879,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1231,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "hard",
     "prompt": "In operations management, the Six Sigma methodology focuses primarily on",
     "choices": [
@@ -1969,7 +1894,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1232,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "hard",
     "prompt": "Kaizen, adopted from Japanese management practice, emphasizes:",
     "choices": [
@@ -1984,7 +1909,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1233,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Project Management",
     "difficulty": "hard",
     "prompt": "A project has tasks A→B→C along its critical path totaling 20 days. Task D runs parallel and takes 14 days. If Task B slips by 3 days, the project completion date will:",
     "choices": [
@@ -2014,7 +1939,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1235,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "hard",
     "prompt": "A statistical control chart tracks a process averaging 10 units with upper and lower control limits at 12 and 8. Today's sample measures 13 units. Under statistical process control, what should the manager do next?",
     "choices": [
@@ -2089,7 +2014,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1240,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Project Management",
     "difficulty": "medium",
     "prompt": "A software team divides a large website project into short cycles of two weeks, delivering working increments each cycle. This approach is known as:",
     "choices": [
@@ -2104,7 +2029,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1241,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Project Management",
     "difficulty": "medium",
     "prompt": "A project manager lists every task, estimates durations, and assigns owners before work begins, then freezes the plan. This sequential approach is called:",
     "choices": [
@@ -2119,7 +2044,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1242,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Financial Analysis",
     "difficulty": "hard",
     "prompt": "A manager must decide whether to buy a new machine costing $120,000 that saves $30,000 per year in labor. Ignoring other factors, the simple payback period is:",
     "choices": [
@@ -2134,7 +2059,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1243,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Knowledge Management",
     "difficulty": "easy",
     "prompt": "Routine, repetitive activities such as opening and closing procedures are typically governed by:",
     "choices": [
@@ -2599,7 +2524,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1275,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A written statement of a company’s core values and expected employee conduct is called a:",
     "choices": [
@@ -2614,7 +2539,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1276,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A purchasing agent accepts an expensive gift from a vendor while reviewing that vendor's contract bid. This action is unethical primarily because it:",
     "choices": [
@@ -2629,7 +2554,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1277,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Corporate social responsibility (CSR) is best described as a business commitment to:",
     "choices": [
@@ -2644,7 +2569,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1278,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "When a manager discovers that a coworker is falsifying workplace safety inspection records, what is the most ethical initial action?",
     "choices": [
@@ -2659,7 +2584,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1279,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "Paying officials in another country small unofficial fees to expedite routine customs processing may still be illegal because of:",
     "choices": [
@@ -2674,7 +2599,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1280,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "An ethical framework that judges actions by universal duties regardless of consequences — e.g., “never lie” — is known as:",
     "choices": [
@@ -2777,24 +2702,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Maintaining a current digital portfolio with work samples and endorsements strengthens a professional's personal brand and makes qualifications searchable to recruiters. Endorsements and tangible project outcomes provide social proof of expertise during job searches and networking."
   },
   {
-    "id": 1287,
-    "clusterId": "business-management",
-    "category": "Professional Development",
-    "difficulty": "hard",
-    "prompt": "An employee’s manager assigns stretch projects slightly beyond her current abilities while providing support. This development approach works because it:",
-    "choices": [
-      "guarantees immediate promotion regardless of results",
-      "builds new capabilities through challenging but supported experiences",
-      "replaces formal training entirely for every employee",
-      "removes all risk of failure from the assignment"
-    ],
-    "correctIndex": 1,
-    "explanation": "Stretch assignments accelerate growth by pushing employees past their comfort zone with coaching and resources as a safety net."
-  },
-  {
     "id": 1288,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A company donates 1% of profits to local schools and gives employees paid volunteer days. These programs most directly support which element of corporate social responsibility?",
     "choices": [
@@ -2809,7 +2719,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1289,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manufacturer discovers a safety defect in its bestselling product. Although a recall will cost $10 million and regulators are unlikely to detect the issue, a stakeholder-based ethical analysis concludes the company should issue a recall because:",
     "choices": [
@@ -2824,7 +2734,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1290,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "Which employee benefit is designed primarily to help staff members balance family caregiving responsibilities with workplace demands?",
     "choices": [
@@ -2839,7 +2749,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1291,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "An organization replaces formal annual performance appraisals with brief weekly manager check-ins. The primary advantage of this continuous feedback approach is that:",
     "choices": [
@@ -2854,7 +2764,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1292,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "During a project meeting, a manager encourages team members to debate various strategies openly before making the final decision herself. This leadership approach combines:",
     "choices": [
@@ -2914,7 +2824,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1296,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "In business communication, the term “channel” refers to:",
     "choices": [
@@ -2929,7 +2839,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1297,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "Which is an example of nonverbal communication in a business meeting?",
     "choices": [
@@ -2942,24 +2852,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Body language, facial expressions, posture, and eye contact convey meaning without words and strongly affect how messages are received."
   },
   {
-    "id": 1298,
-    "clusterId": "business-management",
-    "category": "Communication Skills",
-    "difficulty": "easy",
-    "prompt": "A business letter should typically use which tone?",
-    "choices": [
-      "Professional, clear, and courteous",
-      "Overly technical regardless of audience",
-      "Sarcastic and informal",
-      "Aggressive and demanding"
-    ],
-    "correctIndex": 0,
-    "explanation": "Professional business writing is courteous, concise, and audience-appropriate, reflecting positively on the sender and organization."
-  },
-  {
     "id": 1299,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "An HR coordinator sends a complex, multi-page policy revision through a company-wide email, and many employees misinterpret the new requirements. Which communication barrier most likely caused this misunderstanding?",
     "choices": [
@@ -2974,7 +2869,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1300,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "When a manager must inform an employee that they were not selected for a promotion, the most professional communication approach is to:",
     "choices": [
@@ -2989,7 +2884,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1301,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "Within a business organization, the term 'grapevine communication' refers to:",
     "choices": [
@@ -3004,7 +2899,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1302,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "A presenter opens her talk with a startling statistic and a question to the audience. Her purpose is to:",
     "choices": [
@@ -3019,7 +2914,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1303,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "During a contract negotiation, both parties state opening positions and plan concessions toward an agreement. This approach is most effective when negotiators:",
     "choices": [
@@ -3034,7 +2929,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1304,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "An employee sends an email stating, \"Per my last email, as previously stated, the aforementioned matter remains unresolved.\" The primary flaw in this message is its:",
     "choices": [
@@ -3049,7 +2944,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1305,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A leader who sets a compelling vision and inspires employees to exceed expectations practices which leadership style?",
     "choices": [
@@ -3064,7 +2959,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1306,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "A laissez-faire leader is best described as one who:",
     "choices": [
@@ -3079,7 +2974,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1307,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A team has become stuck because members avoid disagreement and rush to consensus without examining alternatives. This dysfunction is known as:",
     "choices": [
@@ -3094,7 +2989,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1308,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "According to Tuckman’s model, the stage in which team members begin openly debating roles and ideas after initial politeness is called:",
     "choices": [
@@ -3109,7 +3004,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1309,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Two departments blame each other after missing a shared project deadline. How should a manager resolve this conflict most effectively?",
     "choices": [
@@ -3124,7 +3019,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1310,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "Hersey-Blanchard’s situational leadership theory holds that the best leadership style depends on:",
     "choices": [
@@ -3139,7 +3034,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1311,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager rewards employees exactly according to preset targets and corrects deviations through penalties. This exchange-based approach is called:",
     "choices": [
@@ -3261,20 +3156,20 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "clusterId": "business-management",
     "category": "Financial Analysis",
     "difficulty": "medium",
-    "prompt": "Net profit margin measures:",
+    "prompt": "A shop earns $18,000 on net sales of $240,000. Its gross profit is $96,000. What is the shop’s net profit margin?",
     "choices": [
-      "cash inflows minus loan repayments",
-      "net income as a percentage of sales",
-      "total assets divided by total debt",
-      "inventory divided by cost of goods sold"
+      "32.5%",
+      "18.75%",
+      "40%",
+      "7.5%"
     ],
-    "correctIndex": 1,
-    "explanation": "Net margin shows how much of each sales dollar becomes profit, allowing comparison of efficiency across firms and periods."
+    "correctIndex": 3,
+    "explanation": "Net profit margin uses net income and net sales. Dividing $18,000 by $240,000 gives 7.5%. The 40% figure is the gross margin."
   },
   {
     "id": 1320,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "easy",
     "prompt": "A tax placed on imported goods to protect domestic industries is called a:",
     "choices": [
@@ -3289,7 +3184,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1321,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "easy",
     "prompt": "A limit on the quantity of a specific good that may be imported during a period is called a(n):",
     "choices": [
@@ -3304,7 +3199,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1322,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Entrepreneurship",
     "difficulty": "medium",
     "prompt": "A U.S. company partners with a Japanese firm to build and operate a factory in Japan, with both firms sharing ownership and profits. This market-entry strategy is a:",
     "choices": [
@@ -3319,7 +3214,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1323,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "If the U.S. dollar depreciates against the euro, what is the most likely short-term effect on a U.S. manufacturer exporting goods to Europe?",
     "choices": [
@@ -3334,7 +3229,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1324,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Marketing",
     "difficulty": "medium",
     "prompt": "A U.S. beverage maker grants a Brazilian bottler the rights to manufacture and sell its drink under its brand in exchange for royalty payments. Which global market-entry strategy is the company using?",
     "choices": [
@@ -3349,7 +3244,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1325,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "hard",
     "prompt": "Before entering Country X, a firm studies local religious customs, gift-giving norms, and attitudes toward hierarchy. It is conducting analysis of which business environment factor?",
     "choices": [
@@ -3364,7 +3259,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1326,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A manager who compares this month’s expenses against the departmental budget is performing which management function?",
     "choices": [
@@ -3379,7 +3274,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1327,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "Which principle accurately describes the relationship between authority and responsibility in organizational management?",
     "choices": [
@@ -3394,7 +3289,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1328,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "easy",
     "prompt": "Paying employees a fixed annual amount regardless of hours worked each week describes:",
     "choices": [
@@ -3409,7 +3304,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1329,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "An HR team uses current employee data to forecast how many technicians it will need as the company automates. This activity is called:",
     "choices": [
@@ -3439,7 +3334,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1331,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "A manufacturer inspects every 50th item coming off the line rather than every item. This quality technique is called:",
     "choices": [
@@ -3471,20 +3366,20 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "clusterId": "business-management",
     "category": "Business Law",
     "difficulty": "easy",
-    "prompt": "A corporation is legally considered:",
+    "prompt": "A manufacturer continues to own its factory even after all of its stock changes hands. What feature of a corporation explains this?",
     "choices": [
-      "illegal without unanimous shareholder consent",
-      "an extension of its founders personally",
-      "a temporary partnership",
-      "a separate legal entity distinct from its owners"
+      "Transfer restrictions",
+      "Limited shareholder liability",
+      "Separate legal identity",
+      "Centralized management"
     ],
-    "correctIndex": 3,
-    "explanation": "Incorporation creates a legal “person” that can own property, sue, be sued, and outlive its original owners."
+    "correctIndex": 2,
+    "explanation": "The corporation owns the factory. Selling stock changes who owns shares in that corporation, while the title to the factory stays with it."
   },
   {
     "id": 1334,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "An employee regularly uses an employer's laptop, software licenses, and paid work hours to operate a private consulting business. This behavior primarily violates ethical standards regarding:",
     "choices": [
@@ -3514,7 +3409,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1336,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "In the communication process, the receiver’s response back to the sender is called:",
     "choices": [
@@ -3529,7 +3424,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1337,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A leader who prioritizes employees’ growth, listens first, and removes obstacles for the team exemplifies:",
     "choices": [
@@ -3574,7 +3469,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1340,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "A complete ban on trade with another country is called a(n):",
     "choices": [
@@ -3589,7 +3484,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1341,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "When evaluating a price cut or product launch, a CEO systematically models how rival firms are likely to retaliate. This strategic mindset treats market decisions as:",
     "choices": [
@@ -3602,24 +3497,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Viewing business decisions through competitive interdependence recognizes that a firm's outcomes depend on how rivals respond to its actions. Rather than planning in isolation, strategic leaders anticipate competitor reactions before committing resources."
   },
   {
-    "id": 1342,
-    "clusterId": "business-management",
-    "category": "Human Resources",
-    "difficulty": "hard",
-    "prompt": "A company’s turnover analysis shows most resignations occur within 90 days of hiring. The MOST effective first response is to:",
-    "choices": [
-      "examine onboarding, job previews, and early-training practices for gaps",
-      "hire only candidates with five years of experience",
-      "eliminate exit interviews to save time",
-      "raise salaries across the board immediately"
-    ],
-    "correctIndex": 0,
-    "explanation": "Early attrition usually traces to unrealistic job expectations or weak onboarding; diagnosing root causes targets the fix better than blanket pay raises."
-  },
-  {
     "id": 1343,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "hard",
     "prompt": "A clinic lowers patient wait times without hiring additional staff by reordering intake steps and removing redundant forms. Which operations approach does this illustrate?",
     "choices": [
@@ -3664,7 +3544,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1346,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Business Law",
     "difficulty": "hard",
     "prompt": "Under the Sarbanes-Oxley Act, what consequence do corporate executives face if they knowingly certify materially false financial statements?",
     "choices": [
@@ -3677,24 +3557,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "The Sarbanes-Oxley Act requires CEOs and CFOs to personally certify the accuracy of financial reports and imposes severe personal criminal penalties—including fines and imprisonment—alongside civil liability for knowing violations."
   },
   {
-    "id": 1347,
-    "clusterId": "business-management",
-    "category": "Professional Development",
-    "difficulty": "medium",
-    "prompt": "Managing one’s time most effectively begins with:",
-    "choices": [
-      "answering messages in arrival order regardless of importance",
-      "identifying priorities and allocating time to high-value tasks first",
-      "avoiding calendars to stay flexible",
-      "working longer hours until everything is done"
-    ],
-    "correctIndex": 1,
-    "explanation": "Prioritization frameworks (e.g., urgent/important matrices) ensure limited time goes to tasks with the greatest impact before low-value demands."
-  },
-  {
     "id": 1348,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "When writing to a customer who misunderstood the return policy, the best opening sentence:",
     "choices": [
@@ -3709,7 +3574,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1349,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Which combination of practices best characterizes effective project delegation by a manager?",
     "choices": [
@@ -3754,7 +3619,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1352,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Marketing",
     "difficulty": "hard",
     "prompt": "A multinational standardizes its advertising worldwide to cut costs, but sales lag in markets where humor styles differ. The lesson is that global marketing must balance:",
     "choices": [
@@ -3769,7 +3634,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1353,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "As a management control technique, benchmarking primarily involves:",
     "choices": [
@@ -3784,7 +3649,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1354,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "Which recruitment source typically provides candidates who require the least onboarding time to become productive?",
     "choices": [
@@ -3844,7 +3709,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1358,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "A marketing team knowingly exaggerates product capabilities in promotional advertisements. Beyond ethical concerns, what is the primary business risk of this practice?",
     "choices": [
@@ -3874,7 +3739,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1360,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "When a manager must inform employees of upcoming layoffs, which communication approach is most appropriate?",
     "choices": [
@@ -3889,7 +3754,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1361,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A new manager inherits a high-performing, experienced team. According to situational leadership principles, she should mostly adopt which style?",
     "choices": [
@@ -3921,20 +3786,20 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "clusterId": "business-management",
     "category": "Financial Analysis",
     "difficulty": "medium",
-    "prompt": "Return on investment (ROI) is calculated as:",
+    "prompt": "A scheduling system costs $8,000 and saves $10,000 in its first year. With no other costs or benefits, what is the first-year return on investment?",
     "choices": [
-      "current assets minus current liabilities",
-      "(net gain from investment ÷ cost of investment) × 100",
-      "sales divided by total employees",
-      "total revenue minus total expenses"
+      "125%",
+      "25%",
+      "20%",
+      "80%"
     ],
     "correctIndex": 1,
-    "explanation": "ROI expresses profit relative to investment cost as a percentage, allowing comparison across projects of different sizes."
+    "explanation": "The net gain is $2,000. Divide the gain by the $8,000 investment. Using total savings instead of the gain produces 125%."
   },
   {
     "id": 1364,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "easy",
     "prompt": "The primary purpose of the World Trade Organization (WTO) is to:",
     "choices": [
@@ -3949,7 +3814,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1365,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "Within an organization, tactical plans are typically developed by:",
     "choices": [
@@ -3960,21 +3825,6 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Middle managers develop tactical plans to translate executive-level strategic goals into actionable departmental objectives over an intermediate timeframe."
-  },
-  {
-    "id": 1366,
-    "clusterId": "business-management",
-    "category": "Human Resources",
-    "difficulty": "easy",
-    "prompt": "Job rotation benefits organizations mainly by:",
-    "choices": [
-      "building versatile employees and reducing monotony",
-      "guaranteeing lower payroll costs",
-      "eliminating the need for any supervision",
-      "replacing performance appraisals"
-    ],
-    "correctIndex": 0,
-    "explanation": "Rotating employees across roles develops broader skills, increases engagement, and creates backup coverage for absences."
   },
   {
     "id": 1367,
@@ -3994,17 +3844,17 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1368,
     "clusterId": "business-management",
-    "category": "Economics",
+    "category": "Financial Analysis",
     "difficulty": "easy",
-    "prompt": "Gross profit is calculated as:",
+    "prompt": "A store has sales of $85,000, customer returns of $5,000, merchandise costs of $48,000 and selling expenses of $9,000. What is gross profit?",
     "choices": [
-      "total assets minus total liabilities",
-      "net income plus dividends",
-      "net sales minus cost of goods sold",
-      "cash received minus cash paid"
+      "$28,000",
+      "$32,000",
+      "$37,000",
+      "$23,000"
     ],
-    "correctIndex": 2,
-    "explanation": "Gross profit measures what remains from sales after covering direct product costs, before operating expenses."
+    "correctIndex": 1,
+    "explanation": "Returns reduce net sales to $80,000. Subtract the $48,000 cost of goods sold. Selling expenses come out later."
   },
   {
     "id": 1369,
@@ -4024,7 +3874,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1370,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Federal and corporate whistleblower protections exist primarily to:",
     "choices": [
@@ -4054,7 +3904,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1372,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "A manager chooses video conferencing rather than email for a sensitive performance review. This decision reflects selecting a communication channel based on:",
     "choices": [
@@ -4069,7 +3919,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1373,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Charismatic leadership influences followers primarily through:",
     "choices": [
@@ -4099,7 +3949,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1376,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "Fluctuating exchange rates create financial risk for international businesses primarily because:",
     "choices": [
@@ -4114,7 +3964,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1377,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "medium",
     "prompt": "A policy that requires two signatures on checks above $5,000 is an example of:",
     "choices": [
@@ -4129,7 +3979,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1378,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "In human resources management, an employee's total compensation package consists of:",
     "choices": [
@@ -4189,7 +4039,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1382,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "Corporate insider trading is prohibited by securities law primarily because it:",
     "choices": [
@@ -4219,7 +4069,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1384,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "Members of a multicultural project team interpret direct feedback from colleagues as personal rudeness, causing conflict. What is the manager's most effective response?",
     "choices": [
@@ -4234,7 +4084,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1385,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Team cohesiveness tends to improve performance most when:",
     "choices": [
@@ -4279,7 +4129,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1388,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Marketing",
     "difficulty": "medium",
     "prompt": "A multinational firm keeps its core brand identity consistent worldwide while adapting packaging, language, and product sizing to local markets. This approach best illustrates:",
     "choices": [
@@ -4294,7 +4144,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1389,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "Kaplan and Norton's balanced scorecard framework evaluates organizational performance across which four core perspectives?",
     "choices": [
@@ -4309,7 +4159,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1390,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Economics",
     "difficulty": "hard",
     "prompt": "A firm pays above-market wages deliberately to attract top talent and reduce turnover and shirking. This strategy is known as paying:",
     "choices": [
@@ -4369,7 +4219,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1394,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Strategic Management",
     "difficulty": "easy",
     "prompt": "A company’s written code of ethics is most effective at shaping employee behavior when:",
     "choices": [
@@ -4399,7 +4249,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1396,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "Active listening differs from passive hearing because active listening requires the listener to:",
     "choices": [
@@ -4414,7 +4264,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1397,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Which action is most effective for a new manager seeking to build trust with her team?",
     "choices": [
@@ -4459,7 +4309,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1400,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "easy",
     "prompt": "Which regional trade agreement replaced NAFTA to modernize commerce across North America?",
     "choices": [
@@ -4474,7 +4324,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1401,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Financial Analysis",
     "difficulty": "medium",
     "prompt": "Zero-based budgeting differs from incremental budgeting because zero-based budgeting requires managers to:",
     "choices": [
@@ -4489,7 +4339,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1402,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Professional Development",
     "difficulty": "medium",
     "prompt": "Providing candidates with a realistic job preview improves early employee retention primarily by:",
     "choices": [
@@ -4504,7 +4354,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1403,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "A poka-yoke device, such as a fixture that only lets parts assemble one way, functions to:",
     "choices": [
@@ -4549,7 +4399,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1406,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager learns a top performer inflated his expense reports slightly but delivers record sales. Disciplining him anyway upholds which ethical principle?",
     "choices": [
@@ -4579,7 +4429,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1408,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "When an IT support specialist uses complex technical jargon while emailing general customers, the resulting communication barrier is best classified as:",
     "choices": [
@@ -4594,7 +4444,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1409,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "During an operational crisis involving severe time constraints and safety risks, which leadership style is generally most effective?",
     "choices": [
@@ -4639,7 +4489,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1412,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Risk Management",
     "difficulty": "hard",
     "prompt": "A multinational firm plans to enter a market where courts rarely enforce commercial contracts. Which institutional risk poses the greatest threat to its operations?",
     "choices": [
@@ -4654,7 +4504,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1413,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "Contingency factors in organizational design include all EXCEPT:",
     "choices": [
@@ -4669,7 +4519,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1414,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Knowledge Management",
     "difficulty": "easy",
     "prompt": "Workplace mentoring programs primarily support employee development through:",
     "choices": [
@@ -4684,7 +4534,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1415,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Project Management",
     "difficulty": "easy",
     "prompt": "In operations management, conducting a workflow analysis primarily examines:",
     "choices": [
@@ -4729,7 +4579,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1418,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Information Management",
     "difficulty": "medium",
     "prompt": "A company publishes an annual sustainability report detailing its carbon emissions and supplier labor practices. This disclosure primarily provides stakeholders with:",
     "choices": [
@@ -4759,7 +4609,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1420,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "easy",
     "prompt": "Proofreading a formal business proposal before sending it to a client is essential because it:",
     "choices": [
@@ -4774,7 +4624,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1421,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Customer Relations",
     "difficulty": "medium",
     "prompt": "Empowering frontline retail associates most directly improves customer service because employees can:",
     "choices": [
@@ -4819,7 +4669,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1424,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Economics",
     "difficulty": "medium",
     "prompt": "A free trade agreement between countries typically:",
     "choices": [
@@ -4834,7 +4684,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1425,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Operations",
     "difficulty": "easy",
     "prompt": "Unlike strategic plans, operational plans developed by department managers are typically:",
     "choices": [
@@ -4849,7 +4699,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1426,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Business Law",
     "difficulty": "medium",
     "prompt": "Under the federal Family and Medical Leave Act (FMLA), eligible U.S. employees are generally entitled to:",
     "choices": [
@@ -4892,24 +4742,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Contractionary monetary policy cools borrowing and spending, easing price pressure; fiscal stimulus would worsen demand-pull inflation."
   },
   {
-    "id": 1429,
-    "clusterId": "business-management",
-    "category": "Business Law",
-    "difficulty": "medium",
-    "prompt": "Workers’ compensation insurance exists so that employees injured on the job:",
-    "choices": [
-      "forfeit all medical coverage",
-      "must sue employers in court for full damages",
-      "receive defined benefits without needing to prove employer fault",
-      "are compensated only if the employer admits negligence"
-    ],
-    "correctIndex": 2,
-    "explanation": "Workers’ comp is a no-fault system trading guaranteed medical and wage benefits for employees giving up most injury lawsuits."
-  },
-  {
     "id": 1430,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Organizations implement comprehensive diversity, equity, and inclusion (DEI) initiatives primarily to:",
     "choices": [
@@ -4939,7 +4774,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1432,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "An employee has arrived 20 minutes late four times this month. During a private coaching meeting, what is the supervisor's most effective approach?",
     "choices": [
@@ -4954,7 +4789,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1433,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "When introducing a major workflow change, a manager can best reduce employee resistance by:",
     "choices": [
@@ -4997,24 +4832,9 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Credit sales book revenue immediately but delay cash collection, straining liquidity even as income statements look strong."
   },
   {
-    "id": 1436,
-    "clusterId": "business-management",
-    "category": "Global Business",
-    "difficulty": "easy",
-    "prompt": "Offshoring refers to:",
-    "choices": [
-      "selling only within domestic borders",
-      "moving business processes to another country",
-      "banning imports entirely",
-      "issuing offshore bonds only"
-    ],
-    "correctIndex": 1,
-    "explanation": "Offshoring relocates production or services abroad — for cost, talent, or market access — regardless of whether the firm owns the facility."
-  },
-  {
     "id": 1437,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "medium",
     "prompt": "A regional director practices management by objectives (MBO) with store managers. Which activity best reflects this approach?",
     "choices": [
@@ -5029,7 +4849,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1438,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "hard",
     "prompt": "A company faces a temporary two-year surge in demand. The BEST staffing response avoids long-term fixed costs by using:",
     "choices": [
@@ -5089,7 +4909,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1442,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "An HR analytics team discovers its AI resume screener disproportionately filters out qualified older applicants due to historical training bias. What is the most ethical managerial action?",
     "choices": [
@@ -5104,7 +4924,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1443,
     "clusterId": "business-management",
-    "category": "Professional Development",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Teamwork skills matter to employers primarily because most business results depend on:",
     "choices": [
@@ -5119,7 +4939,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1444,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "A sales representative is drafting a persuasive email to a prospective corporate buyer. The message will be most effective if it:",
     "choices": [
@@ -5130,21 +4950,6 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 1,
     "explanation": "Effective business persuasion uses a 'you-attitude' that connects the proposal to the audience's needs and goals. Supporting those benefit claims with verifiable data or case evidence builds trust and encourages action."
-  },
-  {
-    "id": 1445,
-    "clusterId": "business-management",
-    "category": "Leadership",
-    "difficulty": "easy",
-    "prompt": "Accountability across a cross-functional project team strengthens most when managers:",
-    "choices": [
-      "review team progress informally only after deadlines pass",
-      "keep milestone targets flexible until final project delivery",
-      "define individual roles, performance standards, and follow-up clearly",
-      "assign shared ownership of every task to all members"
-    ],
-    "correctIndex": 2,
-    "explanation": "Team members take ownership when each person's specific deliverables, quality standards, and check-in schedules are explicit. Ambiguous shared responsibility or delayed reviews weaken individual follow-through."
   },
   {
     "id": 1446,
@@ -5179,7 +4984,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1448,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Emotional Intelligence",
     "difficulty": "medium",
     "prompt": "Cultural ethnocentrism in international management — judging other cultures by your own standards — most directly risks:",
     "choices": [
@@ -5194,7 +4999,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1449,
     "clusterId": "business-management",
-    "category": "Management Functions",
+    "category": "Strategic Management",
     "difficulty": "hard",
     "prompt": "A firm's corporate strategy emphasizes product innovation, yet its budgeting controls penalize managers for failed experiments. What is the most likely result of this misalignment?",
     "choices": [
@@ -5209,7 +5014,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1450,
     "clusterId": "business-management",
-    "category": "Human Resources",
+    "category": "Human Resources Management",
     "difficulty": "medium",
     "prompt": "Job enrichment differs from job enlargement because job enrichment:",
     "choices": [
@@ -5224,7 +5029,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1451,
     "clusterId": "business-management",
-    "category": "Operations",
+    "category": "Quality Management",
     "difficulty": "medium",
     "prompt": "What is the primary purpose of quality function deployment (QFD) in operations management?",
     "choices": [
@@ -5269,7 +5074,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1454,
     "clusterId": "business-management",
-    "category": "Ethics",
+    "category": "Emotional Intelligence",
     "difficulty": "easy",
     "prompt": "Treating all job applicants consistently under the same criteria demonstrates the ethical principle of:",
     "choices": [
@@ -5299,7 +5104,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1456,
     "clusterId": "business-management",
-    "category": "Communication Skills",
+    "category": "Communications",
     "difficulty": "medium",
     "prompt": "Why is observing cross-cultural business etiquette, such as exchanging business cards with both hands in Japan, important for international managers?",
     "choices": [
@@ -5314,7 +5119,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1457,
     "clusterId": "business-management",
-    "category": "Leadership",
+    "category": "Emotional Intelligence",
     "difficulty": "hard",
     "prompt": "A manager wants to achieve high task accomplishment while maintaining strong employee relationships. According to the Managerial Grid, which leadership style should the manager adopt?",
     "choices": [
@@ -5359,7 +5164,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1460,
     "clusterId": "business-management",
-    "category": "Global Business",
+    "category": "Entrepreneurship",
     "difficulty": "hard",
     "prompt": "A firm exports successfully to a growing foreign market but hesitates to build local manufacturing facilities there. What primary strategic trade-off is the firm weighing?",
     "choices": [
@@ -5376,15 +5181,15 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "clusterId": "business-management",
     "category": "Emotional Intelligence",
     "difficulty": "medium",
-    "prompt": "During a budget meeting, two department heads argue over how to allocate a limited software upgrade fund. Rather than splitting the funds evenly, the operations director asks each manager to list their nonnegotiable workflow bottlenecks so they can bundle overlapping licenses into a single enterprise package. Which conflict-resolution approach is the director facilitating?",
+    "prompt": "Two managers need different features from the same software budget. They find a shared license that provides both features within budget. How did they resolve the conflict?",
     "choices": [
-      "Accommodating through unilateral concessions",
-      "Competing through authoritative arbitration",
-      "Collaborating through integrative solutions",
-      "Compromising through proportional splitting"
+      "Accommodation",
+      "Compromise",
+      "Collaboration",
+      "Competition"
     ],
     "correctIndex": 2,
-    "explanation": "Collaborating uses integrative problem-solving to uncover underlying needs (workflow bottlenecks) and create a mutually beneficial enterprise solution rather than simply splitting funds (compromising), yielding (accommodating), or forcing a top-down ruling (competing)."
+    "explanation": "Both departments met their needs. A compromise would have required each to give something up."
   },
   {
     "id": 1502,
@@ -5464,7 +5269,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1507,
     "clusterId": "business-management",
-    "category": "Emotional Intelligence",
+    "category": "Communications",
     "difficulty": "hard",
     "prompt": "Before entering renewal negotiations with an enterprise cloud vendor, a procurement manager calculates the total switching cost and timeline required to migrate to a competing provider. How does establishing this benchmark strengthen the manager's negotiating position?",
     "choices": [
@@ -5505,21 +5310,6 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 2,
     "explanation": "Consensus does not mean everyone gets their top preference or avoids debate; rather, it ensures every stakeholder's core concerns are heard and addressed so all departments commit to implementing the final choice smoothly."
-  },
-  {
-    "id": 1510,
-    "clusterId": "business-management",
-    "category": "Emotional Intelligence",
-    "difficulty": "hard",
-    "prompt": "A U.S.-based operations manager leads a virtual meeting with colleagues from Tokyo and Berlin to finalize a launch schedule. When the manager asks if anyone objects to a tight deadline, the Tokyo team remains silent while the Berlin team raises direct critiques. How should the manager interpret and respond to this dynamic?",
-    "choices": [
-      "Assume the Tokyo team agrees and address only Berlin's objections",
-      "Press the Tokyo lead publicly to explain why they stayed silent",
-      "Delay the project until all offices adopt identical meeting habits",
-      "Respect indirect communication norms and invite written follow-up"
-    ],
-    "correctIndex": 3,
-    "explanation": "High-context cultures often avoid public disagreement in group settings, whereas low-context cultures favor direct critique. Providing an asynchronous or written channel allows all teams to contribute candidly without losing face."
   },
   {
     "id": 1511,
@@ -5644,7 +5434,7 @@ export const businessManagementQuestions: PracticeQuestion[] = [
   {
     "id": 1519,
     "clusterId": "business-management",
-    "category": "Customer Relations",
+    "category": "Information Management",
     "difficulty": "hard",
     "prompt": "A subscription fitness app reports a high post-workout satisfaction score of 4.7 out of 5, yet its monthly subscriber churn climbs from 3% to 8% after the first sixty days. Which analytical step will best uncover why customers are leaving?",
     "choices": [
@@ -5687,21 +5477,6 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Customer journey mapping highlights moments of truth and channel friction—here, forcing offline printing and faxing directly contradicts the advertised digital brand promise."
   },
   {
-    "id": 1522,
-    "clusterId": "business-management",
-    "category": "Customer Relations",
-    "difficulty": "medium",
-    "prompt": "A caller claiming to be a business client's spouse asks a utility representative to email the account's recent billing statements and home address to a new personal email address. Although the caller sounds hurried and knows the account holder's birthday, the caller is not listed as an authorized user. What should the representative do?",
-    "choices": [
-      "Email the statements once the caller confirms the service zip code",
-      "Update the account profile immediately to add the spouse as a user",
-      "Send only the billing totals while withholding the customer's address",
-      "Decline the request and require verification from an authorized contact"
-    ],
-    "correctIndex": 3,
-    "explanation": "Protecting customer privacy and preventing social engineering requires refusing account changes or data disclosures to unauthorized callers, even when they supply basic personal details such as a birth date."
-  },
-  {
     "id": 1523,
     "clusterId": "business-management",
     "category": "Risk Management",
@@ -5730,21 +5505,6 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 1,
     "explanation": "Pure risks involve only the possibility of loss or no loss (such as fire damage) and are generally insurable, whereas speculative risks involve the chance of profit or loss (such as launching a product) and are uninsurable."
-  },
-  {
-    "id": 1525,
-    "clusterId": "business-management",
-    "category": "Risk Management",
-    "difficulty": "medium",
-    "prompt": "During an enterprise risk assessment, a logistics company identifies a rare server outage with catastrophic financial impact and a frequent minor printer jam with negligible cost. Using a standard risk matrix, how should management prioritize controls for these two risks?",
-    "choices": [
-      "Ignore the server outage until an actual failure proves its likelihood",
-      "Treat both equally because operational disruptions always hurt productivity",
-      "Prioritize controls for the server outage due to its severe potential impact",
-      "Prioritize the printer jam first because its occurrence rate is much higher"
-    ],
-    "correctIndex": 2,
-    "explanation": "A risk matrix evaluates both likelihood and severity. Even low-probability events require priority mitigation and contingency planning when their potential financial or operational impact is catastrophic."
   },
   {
     "id": 1526,
@@ -5777,21 +5537,6 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     "explanation": "Proactive risk reduction removes or isolates active workplace hazards immediately through lockout/tagout and qualified repair rather than delaying action or relying solely on verbal warnings."
   },
   {
-    "id": 1528,
-    "clusterId": "business-management",
-    "category": "Risk Management",
-    "difficulty": "hard",
-    "prompt": "A national delivery fleet experiences roughly 120 minor bumper scrapes per year, each costing around $600 to repair. Instead of carrying a zero-deductible collision policy with steep premiums, management raises its deductible to $2,500 and funds repairs from an internal reserve. Why is this risk-retention approach financially sound?",
-    "choices": [
-      "Self-insuring minor claims guarantees zero legal exposure in serious highway crashes.",
-      "Predictable, low-severity losses cost less to self-fund than full-coverage premiums.",
-      "Internal reserves automatically eliminate the underlying frequency of fleet scrapes.",
-      "Raising the deductible shifts all collision liability onto third-party repair shops."
-    ],
-    "correctIndex": 1,
-    "explanation": "Risk retention via higher deductibles and internal reserves is economically efficient for frequent, predictable, low-severity losses because insurers include administrative overhead and profit margins in low-deductible premiums."
-  },
-  {
     "id": 1529,
     "clusterId": "business-management",
     "category": "Risk Management",
@@ -5820,5 +5565,215 @@ export const businessManagementQuestions: PracticeQuestion[] = [
     ],
     "correctIndex": 3,
     "explanation": "Locking in a forward currency rate offsets exchange-rate volatility on a known future receivable, protecting planned operating profit margins through hedging rather than speculating or absorbing unmitigated risk."
+  },
+  {
+    "id": 1601,
+    "clusterId": "business-management",
+    "category": "Knowledge Management",
+    "difficulty": "medium",
+    "prompt": "A retiring machinist can tell by sound when a tool needs adjustment. Which approach would best help a new operator acquire that skill?",
+    "choices": [
+      "Give the operator the machine’s parts catalog",
+      "Post the maintenance schedule beside the machine",
+      "Pair the operators during several production runs",
+      "Review the last quarter’s inspection reports"
+    ],
+    "correctIndex": 2,
+    "explanation": "The machinist relies on experience that is hard to put into words. Working side by side lets the new operator hear the cue and see the response."
+  },
+  {
+    "id": 1602,
+    "clusterId": "business-management",
+    "category": "Knowledge Management",
+    "difficulty": "easy",
+    "prompt": "Three branches solve the same shipping problem separately. Which resource would let the next branch find and reuse a proven solution?",
+    "choices": [
+      "A supplier directory",
+      "A shipment tracking log",
+      "A shared appointment calendar",
+      "A searchable case library"
+    ],
+    "correctIndex": 3,
+    "explanation": "A case library records the problem, the actions taken and the result. Tracking logs show where an order went but rarely explain how a problem was resolved."
+  },
+  {
+    "id": 1603,
+    "clusterId": "business-management",
+    "category": "Knowledge Management",
+    "difficulty": "medium",
+    "prompt": "After a trade show, a team compares its original plan with what happened and records changes for the next show. What is the team conducting?",
+    "choices": [
+      "An after-action review",
+      "A performance appraisal",
+      "A feasibility study",
+      "A market audit"
+    ],
+    "correctIndex": 0,
+    "explanation": "An after-action review captures lessons from a completed effort. A feasibility study helps decide whether to proceed in the first place."
+  },
+  {
+    "id": 1604,
+    "clusterId": "business-management",
+    "category": "Knowledge Management",
+    "difficulty": "hard",
+    "prompt": "Employees find three versions of the same returns policy in a shared folder. What should a knowledge manager do to prevent conflicting guidance from recurring?",
+    "choices": [
+      "Assign a policy owner to publish revisions and retire old copies",
+      "Ask each department to maintain a local reference copy",
+      "Sort the policy files by date and display the newest first",
+      "Send a monthly reminder to check the shared folder"
+    ],
+    "correctIndex": 0,
+    "explanation": "An owner can verify the current policy and withdraw outdated versions. A file’s last edit date alone cannot establish approval."
+  },
+  {
+    "id": 1605,
+    "clusterId": "business-management",
+    "category": "Knowledge Management",
+    "difficulty": "easy",
+    "prompt": "Mechanics at different plants meet monthly to exchange repair techniques. Membership is voluntary and continues after individual projects end. What have they formed?",
+    "choices": [
+      "A project task force",
+      "A chain of command",
+      "A grievance committee",
+      "A community of practice"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ongoing learning around a shared occupation defines a community of practice. A task force usually disbands after completing a specific assignment."
+  },
+  {
+    "id": 1606,
+    "clusterId": "business-management",
+    "category": "Knowledge Management",
+    "difficulty": "medium",
+    "prompt": "Before moving a support manual online, a manager lists what employees need to know, where that knowledge resides and which topics are missing. What is this process called?",
+    "choices": [
+      "Knowledge audit",
+      "Work sampling",
+      "Capacity planning",
+      "Job rotation"
+    ],
+    "correctIndex": 0,
+    "explanation": "A knowledge audit locates expertise and exposes gaps. Work sampling measures how people spend their time."
+  },
+  {
+    "id": 1607,
+    "clusterId": "business-management",
+    "category": "Project Management",
+    "difficulty": "hard",
+    "prompt": "A project starts with two parallel tasks. Design takes six days and permits take nine. Installation takes four days and requires both. How late can design finish without delaying installation?",
+    "choices": [
+      "6 days past its scheduled finish",
+      "9 days past its scheduled finish",
+      "3 days past its scheduled finish",
+      "4 days past its scheduled finish"
+    ],
+    "correctIndex": 2,
+    "explanation": "Installation waits for permits until day nine. Design can finish three days later than day six without moving that start date."
+  },
+  {
+    "id": 1608,
+    "clusterId": "business-management",
+    "category": "Project Management",
+    "difficulty": "medium",
+    "prompt": "A client requests an extra report after approving a project’s scope. What should the project leader do before committing to a deadline?",
+    "choices": [
+      "Estimate the effect on cost and schedule",
+      "Add the report to the final delivery list",
+      "Move a developer from testing to reporting",
+      "Use the original project completion date"
+    ],
+    "correctIndex": 0,
+    "explanation": "A change request needs an impact estimate before approval. Reassigning work or promising a date assumes the team can absorb the change."
+  },
+  {
+    "id": 1609,
+    "clusterId": "business-management",
+    "category": "Project Management",
+    "difficulty": "easy",
+    "prompt": "Which project document identifies the person responsible for doing each task and the person accountable for approving it?",
+    "choices": [
+      "Responsibility assignment matrix",
+      "Project budget",
+      "Work breakdown structure",
+      "Milestone schedule"
+    ],
+    "correctIndex": 0,
+    "explanation": "A responsibility matrix links tasks to roles. A work breakdown structure lists the work but need not specify who approves it."
+  },
+  {
+    "id": 1610,
+    "clusterId": "business-management",
+    "category": "Project Management",
+    "difficulty": "medium",
+    "prompt": "A project team has a budget of $60,000. It has completed work budgeted at $24,000 and spent $27,000. What is the cost variance for work completed?",
+    "choices": [
+      "$3,000 unfavorable",
+      "$33,000 favorable",
+      "$3,000 favorable",
+      "$36,000 unfavorable"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cost variance compares the budgeted value of completed work with actual spending. The team spent $3,000 more than the work was budgeted to cost."
+  },
+  {
+    "id": 1611,
+    "clusterId": "business-management",
+    "category": "Operations",
+    "difficulty": "hard",
+    "prompt": "A print shop can prepare 90, print 75 and bind 60 booklets per hour. Which single change will increase hourly output by 15 booklets under steady demand?",
+    "choices": [
+      "Raise binding capacity to 80",
+      "Raise preparation capacity to 105",
+      "Raise printing capacity to 90",
+      "Raise binding capacity to 70"
+    ],
+    "correctIndex": 0,
+    "explanation": "Binding limits output to 60. Once binding reaches 80, printing becomes the limiting step at 75, a gain of 15."
+  },
+  {
+    "id": 1612,
+    "clusterId": "business-management",
+    "category": "Quality Management",
+    "difficulty": "medium",
+    "prompt": "A packer checks every tenth carton. The defect rate remains within control limits, but the last eight readings have risen in sequence. What should the supervisor investigate?",
+    "choices": [
+      "A change in the product’s selling price",
+      "A reduction in the inspection interval",
+      "A reduction in the number of orders",
+      "A gradual shift in the packing process"
+    ],
+    "correctIndex": 3,
+    "explanation": "A sustained upward trend can signal a process change even before a point crosses a control limit. The sampling interval has remained fixed."
+  },
+  {
+    "id": 1613,
+    "clusterId": "business-management",
+    "category": "Project Management",
+    "difficulty": "hard",
+    "prompt": "A project has two paths of 12 and 15 days that must both finish before launch. A team shortens the longer path by five days. How soon can the project now launch?",
+    "choices": [
+      "After 7 days",
+      "After 10 days",
+      "After 15 days",
+      "After 12 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "The paths now take 12 and 10 days. The former shorter path controls the finish, so the project saves three days."
+  },
+  {
+    "id": 1614,
+    "clusterId": "business-management",
+    "category": "Knowledge Management",
+    "difficulty": "medium",
+    "prompt": "A company directory shows job titles but gives no way to find someone who has handled a rare supplier issue. Which addition would best solve the problem?",
+    "choices": [
+      "An updated diagram of reporting relationships",
+      "A list of department telephone extensions",
+      "A calendar of recurring staff meetings",
+      "An index of staff expertise and completed projects"
+    ],
+    "correctIndex": 3,
+    "explanation": "An expertise index lets employees locate colleagues who have solved similar problems. Job titles alone may hide relevant experience."
   }
 ];
